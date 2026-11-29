@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept B — Reality × Simulation | Lakshya Parallel Realism</title>
+<style>
+  :root {
+    --alabaster: #F4F3EF;
+    --concrete: #D5D2CA;
+    --carbon: #111214;
+    --cobalt: #1F4E8C;
+    --vermilion: #D94426;
+    --olive: #5A6358;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--alabaster);
+    color: var(--carbon);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  canvas#stage { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+  .shell {
+    position: relative; z-index: 10; min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: clamp(1rem, 3vw, 2.5rem); pointer-events: none;
+  }
+  header, main, footer { pointer-events: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 2px solid var(--carbon); padding-bottom: 0.85rem; gap: 1rem; flex-wrap: wrap;
+  }
+  .brand { font-family: monospace; font-weight: 700; font-size: clamp(0.95rem, 1.5vw, 1.2rem); letter-spacing: 0.08em; }
+  nav { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+  .nav-btn {
+    min-height: 44px; padding: 0 1rem; background: var(--alabaster);
+    border: 1px solid var(--carbon); color: var(--carbon);
+    font-family: monospace; font-size: 0.75rem; text-transform: uppercase; cursor: pointer;
+  }
+  .nav-btn.active, .nav-btn:hover { background: var(--carbon); color: var(--alabaster); }
+  .view { display: none; max-width: 1200px; width: 100%; margin: 2rem auto; }
+  .view.active { display: block; }
+  .tag {
+    display: inline-block; font-family: monospace; font-size: 0.72rem;
+    padding: 0.25rem 0.6rem; background: var(--vermilion); color: #fff;
+    text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;
+  }
+  h1 {
+    font-size: clamp(2.4rem, 6vw, 5.2rem);
+    font-weight: 800; line-height: 0.94; letter-spacing: -0.04em;
+    max-width: 14ch; margin-bottom: 1.2rem;
+  }
+  .sub { max-width: 46ch; line-height: 1.6; color: #34383E; background: rgba(244,243,239,0.88); padding: 0.75rem; border-left: 3px solid var(--cobalt); }
+  .cta {
+    min-height: 48px; padding: 0 1.6rem; background: var(--cobalt); color: #fff;
+    border: none; font-family: monospace; font-size: 0.8rem; text-transform: uppercase;
+    letter-spacing: 0.12em; margin-top: 1.25rem; cursor: pointer;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+  .spec-card {
+    background: rgba(244,243,239,0.92); border: 1px solid var(--carbon); padding: 1.25rem;
+  }
+  .spec-card h3 { font-size: 1.2rem; margin: 0.35rem 0; }
+  .mono { font-family: monospace; font-size: 0.74rem; color: var(--cobalt); }
+  footer {
+    display: flex; justify-content: space-between; border-top: 1px solid var(--carbon);
+    padding-top: 0.75rem; font-family: monospace; font-size: 0.72rem; color: var(--olive);
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="shell">
+  <header>
+    <div class="brand">LAKSHYA // REALITY × SIMULATION</div>
+    <nav aria-label="Concept B Navigation">
+      <button class="nav-btn active" data-view="landing">01.Index</button>
+      <button class="nav-btn" data-view="events">02.Events</button>
+      <button class="nav-btn" data-view="checkout">03.Checkout</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-landing" class="view active">
+      <div class="tag">Concept B · Telemetry Loom</div>
+      <h1>Physical Form. Live Topology.</h1>
+      <p class="sub">Swiss typographic discipline meets real-time CAD simulation: solid architectural concrete progressively resolves into structural wireframes and elevation telemetry.</p>
+      <button class="cta" onclick="switchView('events')">Inspect Event Matrix</button>
+    </section>
+
+    <section id="view-events" class="view">
+      <div class="tag" style="background:var(--cobalt);">Events Telemetry Grid</div>
+      <div class="grid">
+        <div class="spec-card"><div class="mono">SYS-01 // ROBOTICS</div><h3>RoboWars</h3><p>Full-contact mechanical combat & chassis endurance.</p></div>
+        <div class="spec-card"><div class="mono">SYS-02 // HACKATHON</div><h3>HackSprint</h3><p>24-hour rapid engineering & deployment sprint.</p></div>
+        <div class="spec-card"><div class="mono">SYS-03 // CYBER</div><h3>CTF Challenge</h3><p>Binary exploitation, cryptography & network defense.</p></div>
+      </div>
+    </section>
+
+    <section id="view-checkout" class="view">
+      <div class="spec-card" style="max-width:520px;">
+        <div class="mono">TXN-GATEWAY // RAZORPAY</div>
+        <h2 style="margin:0.5rem 0 1rem;">Registration Summary</h2>
+        <p style="font-size:0.9rem;margin-bottom:1rem;">HackSprint (Team of 3) — ₹200.00</p>
+        <button class="cta" style="margin-top:0;">Authorize Payment (Mock)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>CONCEPT B: REALITY × SIMULATION (PROTOTYPE)</span>
+    <span>SHADER: SOLID CONCRETE ↔ WIREFRAME TOPOLOGY</span>
+  </footer>
+</div>
+
+<script type="module">
+import * as THREE from '/vendor/three.module.js';
+
+window.switchView = (name) => {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+  document.getElementById('view-' + name)?.classList.add('active');
+};
+document.querySelectorAll('.nav-btn').forEach(btn => btn.addEventListener('click', () => window.switchView(btn.dataset.view)));
+
+const canvas = document.getElementById('stage');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); } catch { renderer = null; }
+
+if (renderer) {
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(window.innerWidth, window.innerHeight);
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0xf4f3ef);
+
+  const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 100);
+  camera.position.set(5.5, 4.5, 9.5);
+  camera.lookAt(0, 0.5, 0);
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.8));
+  const dir = new THREE.DirectionalLight(0xffffff, 1.4);
+  dir.position.set(6, 10, 4);
+  scene.add(dir);
+
+  const grid = new THREE.GridHelper(24, 24, 0x1f4e8c, 0xd5d2ca);
+  scene.add(grid);
+
+  const solidMat = new THREE.MeshStandardMaterial({ color: 0xd5d2ca, roughness: 0.9, metalness: 0.05 });
+  const wireMat = new THREE.MeshBasicMaterial({ color: 0x1f4e8c, wireframe: true });
+
+  const structure = new THREE.Group();
+  for (let i = 0; i < 6; i++) {
+    const geo = new THREE.BoxGeometry(1.4, 0.7 + i * 0.45, 1.4);
+    const x = (i - 2.5) * 1.25;
+    if (i < 3) {
+      const m = new THREE.Mesh(geo, solidMat);
+      m.position.set(x, (0.7 + i * 0.45) / 2, 0);
+      structure.add(m);
+    } else {
+      const w = new THREE.Mesh(geo, wireMat);
+      w.position.set(x, (0.7 + i * 0.45) / 2, 0);
+      structure.add(w);
+    }
+  }
+  scene.add(structure);
+
+  window.addEventListener('resize', () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  const tick = () => {
+    if (!reducedMotion) {
+      structure.rotation.y += 0.002;
+      requestAnimationFrame(tick);
+    }
+    renderer.render(scene, camera);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
+

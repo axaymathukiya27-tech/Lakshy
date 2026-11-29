@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept D — Impossible Reality | Lakshya Parallel Realism</title>
+<style>
+  :root {
+    --ivory: #F7F5F0;
+    --sandstone: #D9C7B0;
+    --prussian: #16263B;
+    --terracotta: #C2593F;
+    --ink: #1A1D21;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--ivory); color: var(--ink); min-height: 100vh; overflow-x: hidden;
+  }
+  canvas#stage { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+  .shell {
+    position: relative; z-index: 10; min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: clamp(1rem, 3vw, 2.5rem); pointer-events: none;
+  }
+  header, main, footer { pointer-events: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid rgba(26,29,33,0.18); padding-bottom: 0.85rem; gap: 1rem; flex-wrap: wrap;
+  }
+  .brand { font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--prussian); }
+  nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .nav-btn {
+    min-height: 44px; padding: 0 1rem; background: rgba(247,245,240,0.85);
+    border: 1px solid var(--prussian); color: var(--prussian);
+    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; cursor: pointer;
+  }
+  .nav-btn.active, .nav-btn:hover { background: var(--prussian); color: var(--ivory); }
+  .view { display: none; max-width: 1120px; width: 100%; margin: 2rem auto; }
+  .view.active { display: block; }
+  .eyebrow { font-family: monospace; font-size: 0.75rem; color: var(--terracotta); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 0.75rem; }
+  h1 { font-size: clamp(2.4rem, 5.8vw, 4.8rem); font-weight: 700; line-height: 0.98; color: var(--prussian); max-width: 13ch; margin-bottom: 1rem; }
+  p.lead { max-width: 44ch; line-height: 1.65; color: #363C44; background: rgba(247,245,240,0.86); padding: 0.75rem; border-left: 3px solid var(--terracotta); }
+  .cta {
+    min-height: 48px; padding: 0 1.7rem; margin-top: 1.25rem;
+    background: var(--terracotta); color: var(--ivory); border: none;
+    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer;
+  }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+  .card { background: rgba(247,245,240,0.92); border: 1px solid var(--prussian); padding: 1.25rem; }
+  footer {
+    display: flex; justify-content: space-between; font-family: monospace; font-size: 0.72rem;
+    color: var(--prussian); border-top: 1px solid rgba(26,29,33,0.18); padding-top: 0.75rem;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="shell">
+  <header>
+    <div class="brand">Lakshya · Impossible Reality</div>
+    <nav aria-label="Concept D Navigation">
+      <button class="nav-btn active" data-view="landing">Horizon</button>
+      <button class="nav-btn" data-view="events">Events</button>
+      <button class="nav-btn" data-view="checkout">Register</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-landing" class="view active">
+      <div class="eyebrow">Concept D · Non-Euclidean Architecture</div>
+      <h1>Perspective Redefined.</h1>
+      <p class="lead">Inspired by Penrose geometry and architectural illusions: continuous cantilevered bridges and stepped planes shift roles as the viewer's perspective rotates.</p>
+      <button class="cta" onclick="switchView('events')">Traverse Events</button>
+    </section>
+
+    <section id="view-events" class="view">
+      <div class="eyebrow">Concept D · Spatial Event Index</div>
+      <div class="cards">
+        <div class="card"><h3>Code Clash</h3><p>Algorithmic problem solving.</p></div>
+        <div class="card"><h3>HackSprint</h3><p>24-hour engineering marathon.</p></div>
+        <div class="card"><h3>RoboWars</h3><p>Autonomous & combat robotics.</p></div>
+      </div>
+    </section>
+
+    <section id="view-checkout" class="view">
+      <div class="card" style="max-width:520px;">
+        <div class="eyebrow">Registration Desk</div>
+        <h2 style="margin-bottom:0.75rem;">Confirm Entry</h2>
+        <p style="margin-bottom:1rem;">Selected Event: Code Clash (Solo · Free)</p>
+        <button class="cta" style="margin-top:0;">Complete Registration (Mock)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>CONCEPT D: IMPOSSIBLE REALITY (PROTOTYPE)</span>
+    <span>GEOMETRY: PENROSE CANTILEVERED STAIRS</span>
+  </footer>
+</div>
+
+<script type="module">
+import * as THREE from '/vendor/three.module.js';
+
+window.switchView = (name) => {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+  document.getElementById('view-' + name)?.classList.add('active');
+};
+document.querySelectorAll('.nav-btn').forEach(btn => btn.addEventListener('click', () => window.switchView(btn.dataset.view)));
+
+const canvas = document.getElementById('stage');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); } catch { renderer = null; }
+
+if (renderer) {
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(window.innerWidth, window.innerHeight);
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0xf7f5f0);
+
+  const camera = new THREE.PerspectiveCamera(35, window.innerWidth / window.innerHeight, 0.1, 100);
+  camera.position.set(8, 7, 10);
+  camera.lookAt(0, 0.5, 0);
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.75));
+  const sun = new THREE.DirectionalLight(0xfff4e0, 1.4);
+  sun.position.set(6, 12, 8);
+  scene.add(sun);
+
+  const sandMat = new THREE.MeshStandardMaterial({ color: 0xd9c7b0, roughness: 0.85 });
+  const prussianMat = new THREE.MeshStandardMaterial({ color: 0x16263b, roughness: 0.5 });
+  const terraMat = new THREE.MeshStandardMaterial({ color: 0xc2593f, roughness: 0.7 });
+
+  const penrose = new THREE.Group();
+  for (let i = 0; i < 8; i++) {
+    const step = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.35, 1.1), i % 3 === 0 ? terraMat : sandMat);
+    const angle = (i / 8) * Math.PI * 2;
+    step.position.set(Math.cos(angle) * 2.4, (i - 3.5) * 0.32, Math.sin(angle) * 2.4);
+    penrose.add(step);
+  }
+  const bridge = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.28, 0.9), prussianMat);
+  bridge.position.set(0, 0.4, 0);
+  penrose.add(bridge);
+  scene.add(penrose);
+
+  window.addEventListener('resize', () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  const tick = () => {
+    if (!reducedMotion) {
+      penrose.rotation.y += 0.0022;
+      requestAnimationFrame(tick);
+    }
+    renderer.render(scene, camera);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
+

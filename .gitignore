@@ -1,0 +1,32 @@
+
+# Dependencies
+node_modules/
+
+# Build files
+.next/
+dist/
+build/
+out/
+.turbo/
+.vercel/
+
+# Sensitive files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+credentials.json
+service-account.json
+
+# Cache and temporary files
+.cache/
+coverage/
+temp/
+tmp/
+
+# Operating system
+.DS_Store
+Thumbs.db
+

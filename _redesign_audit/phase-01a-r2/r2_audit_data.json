@@ -1,0 +1,228 @@
+{
+  "viewports": [
+    {
+      "category": "Small mobile",
+      "width": 320,
+      "height": 568,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 320,
+      "innerWidth": 320,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Small Android",
+      "width": 360,
+      "height": 800,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Standard mobile",
+      "width": 375,
+      "height": 812,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 375,
+      "innerWidth": 375,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Standard mobile",
+      "width": 390,
+      "height": 844,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Large mobile",
+      "width": 414,
+      "height": 896,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 414,
+      "innerWidth": 414,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Large mobile",
+      "width": 430,
+      "height": 932,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 430,
+      "innerWidth": 430,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Mobile landscape",
+      "width": 844,
+      "height": 390,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 844,
+      "innerWidth": 844,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Small tablet",
+      "width": 600,
+      "height": 960,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 600,
+      "innerWidth": 600,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Tablet portrait",
+      "width": 768,
+      "height": 1024,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Tablet portrait",
+      "width": 820,
+      "height": 1180,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 820,
+      "innerWidth": 820,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Tablet landscape",
+      "width": 1024,
+      "height": 768,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Large tablet",
+      "width": 1024,
+      "height": 1366,
+      "isMobile": true,
+      "overflowX": false,
+      "scrollWidth": 1024,
+      "innerWidth": 1024,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Small laptop",
+      "width": 1280,
+      "height": 720,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Standard laptop",
+      "width": 1366,
+      "height": 768,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 1366,
+      "innerWidth": 1366,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Large laptop",
+      "width": 1440,
+      "height": 900,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Desktop",
+      "width": 1920,
+      "height": 1080,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Large monitor",
+      "width": 2560,
+      "height": 1440,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 2560,
+      "innerWidth": 2560,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "Ultrawide",
+      "width": 3440,
+      "height": 1440,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 3440,
+      "innerWidth": 3440,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    },
+    {
+      "category": "4K",
+      "width": 3840,
+      "height": 2160,
+      "isMobile": false,
+      "overflowX": false,
+      "scrollWidth": 3840,
+      "innerWidth": 3840,
+      "clippedControls": [],
+      "smallTouchTargets": 0
+    }
+  ],
+  "screenshots": [
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_desktop_arrival_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_desktop_scrolled_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_desktop_directory_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_desktop_events_transition_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_laptop_arrival_1366x768.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_tablet_arrival_768x1024.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_mobile_arrival_390x844.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_mobile_small_320x568.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\screenshots\\r2_ultrawide_arrival_3440x1440.png"
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "walkthrough": "D:\\Lakshya\\_redesign_audit\\phase-01a-r2\\walkthrough\\phase_01a_r2_walkthrough.webm"
+}

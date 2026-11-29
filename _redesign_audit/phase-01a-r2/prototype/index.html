@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>LAKSHYA 2026 — Parallel Realism | Spatial Entry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="world-canvas" aria-hidden="true"></canvas>
+  <div class="webgl-fallback" aria-hidden="true"></div>
+
+  <!-- Minimal Corner Mark & On-Demand Directory Trigger (NO permanent nav bar) -->
+  <a href="#top" class="corner-brand" aria-label="Lakshya 2026 Home">
+    <strong>Lakshya 26</strong>
+    <span>LDCE · Parallel Realism</span>
+  </a>
+
+  <button class="index-trigger" id="index-trigger" aria-haspopup="dialog" aria-expanded="false" aria-controls="directory-overlay">
+    Destinations
+  </button>
+
+  <!-- Arrival Storytelling Layer -->
+  <section class="arrival-hero" id="arrival-hero" aria-labelledby="arrival-heading">
+    <div class="arrival-kicker">L.D. College of Engineering · April 2026</div>
+    <h1 class="arrival-title" id="arrival-heading">Two Worlds.<br />One Meridian.</h1>
+    <p class="arrival-sub">
+      Sunlit campus masonry below. Inverted computational architecture suspended above. Scroll to traverse the promenade or enter the Events Gateway ahead.
+    </p>
+    <div class="arrival-actions">
+      <button class="btn-gateway" id="enter-events-btn">Enter Events Gateway →</button>
+    </div>
+  </section>
+
+  <!-- 3D Projected Spatial Landmarks -->
+  <div class="spatial-pins" id="spatial-pins" aria-label="Spatial World Landmarks"></div>
+
+  <div class="scroll-cue" id="scroll-cue">Scroll to Explore Promenade ↓</div>
+
+  <!-- Natural Vertical Scroll Track -->
+  <div class="scroll-track" id="top" aria-hidden="true"></div>
+
+  <!-- On-Demand Accessible Destination Directory -->
+  <div class="directory-overlay" id="directory-overlay" role="dialog" aria-modal="true" aria-labelledby="dir-title">
+    <div class="directory-header">
+      <div>
+        <div class="arrival-kicker" style="margin-bottom:0.25rem;">Spatial Directory</div>
+        <h2 id="dir-title" style="font-family:'Syne',sans-serif;font-size:1.75rem;">Festival Destinations</h2>
+      </div>
+      <button class="index-trigger" id="close-directory" style="position:static;">Close [Esc]</button>
+    </div>
+    <div class="directory-grid" id="directory-grid"></div>
+  </div>
+
+  <!-- Events Transition Threshold / Landmark Preview -->
+  <div class="threshold-panel" id="threshold-panel" role="dialog" aria-modal="true" aria-labelledby="threshold-title">
+    <div class="threshold-card">
+      <div class="arrival-kicker" id="threshold-kicker" style="color:var(--cyan);">Dimensional Transition Complete</div>
+      <h2 id="threshold-title">Entering Events</h2>
+      <p id="threshold-desc">
+        You have crossed the LDCE Meridian into the Events threshold. In the next implementation phase, this gateway opens the full technological disciplines catalogue.
+      </p>
+      <button class="btn-gateway" id="return-meridian-btn" style="background:var(--cyan);color:#08090c;">
+        ← Return to Meridian
+      </button>
+    </div>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three.module.js",
+        "three/addons/": "/vendor/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
+

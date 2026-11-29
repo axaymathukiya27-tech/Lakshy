@@ -1,0 +1,18 @@
+# Page Visual Compatibility Matrix
+**Phase 05A-V1 — Before / After Visual Verification**
+
+| Representative Page | Before (05A) | After (05A-V1) | Remaining Differences vs Prototype |
+|---|---|---|---|
+| **Login** (`/login`) | Flat `#050a12` backdrop (environment occluded) | Visible spatial environment, orbital ring, architectural planes, dual-gradient `.ti-glass-primary` cards ([01_login.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/01_login.png)) | None |
+| **Admin Dashboard** (`/dashboard`) | Opaque `bg-slate-900` cards, purple Chart.js, unbalanced grid | Translucent `.ti-glass-primary`/`.ti-glass-analytics`/`.ti-glass-data`, Ice/Arctic charts, balanced KPI rows ([02_admin_dashboard_1440x900.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/02_admin_dashboard_1440x900.png)) | Full 6-panel Command Centre layout deferred to Phase 05B |
+| **Event Insights** (`/event-insights`) | Purple bars/pie, dim `slate-500` labels | Titanium `ti-glass-analytics` charts, Ice/Arctic palette, `PageHeader` ([03_event_insights.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/03_event_insights.png)) | None |
+| **Event Portfolio** (`/events`) | Opaque toolbar, bloated `py-6`/`py-12` rows, dim text | `TableToolbar`, `SearchInput`, compact `py-3.5` rows, `StatusBadge`, `Pagination` ([04_events_portfolio.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/04_events_portfolio.png)) | Advanced Event Editor deferred to Phase 05B |
+| **Users / Participant Mgmt** (`/users`) | Opaque slate cards, indigo accents | Translucent `ti-glass-data` table & Ice accents ([05_users_management.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/05_users_management.png)) | None |
+| **Tickets & Confirmation** (`/tickets-list`) | `window.confirm` / legacy dark cards | `ti-glass-data` + `DestructiveConfirmation` modal ([06_tickets_list.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/06_tickets_list.png), [07_confirmation_dialog.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/07_confirmation_dialog.png)) | None |
+| **Payments** (`/payments`) | Opaque dark gate & table | `ti-glass-data` password gate & Ice accents ([08_payments.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/08_payments.png)) | None |
+| **Audit Logs** (`/audit-logs`) | Flat dark cards | `ti-glass-data` table + `SegmentedControl` (`Admin Activity` / `Payment Webhooks`) ([09_audit_logs.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/09_audit_logs.png)) | None |
+| **Command Palette** (`Ctrl+K`) | Solid dark dialog | Elevated `.ti-glass-dialog` over visible spatial backdrop ([10_command_palette.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/10_command_palette.png)) | Entity search deferred to Phase 05B |
+| **Event Form** (`/events/new`) | Opaque `bg-slate-900` form | Translucent `.glass-card` form over spatial backdrop ([11_event_form.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/11_event_form.png)) | Multi-section editor deferred to Phase 05B |
+| **Coordinator Dashboard** (`/dashboard`) | `#0F1117` / `#1A1D27` opaque cards | `PageHeader`, `ti-glass-primary` event cards, fixed `54px` top bar ([15_coordinator_dashboard.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/15_coordinator_dashboard.png)) | None |
+| **Coordinator Participants** (`/events/:id/participants`) | `#0F1117` background, broken search | Spatial backdrop, `ti-glass-data` table, live debounced search ([16_coordinator_participants.png](file:///D:/Lakshya/implementation_reports/phase_05a_v1/evidence/16_coordinator_participants.png)) | None |
+

@@ -1,0 +1,477 @@
+{
+  "viewports": [
+    {
+      "category": "Small mobile",
+      "width": 320,
+      "height": 568,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 320,
+        "docScrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 10
+      },
+      "events": {
+        "docScrollWidth": 320,
+        "bodyScrollWidth": 320,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 1
+    },
+    {
+      "category": "Small Android",
+      "width": 360,
+      "height": 800,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 360,
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 10
+      },
+      "events": {
+        "docScrollWidth": 360,
+        "bodyScrollWidth": 360,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Standard mobile",
+      "width": 375,
+      "height": 812,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 375,
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 10
+      },
+      "events": {
+        "docScrollWidth": 375,
+        "bodyScrollWidth": 375,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Standard mobile",
+      "width": 390,
+      "height": 844,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 390,
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 10
+      },
+      "events": {
+        "docScrollWidth": 390,
+        "bodyScrollWidth": 390,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 3
+    },
+    {
+      "category": "Large mobile",
+      "width": 414,
+      "height": 896,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 414,
+        "docScrollWidth": 414,
+        "bodyScrollWidth": 414,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 10
+      },
+      "events": {
+        "docScrollWidth": 414,
+        "bodyScrollWidth": 414,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Large mobile",
+      "width": 430,
+      "height": 932,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 430,
+        "docScrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 10
+      },
+      "events": {
+        "docScrollWidth": 430,
+        "bodyScrollWidth": 430,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Mobile landscape",
+      "width": 844,
+      "height": 390,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 844,
+        "docScrollWidth": 844,
+        "bodyScrollWidth": 844,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 844,
+        "bodyScrollWidth": 844,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Small tablet",
+      "width": 600,
+      "height": 960,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 600,
+        "docScrollWidth": 600,
+        "bodyScrollWidth": 600,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 9
+      },
+      "events": {
+        "docScrollWidth": 600,
+        "bodyScrollWidth": 600,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Tablet portrait",
+      "width": 768,
+      "height": 1024,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 768,
+        "docScrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 768,
+        "bodyScrollWidth": 768,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Tablet portrait",
+      "width": 820,
+      "height": 1180,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 820,
+        "docScrollWidth": 820,
+        "bodyScrollWidth": 820,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 820,
+        "bodyScrollWidth": 820,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Tablet landscape",
+      "width": 1024,
+      "height": 768,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 1024,
+        "docScrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Large tablet",
+      "width": 1024,
+      "height": 1366,
+      "isMobile": true,
+      "home": {
+        "innerWidth": 1024,
+        "docScrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 1024,
+        "bodyScrollWidth": 1024,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Small laptop",
+      "width": 1280,
+      "height": 720,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 1280,
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 1280,
+        "bodyScrollWidth": 1280,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Standard laptop",
+      "width": 1366,
+      "height": 768,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 1366,
+        "docScrollWidth": 1366,
+        "bodyScrollWidth": 1366,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 1366,
+        "bodyScrollWidth": 1366,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Large laptop",
+      "width": 1440,
+      "height": 900,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 1440,
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Desktop",
+      "width": 1920,
+      "height": 1080,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 1920,
+        "docScrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Large monitor",
+      "width": 2560,
+      "height": 1440,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 2560,
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 2560,
+        "bodyScrollWidth": 2560,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "Ultrawide",
+      "width": 3440,
+      "height": 1440,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 3440,
+        "docScrollWidth": 3440,
+        "bodyScrollWidth": 3440,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 3440,
+        "bodyScrollWidth": 3440,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    },
+    {
+      "category": "4K",
+      "width": 3840,
+      "height": 2160,
+      "isMobile": false,
+      "home": {
+        "innerWidth": 3840,
+        "docScrollWidth": 3840,
+        "bodyScrollWidth": 3840,
+        "overflowX": false,
+        "visibleNavTargets": 10,
+        "smallNavTargets": 0
+      },
+      "events": {
+        "docScrollWidth": 3840,
+        "bodyScrollWidth": 3840,
+        "overflowX": false
+      },
+      "consoleErrorCount": 0,
+      "failedRequestCount": 0
+    }
+  ],
+  "screenshots": [
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_intro_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_hero_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_legacy_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_events_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_schedule_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_sponsors_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_team_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_faqs_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_login_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_cart_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_accommodation_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_desktop_alumni_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_laptop_hero_1366x768.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_laptop_events_1366x768.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_tablet_hero_768x1024.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_tablet_events_768x1024.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_mobile_hero_375x812.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_mobile_events_375x812.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_mobile_small_320x568.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_ultrawide_hero_3440x1440.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\public_ultrawide_events_3440x1440.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\admin_desktop_login_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\admin_desktop_verify_cert_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\admin_desktop_dashboard_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\admin_desktop_events_1920x1080.png",
+    "D:\\Lakshya\\_redesign_audit\\phase-00\\screenshots\\admin_mobile_login_375x812.png"
+  ],
+  "consoleErrors": [],
+  "failedRequests": [
+    {
+      "viewport": "320x568",
+      "reqFails": [
+        "GET https://fonts.gstatic.com/s/inter/v20/UcCo3FwrK3iLTcviYwY.woff2 (net::ERR_ABORTED)"
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "reqFails": [
+        "GET https://fonts.gstatic.com/s/oxanium/v21/RrQQboN_4yJ0JmiMe2LE0Q.woff2 (net::ERR_ABORTED)",
+        "GET https://fonts.gstatic.com/s/inter/v20/UcCo3FwrK3iLTcviYwY.woff2 (net::ERR_ABORTED)",
+        "GET https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2 (net::ERR_ABORTED)"
+      ]
+    }
+  ],
+  "performance": {
+    "desktop": {
+      "domContentLoadedMs": 1723,
+      "loadEventEndMs": 1725,
+      "lcpMs": 2436,
+      "cls": 0.0006,
+      "resourceCount": 250,
+      "totalTransferKB": 3563,
+      "jsTransferKB": 3563,
+      "wallLoadMs": 3231
+    },
+    "mobile_emulated": {
+      "domContentLoadedMs": 1606,
+      "loadEventEndMs": 1609,
+      "lcpMs": 2364,
+      "cls": 0,
+      "resourceCount": 250,
+      "totalTransferKB": 3565,
+      "jsTransferKB": 3565,
+      "wallLoadMs": 3119
+    }
+  },
+  "admin": {
+    "currentUrlAfterLogin": "http://localhost:5174/events",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "webglFallback": null
+}

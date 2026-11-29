@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>LAKSHYA 2026 — Parallel Realism (High-Fidelity Prototype)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="webgl-stage" aria-hidden="true"></canvas>
+  <div class="webgl-fallback" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="site-header">
+      <button class="brand-mark" data-route="landing" aria-label="Lakshya 2026 Home">
+        <span class="brand-name">Lakshya 26</span>
+        <span class="brand-sub">Parallel Realism</span>
+      </button>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <button class="nav-link active" data-route="landing">01 / Arrival</button>
+        <button class="nav-link" data-route="about">02 / Universe</button>
+        <button class="nav-link" data-route="events">03 / Events</button>
+        <button class="nav-link" data-route="event-detail">04 / Experience</button>
+        <button class="nav-link nav-cta" data-route="register">05 / Register</button>
+      </nav>
+    </header>
+
+    <main class="page-stage">
+      <!-- 1. LANDING -->
+      <section id="page-landing" class="page-view active" aria-labelledby="hero-heading">
+        <div class="landing-layout">
+          <div>
+            <div class="eyebrow">LDCE Ahmedabad · 18–19 April 2026 · Prototype</div>
+            <h1 id="hero-heading" class="hero-title">
+              Parallel
+              <span class="split-accent">Realism.</span>
+            </h1>
+            <p class="hero-lead">
+              Two realities occupy the same coordinate space: tactile physical engineering forged at L.D. College of Engineering, and an inverted computational dimension suspended in real-time light.
+            </p>
+            <div class="cta-row">
+              <button class="btn-primary" data-route="events">Explore Disciplines</button>
+              <button class="btn-ghost" data-route="about">Enter the Narrative</button>
+            </div>
+          </div>
+
+          <aside class="landing-telemetry" aria-label="Festival Coordinates">
+            <div class="telemetry-row"><span>LOCATION</span><span>23°01'59"N 72°32'46"E</span></div>
+            <div class="telemetry-row"><span>EDITION</span><span>LAKSHYA 2026 · LDCE</span></div>
+            <div class="telemetry-row"><span>DISCIPLINES</span><span>ROBOTICS · AI · DESIGN · CODE</span></div>
+            <div class="telemetry-row"><span>STAGE ENGINE</span><span id="stage-status">THREE.JS PBR + IBL</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT -->
+      <section id="page-about" class="page-view" aria-labelledby="about-heading">
+        <div class="about-layout">
+          <div>
+            <div class="eyebrow">02 / Two Realities, One Universe</div>
+            <h2 id="about-heading" class="section-heading">Where Physical Craft Meets Alternate Computation.</h2>
+            <p class="hero-lead">
+              Select a reality pillar to shift the 3D camera across the Singularity Core — inspecting how physical mass, refractive energy, and inverted gravity coexist.
+            </p>
+            <div class="cta-row">
+              <button class="btn-primary" data-route="events">Browse Event Matrix</button>
+            </div>
+          </div>
+
+          <div class="pillar-list" role="tablist" aria-label="Reality Pillars">
+            <button class="pillar-item active" data-pillar="0" role="tab" aria-selected="true">
+              <h3>01 · Physical Engineering</h3>
+              <p>Machined bronze gyroscopes, mechanical robotics, and tactile campus hardware grounded in real-world physics.</p>
+            </button>
+            <button class="pillar-item" data-pillar="1" role="tab" aria-selected="false">
+              <h3>02 · Computational Singularity</h3>
+              <p>Refractive field shaders, algorithmic speed, and distributed systems operating inside the digital core.</p>
+            </button>
+            <button class="pillar-item" data-pillar="2" role="tab" aria-selected="false">
+              <h3>03 · Inverted Gravity</h3>
+              <p>Counter-rotating orbital horizons that challenge conventional perspective across design, AI, and architecture.</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. EVENTS CATALOGUE -->
+      <section id="page-events" class="page-view" aria-labelledby="events-heading">
+        <div class="events-header">
+          <div>
+            <div class="eyebrow">03 / Technological Environments</div>
+            <h2 id="events-heading" class="section-heading" style="margin-bottom:0;">Event Catalogue</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter Events">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Robotics">Robotics</button>
+            <button class="filter-btn" data-filter="Hackathon">Hackathon</button>
+            <button class="filter-btn" data-filter="Coding & AI">Coding & AI</button>
+            <button class="filter-btn" data-filter="Design">Design</button>
+          </div>
+        </div>
+
+        <div class="events-spec-table" id="events-list"></div>
+      </section>
+
+      <!-- 4. EVENT DETAILS -->
+      <section id="page-event-detail" class="page-view" aria-labelledby="detail-title">
+        <div class="eyebrow">04 / Entering Event Experience</div>
+        <div class="detail-grid">
+          <div class="detail-panel">
+            <div id="detail-code" class="event-code" style="margin-bottom:0.5rem;">EVT-01 // HACKATHON</div>
+            <h2 id="detail-title" class="section-heading">HackSprint 24H</h2>
+            <p id="detail-desc" class="hero-lead" style="margin-bottom:1.5rem;">
+              24-hour flagship engineering marathon bridging physical hardware telemetry and cloud software architecture.
+            </p>
+            <div class="cta-row">
+              <button class="btn-primary" id="detail-register-btn">Register for This Event</button>
+              <button class="btn-ghost" data-route="events">← Back to Catalogue</button>
+            </div>
+          </div>
+
+          <aside class="detail-panel" aria-label="Event Specifications">
+            <h3 style="font-family:'Syne',sans-serif;margin-bottom:0.5rem;">Specifications</h3>
+            <ul class="spec-list">
+              <li><span>Format</span><strong id="detail-format">Team (2–4 Members)</strong></li>
+              <li><span>Entry Fee</span><strong id="detail-fee">₹200</strong></li>
+              <li><span>Venue</span><strong id="detail-venue">LDCE Auditorium Hall</strong></li>
+              <li><span>Capacity</span><strong id="detail-cap">200 Seats</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 5. REGISTRATION -->
+      <section id="page-register" class="page-view" aria-labelledby="reg-heading">
+        <div class="eyebrow">05 / Seamless Festival Entry</div>
+        <div class="reg-layout">
+          <form class="reg-form" id="reg-form" onsubmit="return false;">
+            <h2 id="reg-heading">Participant Registration</h2>
+            <div class="field-group">
+              <label for="reg-event">Selected Event</label>
+              <select id="reg-event"></select>
+            </div>
+            <div class="field-group">
+              <label for="reg-name">Full Name</label>
+              <input id="reg-name" type="text" value="Aarav Patel" required />
+            </div>
+            <div class="field-group">
+              <label for="reg-email">Email Address</label>
+              <input id="reg-email" type="email" value="aarav.patel@ldce.ac.in" required />
+            </div>
+            <div class="field-group">
+              <label for="reg-college">Institute / College</label>
+              <input id="reg-college" type="text" value="L.D. College of Engineering" required />
+            </div>
+            <button type="submit" class="btn-primary" id="reg-submit-btn" style="width:100%;">Confirm Mock Entry</button>
+            <p id="reg-feedback" style="margin-top:0.85rem;font-family:'JetBrains Mono',monospace;font-size:0.78rem;color:#1f4e8c;"></p>
+          </form>
+
+          <aside class="reg-summary">
+            <div class="eyebrow">Pass Telemetry</div>
+            <h3 id="summary-event-name" style="font-family:'Syne',sans-serif;font-size:1.5rem;margin-bottom:0.75rem;">HackSprint 24H</h3>
+            <p id="summary-event-meta" style="color:var(--ink-muted);font-size:0.9rem;line-height:1.6;margin-bottom:1.25rem;">
+              Prototype checkout surface preserving high-contrast legibility and clear fee breakdown. No real payment or database write is performed.
+            </p>
+            <div class="telemetry-row"><span>STATUS</span><span>PROTOTYPE SIMULATION</span></div>
+            <div class="telemetry-row"><span>FEE</span><span id="summary-fee">₹200</span></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>LAKSHYA 2026 · PHASE 01A-R1 HIGH-FIDELITY PROTOTYPE</span>
+      <span>TWO REALITIES, ONE UNIVERSE · ISOLATED DEMO</span>
+    </footer>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three.module.js",
+        "three/addons/": "/vendor/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
+

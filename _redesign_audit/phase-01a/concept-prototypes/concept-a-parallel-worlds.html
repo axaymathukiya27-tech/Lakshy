@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept A — Parallel Worlds | Lakshya Parallel Realism</title>
+<style>
+  :root {
+    --stone: #EAE5DC;
+    --travertine: #C7B8A1;
+    --sienna: #B8532A;
+    --obsidian: #141619;
+    --titanium: #8E96A0;
+    --brass: #D4A359;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--obsidian);
+    color: var(--stone);
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+  canvas#stage {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+  .shell {
+    position: relative;
+    z-index: 10;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(1rem, 3vw, 2.5rem);
+    pointer-events: none;
+  }
+  header, main, footer, .interactive { pointer-events: auto; }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(234,229,220,0.14);
+    padding-bottom: 1rem;
+    gap: 1rem;
+  }
+  .brand {
+    font-family: Georgia, serif;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .brand span { color: var(--brass); font-style: italic; text-transform: none; font-size: 0.85em; }
+  nav {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .nav-btn {
+    background: rgba(20,22,25,0.72);
+    border: 1px solid rgba(234,229,220,0.2);
+    color: var(--stone);
+    padding: 0.6rem 1rem;
+    min-height: 44px;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: border-color 0.25s, background 0.25s;
+  }
+  .nav-btn.active, .nav-btn:hover {
+    border-color: var(--brass);
+    background: rgba(212,163,89,0.16);
+  }
+  .view { display: none; max-width: 1200px; width: 100%; margin: 2rem auto; }
+  .view.active { display: block; }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 2rem;
+    align-items: end;
+  }
+  @media (max-width: 768px) {
+    .hero-grid { grid-template-columns: 1fr; }
+  }
+  .eyebrow {
+    font-family: monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: var(--brass);
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+  h1 {
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(2.5rem, 6.5vw, 5.5rem);
+    line-height: 0.96;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+  }
+  .lead {
+    max-width: 44ch;
+    color: var(--travertine);
+    line-height: 1.65;
+    font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  }
+  .panel {
+    background: rgba(20,22,25,0.78);
+    border: 1px solid rgba(234,229,220,0.16);
+    padding: 1.5rem;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 1.75rem;
+    background: var(--sienna);
+    color: var(--stone);
+    border: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 1.25rem;
+  }
+  .events-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+  .event-row {
+    background: rgba(20,22,25,0.84);
+    border-top: 2px solid var(--brass);
+    border-right: 1px solid rgba(234,229,220,0.12);
+    border-bottom: 1px solid rgba(234,229,220,0.12);
+    border-left: 1px solid rgba(234,229,220,0.12);
+    padding: 1.25rem;
+  }
+  .event-row h3 { font-family: Georgia, serif; font-weight: 400; font-size: 1.35rem; margin: 0.4rem 0; }
+  .meta { font-family: monospace; font-size: 0.72rem; color: var(--titanium); text-transform: uppercase; }
+  .checkout-box {
+    max-width: 560px;
+    background: var(--stone);
+    color: var(--obsidian);
+    padding: 2rem;
+    border-left: 6px solid var(--sienna);
+  }
+  .checkout-box h2 { font-family: Georgia, serif; font-weight: 400; font-size: 2rem; margin-bottom: 1rem; }
+  .field { margin-bottom: 1rem; }
+  .field label { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.35rem; font-weight: 600; }
+  .field input { width: 100%; min-height: 44px; padding: 0.6rem 0.8rem; border: 1px solid #9c9488; background: #fff; color: var(--obsidian); }
+  footer {
+    display: flex;
+    justify-content: space-between;
+    font-family: monospace;
+    font-size: 0.72rem;
+    color: var(--titanium);
+    border-top: 1px solid rgba(234,229,220,0.14);
+    padding-top: 0.85rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="shell">
+  <header>
+    <div class="brand">Lakshya <span>Parallel Worlds</span></div>
+    <nav aria-label="Concept A Navigation">
+      <button class="nav-btn active" data-view="landing">01 / Landing</button>
+      <button class="nav-btn" data-view="events">02 / Events</button>
+      <button class="nav-btn" data-view="checkout">03 / Register</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-landing" class="view active">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">LDCE Ahmedabad · Concept A · Architectural Twin</div>
+          <h1>Matter Meets<br/>Computation.</h1>
+          <p class="lead">Two architectural realities share a single horizon: warm travertine craft anchored in physical campus heritage, mirrored by brushed titanium computation.</p>
+          <button class="cta" onclick="switchView('events')">Explore Disciplines</button>
+        </div>
+        <div class="panel">
+          <div class="eyebrow">Spatial Axis</div>
+          <p style="font-size:0.9rem;color:#C7B8A1;line-height:1.6;">Move pointer or tilt device to shift the camera across the limestone–titanium datum line.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-events" class="view">
+      <div class="eyebrow">Concept A · Events Catalogue Composition</div>
+      <div class="events-list">
+        <article class="event-row">
+          <div class="meta">Robotics · Team (3–5) · ₹500</div>
+          <h3>RoboWars Arena</h3>
+          <p class="lead" style="font-size:0.88rem;">Kinetic combat engineering under physical load and telemetry constraints.</p>
+        </article>
+        <article class="event-row">
+          <div class="meta">Hackathon · Team (2–4) · ₹200</div>
+          <h3>HackSprint 24H</h3>
+          <p class="lead" style="font-size:0.88rem;">Rapid architectural prototyping bridging hardware sensors and cloud systems.</p>
+        </article>
+        <article class="event-row">
+          <div class="meta">Coding · Solo · Free</div>
+          <h3>Code Clash</h3>
+          <p class="lead" style="font-size:0.88rem;">Algorithmic precision across three escalating competitive tiers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-checkout" class="view">
+      <div class="checkout-box">
+        <div class="eyebrow" style="color:#B8532A;">Concept A · High-Contrast Transactional Surface</div>
+        <h2>Participant Registration</h2>
+        <div class="field"><label>Full Name</label><input type="text" value="Aarav Patel" readonly /></div>
+        <div class="field"><label>College / Institute</label><input type="text" value="L.D. College of Engineering" readonly /></div>
+        <button class="cta" style="margin-top:0.5rem;">Proceed to Payment (Mock)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>CONCEPT A: PARALLEL WORLDS (PROTOTYPE)</span>
+    <span>MATERIALS: TRAVERTINE + BRUSHED TITANIUM</span>
+  </footer>
+</div>
+
+<script type="module">
+import * as THREE from '/vendor/three.module.js';
+
+window.switchView = (name) => {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+  document.getElementById('view-' + name)?.classList.add('active');
+};
+document.querySelectorAll('.nav-btn').forEach(btn => btn.addEventListener('click', () => window.switchView(btn.dataset.view)));
+
+const canvas = document.getElementById('stage');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+} catch {
+  renderer = null;
+}
+
+if (renderer) {
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x141619);
+  scene.fog = new THREE.FogExp2(0x141619, 0.035);
+
+  const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+  camera.position.set(6, 4.2, 11);
+  camera.lookAt(0, 0.8, 0);
+
+  const amb = new THREE.AmbientLight(0xeae5dc, 0.45);
+  scene.add(amb);
+
+  const sun = new THREE.DirectionalLight(0xffeed6, 2.2);
+  sun.position.set(8, 12, 6);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024);
+  scene.add(sun);
+
+  const rim = new THREE.DirectionalLight(0x8e96a0, 1.1);
+  rim.position.set(-8, 4, -6);
+  scene.add(rim);
+
+  const stoneMat = new THREE.MeshStandardMaterial({ color: 0xc7b8a1, roughness: 0.85, metalness: 0.05 });
+  const titaniumMat = new THREE.MeshStandardMaterial({ color: 0x6f7782, roughness: 0.25, metalness: 0.88 });
+  const brassMat = new THREE.MeshStandardMaterial({ color: 0xd4a359, roughness: 0.3, metalness: 0.8 });
+
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0x181b20, roughness: 0.7, metalness: 0.2 }));
+  floor.rotation.x = -Math.PI / 2;
+  floor.receiveShadow = true;
+  scene.add(floor);
+
+  const group = new THREE.Group();
+  for (let i = -3; i <= 3; i++) {
+    const h = 2.2 + Math.abs(i) * 0.45;
+    const stonePillar = new THREE.Mesh(new THREE.BoxGeometry(0.9, h, 0.9), stoneMat);
+    stonePillar.position.set(i * 1.5, h / 2, -1.6);
+    stonePillar.castShadow = true;
+    stonePillar.receiveShadow = true;
+    group.add(stonePillar);
+
+    const metalPillar = new THREE.Mesh(new THREE.BoxGeometry(0.85, h * 0.9, 0.85), titaniumMat);
+    metalPillar.position.set(i * 1.5 + 0.35, h * 0.45, 1.4);
+    metalPillar.castShadow = true;
+    metalPillar.receiveShadow = true;
+    group.add(metalPillar);
+  }
+  const datumBeam = new THREE.Mesh(new THREE.BoxGeometry(12, 0.14, 0.4), brassMat);
+  datumBeam.position.set(0, 2.1, 0);
+  datumBeam.castShadow = true;
+  group.add(datumBeam);
+  scene.add(group);
+
+  let targetX = 0, targetY = 0;
+  window.addEventListener('pointermove', (e) => {
+    targetX = (e.clientX / window.innerWidth - 0.5) * 1.6;
+    targetY = (e.clientY / window.innerHeight - 0.5) * 0.8;
+  });
+
+  window.addEventListener('resize', () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  const renderLoop = () => {
+    if (!reducedMotion) {
+      camera.position.x += (6 + targetX - camera.position.x) * 0.05;
+      camera.position.y += (4.2 - targetY - camera.position.y) * 0.05;
+      camera.lookAt(0, 1.0, 0);
+      group.rotation.y += 0.0012;
+      requestAnimationFrame(renderLoop);
+    }
+    renderer.render(scene, camera);
+  };
+  renderLoop();
+}
+</script>
+</body>
+</html>
+

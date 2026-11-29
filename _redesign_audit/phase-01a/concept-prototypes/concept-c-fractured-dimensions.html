@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept C — Fractured Dimensions | Lakshya Parallel Realism</title>
+<style>
+  :root {
+    --charcoal: #0E0F12;
+    --bronze: #262320;
+    --tungsten: #E6C280;
+    --sage: #7A9086;
+    --porcelain: #F2EFE9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--charcoal); color: var(--porcelain); min-height: 100vh; overflow-x: hidden;
+  }
+  canvas#stage { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+  .shell {
+    position: relative; z-index: 10; min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: clamp(1rem, 3vw, 2.5rem); pointer-events: none;
+  }
+  header, main, footer { pointer-events: auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-bottom: 1rem; border-bottom: 1px solid rgba(230,194,128,0.2); gap: 1rem; flex-wrap: wrap;
+  }
+  .brand { font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--tungsten); }
+  nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .nav-btn {
+    min-height: 44px; padding: 0 1rem; background: rgba(14,15,18,0.75);
+    border: 1px solid rgba(230,194,128,0.28); color: var(--porcelain);
+    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; cursor: pointer;
+  }
+  .nav-btn.active, .nav-btn:hover { background: var(--tungsten); color: var(--charcoal); }
+  .view { display: none; max-width: 1100px; width: 100%; margin: 2rem auto; }
+  .view.active { display: block; }
+  .eyebrow { font-family: monospace; font-size: 0.75rem; color: var(--sage); letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 0.8rem; }
+  h1 { font-size: clamp(2.4rem, 6vw, 5rem); font-weight: 600; line-height: 1.02; max-width: 12ch; margin-bottom: 1.2rem; }
+  p.lead { max-width: 44ch; color: rgba(242,239,233,0.8); line-height: 1.65; }
+  .cta {
+    min-height: 48px; padding: 0 1.8rem; margin-top: 1.4rem;
+    background: var(--tungsten); color: var(--charcoal); border: none;
+    font-weight: 700; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer;
+  }
+  .portals { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+  .portal-card {
+    background: rgba(38,35,32,0.78); border: 1px solid rgba(230,194,128,0.28); padding: 1.5rem;
+  }
+  .portal-card h3 { color: var(--tungsten); margin: 0.4rem 0; }
+  footer {
+    display: flex; justify-content: space-between; font-family: monospace; font-size: 0.72rem;
+    color: var(--sage); border-top: 1px solid rgba(230,194,128,0.16); padding-top: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="shell">
+  <header>
+    <div class="brand">Lakshya · Fractured Dimensions</div>
+    <nav aria-label="Concept C Navigation">
+      <button class="nav-btn active" data-view="landing">Aperture</button>
+      <button class="nav-btn" data-view="events">Chambers</button>
+      <button class="nav-btn" data-view="checkout">Pass</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-landing" class="view active">
+      <div class="eyebrow">Concept C · Architectural Portals</div>
+      <h1>Thresholds Between Worlds.</h1>
+      <p class="lead">Sculpted obsidian and smoked-bronze apertures frame isolated technical disciplines with warm tungsten gallery lighting and real spatial depth.</p>
+      <button class="cta" onclick="switchView('events')">Enter Chambers</button>
+    </section>
+
+    <section id="view-events" class="view">
+      <div class="eyebrow">Concept C · Chamber Directory</div>
+      <div class="portals">
+        <div class="portal-card"><div class="eyebrow">Chamber 01</div><h3>Robotics & Hardware</h3><p>Autonomous & combat robotics inside the central arena.</p></div>
+        <div class="portal-card"><div class="eyebrow">Chamber 02</div><h3>Software & AI</h3><p>HackSprint, Code Clash, and Data Science Quest.</p></div>
+        <div class="portal-card"><div class="eyebrow">Chamber 03</div><h3>Design & Strategy</h3><p>UI/UX Design Sprint and Startup Pitch.</p></div>
+      </div>
+    </section>
+
+    <section id="view-checkout" class="view">
+      <div class="portal-card" style="max-width:520px;">
+        <div class="eyebrow">Chamber Access Pass</div>
+        <h3>Complete Registration</h3>
+        <p style="margin:0.75rem 0;color:rgba(242,239,233,0.8);">Selected: UI/UX Design Sprint — ₹100</p>
+        <button class="cta" style="margin-top:0.5rem;">Confirm & Pay (Mock)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>CONCEPT C: FRACTURED DIMENSIONS (PROTOTYPE)</span>
+    <span>LIGHTING: WARM TUNGSTEN APERTURES</span>
+  </footer>
+</div>
+
+<script type="module">
+import * as THREE from '/vendor/three.module.js';
+
+window.switchView = (name) => {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+  document.getElementById('view-' + name)?.classList.add('active');
+};
+document.querySelectorAll('.nav-btn').forEach(btn => btn.addEventListener('click', () => window.switchView(btn.dataset.view)));
+
+const canvas = document.getElementById('stage');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); } catch { renderer = null; }
+
+if (renderer) {
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(window.innerWidth, window.innerHeight);
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0e0f12);
+  scene.fog = new THREE.FogExp2(0x0e0f12, 0.06);
+
+  const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+  camera.position.set(0, 0.5, 9);
+
+  scene.add(new THREE.AmbientLight(0x7a9086, 0.4));
+  const tungsten = new THREE.PointLight(0xe6c280, 12, 25);
+  tungsten.position.set(0, 2, 2);
+  scene.add(tungsten);
+
+  const bronzeMat = new THREE.MeshStandardMaterial({ color: 0x262320, metalness: 0.85, roughness: 0.25 });
+  const frames = [];
+  for (let i = 0; i < 5; i++) {
+    const frame = new THREE.Mesh(new THREE.TorusGeometry(2.2 - i * 0.22, 0.08, 12, 4), bronzeMat);
+    frame.position.z = -i * 2.2;
+    frame.rotation.z = Math.PI / 4 + i * 0.12;
+    scene.add(frame);
+    frames.push(frame);
+  }
+
+  window.addEventListener('resize', () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  const tick = () => {
+    if (!reducedMotion) {
+      frames.forEach((f, idx) => { f.rotation.z += 0.0015 * (idx % 2 === 0 ? 1 : -1); });
+      requestAnimationFrame(tick);
+    }
+    renderer.render(scene, camera);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
+

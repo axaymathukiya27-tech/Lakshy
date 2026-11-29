@@ -1,0 +1,604 @@
+{
+  "datasetCounts": {
+    "users": 120,
+    "coordinators": 8,
+    "participants": 110,
+    "events": 12,
+    "teams": 25,
+    "registrations": 180,
+    "orders": 130,
+    "transactions": 130,
+    "coordinatorAssignments": 11
+  },
+  "backendPerformance": {
+    "coldSingleRunMs": 628.88,
+    "coldPayloadBytes": 11413,
+    "coldPayloadKb": 11.15,
+    "coldDbQueryCount": 30,
+    "warmDbQueryCount": 1,
+    "cacheHitVerified": true,
+    "coldOpTimings": [
+      {
+        "type": "query",
+        "model": "User",
+        "op": "findOne",
+        "ms": 30.16
+      },
+      {
+        "type": "query",
+        "model": "Event",
+        "op": "find",
+        "ms": 16.77
+      },
+      {
+        "type": "query",
+        "model": "Event",
+        "op": "find",
+        "ms": 26.6
+      },
+      {
+        "type": "query",
+        "model": "Event",
+        "op": "find",
+        "ms": 32.31
+      },
+      {
+        "type": "query",
+        "model": "User",
+        "op": "find",
+        "ms": 73.21
+      },
+      {
+        "type": "query",
+        "model": "Team",
+        "op": "countDocuments",
+        "ms": 154.32
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 156.52
+      },
+      {
+        "type": "aggregate",
+        "model": "Transaction",
+        "ms": 156.55
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 125.56
+      },
+      {
+        "type": "query",
+        "model": "Team",
+        "op": "countDocuments",
+        "ms": 161.48
+      },
+      {
+        "type": "aggregate",
+        "model": "Team",
+        "ms": 161.69
+      },
+      {
+        "type": "query",
+        "model": "Registration",
+        "op": "countDocuments",
+        "ms": 162.22
+      },
+      {
+        "type": "aggregate",
+        "model": "Transaction",
+        "ms": 163.61
+      },
+      {
+        "type": "aggregate",
+        "model": "Order",
+        "ms": 164.67
+      },
+      {
+        "type": "aggregate",
+        "model": "Transaction",
+        "ms": 166.21
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 167.57
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 174.41
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 150.55
+      },
+      {
+        "type": "query",
+        "model": "Order",
+        "op": "find",
+        "ms": 97.17
+      },
+      {
+        "type": "query",
+        "model": "Event",
+        "op": "find",
+        "ms": 107.19
+      },
+      {
+        "type": "query",
+        "model": "Team",
+        "op": "find",
+        "ms": 104.71
+      },
+      {
+        "type": "query",
+        "model": "Registration",
+        "op": "find",
+        "ms": 203.05
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 48.29
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 31.08
+      },
+      {
+        "type": "aggregate",
+        "model": "Team",
+        "ms": 11.31
+      },
+      {
+        "type": "aggregate",
+        "model": "Team",
+        "ms": 9.28
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 6.31
+      },
+      {
+        "type": "aggregate",
+        "model": "Registration",
+        "ms": 16.07
+      },
+      {
+        "type": "query",
+        "model": "User",
+        "op": "find",
+        "ms": 4.98
+      },
+      {
+        "type": "query",
+        "model": "Order",
+        "op": "find",
+        "ms": 9.2
+      }
+    ],
+    "cold30dStatsMs": {
+      "min": 70.5,
+      "median": 76.24,
+      "p95": 126.52,
+      "max": 126.52
+    },
+    "warm30dStatsMs": {
+      "min": 7.32,
+      "median": 8.27,
+      "p95": 9.61,
+      "max": 9.71
+    },
+    "filter7dColdStatsMs": {
+      "min": 36,
+      "median": 51.56,
+      "p95": 63.96,
+      "max": 63.96
+    },
+    "filter90dColdStatsMs": {
+      "min": 36.81,
+      "median": 50.67,
+      "p95": 86,
+      "max": 86
+    },
+    "eventFilterColdStatsMs": {
+      "min": 19.57,
+      "median": 22.33,
+      "p95": 25.19,
+      "max": 25.19
+    }
+  },
+  "frontendPerformance": {
+    "bundleMetrics": {
+      "entryJs": {
+        "file": "index-B9-ql1RS.js",
+        "bytes": 280527,
+        "kb": 273.95,
+        "gzipBytes": 88354,
+        "gzipKb": 86.28
+      },
+      "entryCss": {
+        "file": "index-7NWl_IQ5.css",
+        "bytes": 97282,
+        "kb": 95,
+        "gzipBytes": 17059,
+        "gzipKb": 16.66
+      },
+      "roleDashboardChunk": {
+        "file": "RoleDashboard-Be-7vc38.js",
+        "bytes": 35799,
+        "kb": 34.96,
+        "gzipBytes": 8862,
+        "gzipKb": 8.65
+      },
+      "heavyIsolatedChunks": [
+        {
+          "file": "Certificates-BCXOm5DN.js",
+          "bytes": 435414,
+          "kb": 425.21,
+          "gzipBytes": 141510,
+          "gzipKb": 138.19
+        },
+        {
+          "file": "Certificates-tn0RQdqM.css",
+          "bytes": 0,
+          "kb": 0,
+          "gzipBytes": 20,
+          "gzipKb": 0.02
+        },
+        {
+          "file": "html2canvas.esm-CBrSDip1.js",
+          "bytes": 202301,
+          "kb": 197.56,
+          "gzipBytes": 48033,
+          "gzipKb": 46.91
+        },
+        {
+          "file": "pdf-CXh85JJT.js",
+          "bytes": 453374,
+          "kb": 442.75,
+          "gzipBytes": 135111,
+          "gzipKb": 131.94
+        },
+        {
+          "file": "QRScanner-mKCT0iX4.js",
+          "bytes": 345999,
+          "kb": 337.89,
+          "gzipBytes": 103723,
+          "gzipKb": 101.29
+        },
+        {
+          "file": "xlsx-D_0l8YDs.js",
+          "bytes": 429487,
+          "kb": 419.42,
+          "gzipBytes": 143076,
+          "gzipKb": 139.72
+        }
+      ]
+    },
+    "initialLoad": {
+      "jsFilesRequested": [
+        "index-B9-ql1RS.js",
+        "RoleDashboard-Be-7vc38.js",
+        "GlassPanel-CZRprSEi.js",
+        "StatusBadge-Cd4vNDBf.js"
+      ],
+      "jsTransferredBytes": 319207,
+      "cssFilesRequested": [
+        "index-7NWl_IQ5.css"
+      ],
+      "cssTransferredBytes": 97474,
+      "apiRequestCount": 2,
+      "apiEndpoints": [
+        "/api/auth/me",
+        "/api/dashboard/command-centre?range=30d"
+      ],
+      "heavyChunksRequestedOnDashboard": false,
+      "domTiming": {
+        "domContentLoadedMs": 360,
+        "loadEventMs": 366
+      }
+    },
+    "requestsPerManualRefresh": 1,
+    "requestsPerFilterChange": 1,
+    "requestsPerAutoRefresh": 1
+  },
+  "nb1ResponsiveVerification": {
+    "viewports": [
+      {
+        "viewport": "360x800",
+        "width": 360,
+        "height": 800,
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "hasHorizontalOverflow": false,
+        "panels": [
+          {
+            "label": "Festival Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Registration Intelligence",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Revenue Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Event Performance",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Website Status",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Recent Registrations",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Operational Action Centre",
+            "present": true,
+            "fitsWidth": true
+          }
+        ],
+        "controls": [
+          {
+            "control": "Refresh",
+            "present": true,
+            "notClipped": true
+          },
+          {
+            "control": "Quick Actions",
+            "present": true,
+            "notClipped": true
+          }
+        ]
+      },
+      {
+        "viewport": "430x932",
+        "width": 430,
+        "height": 932,
+        "scrollWidth": 430,
+        "innerWidth": 430,
+        "hasHorizontalOverflow": false,
+        "panels": [
+          {
+            "label": "Festival Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Registration Intelligence",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Revenue Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Event Performance",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Website Status",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Recent Registrations",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Operational Action Centre",
+            "present": true,
+            "fitsWidth": true
+          }
+        ],
+        "controls": [
+          {
+            "control": "Refresh",
+            "present": true,
+            "notClipped": true
+          },
+          {
+            "control": "Quick Actions",
+            "present": true,
+            "notClipped": true
+          }
+        ]
+      },
+      {
+        "viewport": "1280x720",
+        "width": 1280,
+        "height": 720,
+        "scrollWidth": 1265,
+        "innerWidth": 1280,
+        "hasHorizontalOverflow": false,
+        "panels": [
+          {
+            "label": "Festival Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Registration Intelligence",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Revenue Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Event Performance",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Website Status",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Recent Registrations",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Operational Action Centre",
+            "present": true,
+            "fitsWidth": true
+          }
+        ],
+        "controls": [
+          {
+            "control": "Refresh",
+            "present": true,
+            "notClipped": true
+          },
+          {
+            "control": "Quick Actions",
+            "present": true,
+            "notClipped": true
+          }
+        ]
+      },
+      {
+        "viewport": "844x390_landscape",
+        "width": 844,
+        "height": 390,
+        "scrollWidth": 844,
+        "innerWidth": 844,
+        "hasHorizontalOverflow": false,
+        "panels": [
+          {
+            "label": "Festival Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Registration Intelligence",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Revenue Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Event Performance",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Website Status",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Recent Registrations",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Operational Action Centre",
+            "present": true,
+            "fitsWidth": true
+          }
+        ],
+        "controls": [
+          {
+            "control": "Refresh",
+            "present": true,
+            "notClipped": true
+          },
+          {
+            "control": "Quick Actions",
+            "present": true,
+            "notClipped": true
+          }
+        ]
+      },
+      {
+        "viewport": "932x430_landscape",
+        "width": 932,
+        "height": 430,
+        "scrollWidth": 932,
+        "innerWidth": 932,
+        "hasHorizontalOverflow": false,
+        "panels": [
+          {
+            "label": "Festival Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Registration Intelligence",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Revenue Overview",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Event Performance",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Website Status",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Recent Registrations",
+            "present": true,
+            "fitsWidth": true
+          },
+          {
+            "label": "Operational Action Centre",
+            "present": true,
+            "fitsWidth": true
+          }
+        ],
+        "controls": [
+          {
+            "control": "Refresh",
+            "present": true,
+            "notClipped": true
+          },
+          {
+            "control": "Quick Actions",
+            "present": true,
+            "notClipped": true
+          }
+        ]
+      }
+    ],
+    "mobileNavOpened": true,
+    "recentRegistrationNavigatedPath": "/registrations/6b0ac7c9c11369b1fe8d0331",
+    "runtimeErrorCount": 0
+  }
+}
