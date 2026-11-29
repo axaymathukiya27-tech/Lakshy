@@ -1,0 +1,121 @@
+/* Custom Cursor — Era-Aware */
+
+/* Only hide the OS cursor when the custom cursor is confirmed active.
+   JS adds this class after verifying the device is a true pointer device. */
+body.custom-cursor-active *,
+body.custom-cursor-active *::before,
+body.custom-cursor-active *::after {
+    cursor: none !important;
+}
+
+.cursor-outer,
+.cursor-inner {
+    touch-action: none;
+}
+
+/* Touch / coarse-only devices: always restore OS cursor and hide custom elements.
+   Note: hybrid devices (touchscreen laptops) may match both fine AND coarse,
+   so we check (pointer: coarse) which targets primary pointer only. */
+@media (pointer: coarse) {
+    body.custom-cursor-active *,
+    body.custom-cursor-active *::before,
+    body.custom-cursor-active *::after {
+        cursor: auto !important;
+    }
+    .cursor-outer,
+    .cursor-inner {
+        display: none !important;
+    }
+}
+
+.cursor-outer {
+    position: fixed;
+    width: 44px;
+    height: 44px;
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 9999;
+    transition: width 0.3s ease, height 0.3s ease, border-color 0.5s ease, box-shadow 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    will-change: left, top;
+}
+
+.cursor-tech-ring,
+.cursor-tech-ring-inner {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.cursor-tech-ring {
+    animation: rotate-cw 8s linear infinite;
+}
+
+.cursor-tech-ring-inner {
+    width: 80%;
+    height: 80%;
+    animation: rotate-ccw 4s linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes rotate-cw {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotate-ccw {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+.cursor-outer.cursor-hover {
+    width: 60px;
+    height: 60px;
+}
+
+.cursor-outer.cursor-hover .cursor-tech-ring {
+    animation-duration: 2s;
+}
+
+.cursor-inner {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10000;
+    transition: width 0.2s ease, height 0.2s ease, background-color 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    will-change: left, top;
+}
+
+.cursor-inner-dot {
+    width: 4px;
+    height: 4px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white, 0 0 5px white;
+}
+
+.cursor-inner.cursor-inner-hover {
+    width: 12px;
+    height: 12px;
+}

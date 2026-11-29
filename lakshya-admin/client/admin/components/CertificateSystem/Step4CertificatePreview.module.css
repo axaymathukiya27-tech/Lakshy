@@ -1,0 +1,14 @@
+/* Refactored to Tailwind in JSX */
+.container {}
+.card {}
+.description {}
+.previewSection {}
+.previewImage {}
+.navigation {}
+.navBtn {}
+.pageInfo {}
+.generationStatus {}
+.progressBar {}
+.progressFill {}
+.error {}
+.generateBtn {}

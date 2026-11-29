@@ -1,0 +1,86 @@
+[
+   
+    {
+        "_id": "69b2eaa58b7ea53b03528432",
+        "title": "Code Quest",
+        "slug": "code-quest",
+        "description": "Code Quest is a competitive programming challenge that tests participants' coding skills and problem-solving abilities. The event features a series of coding problems that participants must solve within a given time limit, promoting logical thinking and programming proficiency.",
+        "tagline": "Competitive Programming Challenge",
+        "category": "other",
+        "organizer": "Innovengers Innovation Cell & PMI Student Chapter, LDCE",
+        "venue": "Room 525, Siemens Lab",
+        "date": "19 April 2026",
+        "iconKey": "Bot",
+        "eventType": "team",
+        "isFlagship": false,
+        "capacity": 60,
+        "registrationFee": 170,
+        "isPaid": true,
+        "teamSizeMin": 1,
+        "teamSizeMax": 4,
+        "registrationDeadline": null,
+        "rulebookUrl": "https://drive.google.com/drive/folders/1FiPZZmOlxBqLgofWc6tPo6tVAJLOsE_l",
+        "rulebookDownloadUrl": "https://drive.google.com/drive/folders/1FiPZZmOlxBqLgofWc6tPo6tVAJLOsE_l",
+        "isRegistrationOpen": true,
+        "onSpotRegistration": true,
+        "coordinator": {
+            "name": "Almas Patidar",
+            "phone": "9978268711"
+        },
+        "production": null,
+        "extraFields": [],
+        "pricingConfig": {
+            "mode": "per_team",
+            "currency": "INR",
+            "perTeamAmount": 170
+        },
+        "participationConfig": {
+            "mode": "team",
+            "minMembers": 1,
+            "maxMembers": 4
+        },
+        "time": "Day 1 & Day 2  |  12:00 PM onwards",
+        "prizePool": "TBA",
+        "qfixUrl": "https://qfix.hdfcbank.com/portal/registration"
+    },
+    {
+        "_id": "a1b2c3d4e5f6a7b8c9d0e1fa",
+        "title": "Treasure Hunt",
+        "slug": "treasure-hunt",
+        "description": "A campus-wide treasure hunt where teams solve riddles, find hidden clues, and race to uncover the final prize. Tests teamwork, logic, and quick thinking.",
+        "tagline": "Campus-Wide Hunt",
+        "category": "other",
+        "organizer": "",
+        "venue": "LDCE Campus",
+        "date": "TBD",
+        "iconKey": "Compass",
+        "eventType": "team",
+        "isFlagship": false,
+        "capacity": 80,
+        "registrationFee": 75,
+        "isPaid": true,
+        "teamSizeMin": 5,
+        "teamSizeMax": 5,
+        "registrationDeadline": null,
+        "rulebookUrl": "",
+        "rulebookDownloadUrl": "",
+        "isRegistrationOpen": true,
+        "onSpotRegistration": true,
+        "coordinator": {
+            "name": "Himani",
+            "phone": "7600309399"
+        },
+        "production": null,
+        "extraFields": [],
+        "pricingConfig": {
+            "mode": "per_team",
+            "currency": "INR",
+            "perTeamAmount": 75
+        },
+        "participationConfig": {
+            "mode": "team",
+            "exactMembers": 5
+        },
+        "qfixUrl": "https://qfix.hdfcbank.com/portal/registration"
+    }
+]

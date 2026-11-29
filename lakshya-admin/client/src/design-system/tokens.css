@@ -1,0 +1,67 @@
+:root {
+  color-scheme: dark;
+
+  /* Core Titanium & Ice Palette */
+  --ti-midnight: #07121c;
+  --ti-abyss: #050a12;
+  --ti-smoked: #122633;
+  --ti-alloy: #29495e;
+  --ti-ice: #83d8ff;
+  --ti-arctic: #37b9f4;
+  --ti-silver: #d2e8f5;
+  --ti-platinum: #f2f8fc;
+  --ti-emerald: #42d99b;
+
+  /* Semantic Text */
+  --ti-text-primary: #f2f8fc;
+  --ti-text-secondary: #d2e8f5;
+  --ti-text-muted: #8faac0;
+  --ti-text-disabled: #5c7589;
+
+  /* Semantic Status */
+  --ti-success: #42d99b;
+  --ti-success-bg: rgba(34, 96, 74, 0.42);
+  --ti-success-border: rgba(66, 217, 155, 0.34);
+
+  --ti-warning: #fbbf24;
+  --ti-warning-bg: rgba(161, 118, 36, 0.30);
+  --ti-warning-border: rgba(251, 191, 36, 0.34);
+
+  --ti-danger: #fb7185;
+  --ti-danger-bg: rgba(159, 44, 62, 0.36);
+  --ti-danger-border: rgba(251, 113, 133, 0.38);
+
+  --ti-info: #83d8ff;
+  --ti-info-bg: rgba(41, 96, 130, 0.38);
+  --ti-info-border: rgba(131, 216, 255, 0.34);
+
+  /* Typography */
+  --ti-font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --ti-font-display: 'Outfit', 'Inter', system-ui, sans-serif;
+
+  /* Radii & Spacing */
+  --ti-radius-sm: 8px;
+  --ti-radius-md: 11px;
+  --ti-radius-lg: 16px;
+  --ti-radius-xl: 20px;
+  --ti-ctrl-h: 36px;
+
+  /* Shadows & Blur */
+  --ti-blur-sm: 10px;
+  --ti-blur-md: 16px;
+  --ti-blur-lg: 20px;
+  --ti-shadow-panel: 0 14px 32px rgba(0, 0, 0, 0.50);
+  --ti-shadow-elevated: 0 22px 48px rgba(0, 0, 0, 0.65);
+
+  /* Motion & Z-Index */
+  --ti-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ti-dur-fast: 150ms;
+  --ti-dur-med: 220ms;
+  --ti-z-env: -1;
+  --ti-z-dock: 25;
+  --ti-z-top: 30;
+  --ti-z-drawer: 45;
+  --ti-z-modal: 60;
+  --ti-z-toast: 80;
+}
+

@@ -1,0 +1,72 @@
+.glass-modern-container {
+    background: rgba(13, 25, 41, 0.4);
+    backdrop-filter: blur(24px);
+    box-shadow: 
+        0 10px 40px -10px rgba(0, 0, 0, 0.5),
+        inset 0 1px 1px rgba(255, 255, 255, 0.05),
+        inset 0 0 0 1px rgba(0, 212, 255, 0.05);
+    position: relative;
+}
+
+@keyframes neonPulse {
+    0%, 100% {
+        box-shadow: 0 0 15px rgba(0, 212, 255, 0.1);
+        border-color: rgba(0, 212, 255, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+        border-color: rgba(0, 212, 255, 0.5);
+    }
+}
+
+.animate-neon-pulse {
+    animation: neonPulse 4s infinite ease-in-out;
+}
+
+.vertical-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+@keyframes spinSlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+    animation: spinSlow 12s linear infinite;
+}
+
+/* Animations for modern entry */
+@keyframes floatUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-float-up {
+    animation: floatUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Scrollbar styling for modern aesthetics */
+.scrollbar-neon::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrollbar-neon::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.scrollbar-neon::-webkit-scrollbar-thumb {
+    background: rgba(0, 212, 255, 0.2);
+    border-radius: 10px;
+}
+
+.scrollbar-neon::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 212, 255, 0.4);
+}

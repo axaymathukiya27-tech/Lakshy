@@ -1,0 +1,19 @@
+/* Refactored to Tailwind in JSX */
+.container {}
+.card {}
+.description {}
+.content {}
+.section {}
+.fontSelect {}
+.fontUpload {}
+.select {}
+.fileName {}
+.controlGroup {}
+.input {}
+.colorInput {}
+.toggleGroup {}
+.toggleLabel {}
+.previewSection {}
+.previewImage {}
+.error {}
+.confirmBtn {}

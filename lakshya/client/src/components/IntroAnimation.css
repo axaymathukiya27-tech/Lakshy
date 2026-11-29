@@ -1,0 +1,307 @@
+/* ============================================================
+   INTRO ANIMATION — LAKSHYA HERITAGE THEME
+   ============================================================ */
+
+.intro-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000000;
+    overflow: hidden;
+    cursor: none;
+    backdrop-filter: blur(4px);
+}
+
+/* ---- Ambient Glows ---- */
+.intro-bg-glow-1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 70vmin;
+    height: 70vmin;
+    transform: translate(-50%, -50%) scale(0.3);
+    background: radial-gradient(circle, rgba(201, 147, 58, 0.18) 0%, rgba(139, 105, 20, 0.08) 40%, transparent 70%);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro-bg-glow-2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 90vmin;
+    height: 90vmin;
+    transform: translate(-50%, -50%) scale(0.3);
+    background: radial-gradient(circle, rgba(100, 60, 10, 0.12) 0%, rgba(50, 30, 5, 0.06) 50%, transparent 70%);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ---- Particle field ---- */
+.intro-particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: radial-gradient(circle, rgba(201, 147, 58, 0.9), transparent);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro-particle.large {
+    width: 4px;
+    height: 4px;
+    background: radial-gradient(circle, rgba(212, 166, 84, 1), rgba(201, 147, 58, 0.3));
+    box-shadow: 0 0 6px rgba(201, 147, 58, 0.6);
+}
+
+/* ---- Sanskrit Glyphs ---- */
+.intro-glyph {
+    position: absolute;
+    color: rgba(201, 147, 58, 0.15);
+    font-family: 'Playfair Display', serif;
+    opacity: 0;
+    pointer-events: none;
+    user-select: none;
+    text-shadow: 0 0 10px rgba(201, 147, 58, 0.1);
+}
+
+/* ---- Outer Mandala (slow clockwise) ---- */
+.intro-mandala-outer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: min(75vmin, 600px);
+    height: min(75vmin, 600px);
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro-mandala-outer svg {
+    width: 100%;
+    height: 100%;
+}
+
+.intro-geometry-line {
+    fill: none;
+    stroke: rgba(201, 147, 58, 0.25);
+    stroke-width: 0.6;
+    stroke-linecap: round;
+}
+
+.intro-geometry-circle {
+    fill: none;
+    stroke: rgba(201, 147, 58, 0.3);
+    stroke-width: 0.8;
+}
+
+/* ---- Inner Mandala (fast counter-clockwise) ---- */
+.intro-mandala-inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: min(40vmin, 320px);
+    height: min(40vmin, 320px);
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro-mandala-inner svg {
+    width: 100%;
+    height: 100%;
+}
+
+.intro-inner-circle {
+    fill: none;
+    stroke: rgba(212, 166, 84, 0.35);
+    stroke-width: 1;
+}
+
+/* ---- Lens Flare ---- */
+.intro-flare {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200px;
+    height: 200px;
+    transform: translate(-50%, -50%) scale(0.2);
+    background: radial-gradient(circle,
+            rgba(255, 230, 180, 1) 0%,
+            rgba(201, 147, 58, 0.6) 30%,
+            rgba(201, 147, 58, 0.2) 60%,
+            transparent 80%);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+    mix-blend-mode: screen;
+}
+
+/* ---- Title Block ---- */
+.intro-title-wrap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: min(90vw, 700px);
+    z-index: 10;
+    pointer-events: none;
+}
+
+.intro-title {
+    font-family: 'Cinzel', 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: clamp(3.5rem, 10vw, 7rem);
+    background: linear-gradient(135deg,
+            #8B6914 0%,
+            #C9933A 20%,
+            #F5E6C8 40%,
+            #D4A654 60%,
+            #C9933A 80%,
+            #8B6914 100%);
+    background-size: 200% 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 0.15em;
+    opacity: 0;
+    transform: scale(0.6);
+    text-shadow: none;
+    filter: drop-shadow(0 0 30px rgba(201, 147, 58, 0.4));
+}
+
+.intro-subtitle {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    color: rgba(212, 166, 84, 0.85);
+    letter-spacing: 0.3em;
+    font-weight: 400;
+    opacity: 0;
+    transform: translateY(10px);
+    margin-top: 0.5rem;
+}
+
+.intro-tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(0.75rem, 1.8vw, 1rem);
+    color: rgba(201, 147, 58, 0.6);
+    letter-spacing: 0.25em;
+    font-style: italic;
+    opacity: 0;
+    transform: translateY(8px);
+    margin-top: 0.8rem;
+    text-transform: uppercase;
+}
+
+/* Rule lines */
+.intro-rule-line {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(201, 147, 58, 0.6), transparent);
+    margin: 0.6rem 0;
+    transform: scaleX(0);
+    opacity: 0;
+    transform-origin: center;
+}
+
+.intro-rule-top {
+    margin-bottom: 1.5rem;
+}
+
+.intro-rule-top-2 {
+    width: 60%;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(90deg, transparent, rgba(201, 147, 58, 0.3), transparent);
+}
+
+.intro-rule-bottom {
+    margin-top: 1.5rem;
+}
+
+.intro-rule-bottom-2 {
+    width: 60%;
+    margin: 0 auto;
+    background: linear-gradient(90deg, transparent, rgba(201, 147, 58, 0.3), transparent);
+}
+
+/* ---- Enter Button ---- */
+.intro-enter-wrap {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.intro-enter-btn {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(201, 147, 58, 0.9);
+    background: transparent;
+    border: 1px solid rgba(201, 147, 58, 0.4);
+    padding: 0.9rem 2.2rem;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ---------- Mobile adjustments ---------- */
+@media (max-width: 640px) {
+    .intro-title {
+        letter-spacing: 0.08em;
+    }
+    .intro-subtitle {
+        letter-spacing: 0.2em;
+    }
+    .intro-enter-wrap {
+        bottom: 8%;
+    }
+    .intro-enter-btn {
+        font-size: 0.8rem;
+        padding: 0.8rem 1.8rem;
+    }
+}
+
+.intro-enter-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(201, 147, 58, 0.08), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+}
+
+.intro-enter-btn:hover {
+    color: rgba(245, 230, 200, 1);
+    border-color: rgba(201, 147, 58, 0.8);
+    background: rgba(201, 147, 58, 0.08);
+    box-shadow: 0 0 30px rgba(201, 147, 58, 0.2), inset 0 0 20px rgba(201, 147, 58, 0.05);
+    letter-spacing: 0.4em;
+}
+
+.intro-enter-btn:hover::before {
+    transform: translateX(100%);
+}
+
+/* ---- Exit Flash ---- */
+.intro-exit-flash {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(255, 230, 180, 0.95), rgba(201, 147, 58, 0.6), transparent 80%);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 100;
+}

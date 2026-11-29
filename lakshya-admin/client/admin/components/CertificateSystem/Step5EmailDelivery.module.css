@@ -1,0 +1,23 @@
+/* Refactored to Tailwind in JSX */
+.container {}
+.card {}
+.description {}
+.emailConfig {}
+.section {}
+.input {}
+.textarea {}
+.previewBtn {}
+.previewEmail {}
+.error {}
+.sendBtn {}
+.progressSection {}
+.stats {}
+.stat {}
+.success {}
+.failed {}
+.statLabel {}
+.statValue {}
+.failedList {}
+.retryBtn {}
+.successMessage {}
+

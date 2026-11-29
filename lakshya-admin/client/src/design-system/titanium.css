@@ -1,0 +1,459 @@
+/* ===== Titanium & Ice Spatial Environment ===== */
+.ti-environment {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: var(--ti-z-env);
+  background:
+    radial-gradient(ellipse 56% 42% at 67% 28%, rgba(24, 62, 88, 0.46) 0%, transparent 62%),
+    radial-gradient(ellipse 40% 34% at 12% 78%, rgba(26, 70, 92, 0.34) 0%, transparent 56%),
+    linear-gradient(148deg, #0b1c2a 0%, #050b14 54%, #0b2030 100%);
+}
+.ti-env-backdrop {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 45%, rgba(5, 11, 20, 0.18) 0%, rgba(4, 9, 16, 0.55) 100%);
+}
+.ti-env-arch {
+  position: absolute;
+  border-radius: 26px;
+  border: 1px solid rgba(141, 223, 255, 0.24);
+  background: linear-gradient(135deg, rgba(145, 221, 255, 0.09), rgba(169, 221, 255, 0.015) 50%, rgba(77, 166, 211, 0.08));
+  box-shadow: inset 2px 2px 6px rgba(193, 240, 255, 0.14), inset -3px -3px 22px rgba(94, 202, 255, 0.06), 0 30px 70px rgba(0, 0, 0, 0.55);
+}
+.ti-env-arch-left {
+  width: 170px;
+  height: 64vh;
+  left: -36px;
+  top: 16vh;
+  transform: perspective(900px) rotateY(14deg) skewY(7deg);
+  border-right: 1.5px solid rgba(168, 232, 255, 0.34);
+}
+.ti-env-arch-right {
+  width: 48vw;
+  max-width: 760px;
+  height: 48vh;
+  right: -3vw;
+  top: 10vh;
+  transform: perspective(1000px) rotateY(-10deg) skewY(-5deg);
+  border-left: 1.5px solid rgba(196, 242, 255, 0.38);
+  box-shadow: inset -3px 0 22px rgba(127, 221, 255, 0.18), 0 0 32px rgba(101, 216, 255, 0.10);
+}
+.ti-env-arch-front {
+  width: 68vw;
+  max-width: 960px;
+  height: 24vh;
+  left: 16vw;
+  bottom: 4vh;
+  transform: perspective(900px) rotateX(16deg) skewY(-2.5deg);
+  border-top: 1px solid rgba(162, 226, 255, 0.28);
+}
+.ti-env-orbit-wrap {
+  position: absolute;
+  width: min(440px, 44vw);
+  height: min(440px, 44vw);
+  left: 48%;
+  top: 6%;
+  transform: translateX(-15%);
+}
+.ti-env-orbit-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.90;
+}
+.ti-env-horizon {
+  position: absolute;
+  bottom: 2%;
+  left: 18%;
+  width: 64%;
+  height: 9%;
+  border-radius: 50%;
+  background: linear-gradient(180deg, rgba(20, 45, 64, 0.55), rgba(7, 19, 33, 0.85) 58%, rgba(40, 81, 106, 0.45));
+  border-bottom: 3px solid rgba(177, 239, 255, 0.65);
+  box-shadow: 0 9px 26px rgba(105, 217, 255, 0.24), inset 0 -6px 16px rgba(116, 207, 255, 0.18);
+  transform: perspective(500px) rotateX(22deg);
+}
+
+/* Adaptive route-driven spatial environment variants */
+.ti-env-variant-management .ti-env-orbit-svg {
+  opacity: 0.42;
+}
+.ti-env-variant-management .ti-env-arch {
+  opacity: 0.52;
+}
+.ti-env-variant-management .ti-env-horizon {
+  opacity: 0.45;
+}
+.ti-env-variant-editor .ti-env-orbit-wrap,
+.ti-env-variant-editor .ti-env-horizon {
+  opacity: 0.22;
+}
+.ti-env-variant-editor .ti-env-arch {
+  opacity: 0.28;
+}
+.ti-env-variant-auth .ti-env-orbit-wrap {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -52%);
+  opacity: 0.72;
+}
+
+/* ===== Physical Glass Material Hierarchy ===== */
+.ti-glass-primary,
+.ti-glass-analytics,
+.ti-glass-data,
+.ti-glass-top,
+.ti-glass-dock,
+.ti-glass-dialog,
+.ti-glass-drawer,
+.ti-glass-menu {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid transparent;
+  color: var(--ti-text-primary);
+}
+
+.ti-glass-primary::before,
+.ti-glass-analytics::before,
+.ti-glass-data::before,
+.ti-glass-top::before,
+.ti-glass-dock::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background:
+    radial-gradient(ellipse 56% 40% at 8% 0%, rgba(184, 239, 255, 0.14), transparent 56%),
+    radial-gradient(ellipse 46% 36% at 98% 100%, rgba(147, 228, 255, 0.10), transparent 54%);
+}
+
+.ti-glass-primary::after,
+.ti-glass-analytics::after,
+.ti-glass-top::after {
+  content: '';
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 245, 255, 0.58), transparent);
+  pointer-events: none;
+}
+
+.ti-glass-primary {
+  border-radius: var(--ti-radius-lg);
+  background:
+    linear-gradient(148deg, rgba(32, 65, 86, 0.72), rgba(14, 33, 48, 0.78) 42%, rgba(9, 22, 35, 0.86) 80%, rgba(28, 59, 80, 0.72)) padding-box,
+    linear-gradient(145deg, rgba(197, 242, 255, 0.62), rgba(78, 134, 160, 0.34) 28%, rgba(36, 68, 82, 0.48) 58%, rgba(139, 220, 250, 0.52)) border-box;
+  box-shadow: inset 0 1px 1px rgba(240, 252, 255, 0.36), inset 3px 1px 13px rgba(165, 233, 255, 0.10), inset -3px -4px 15px rgba(112, 216, 255, 0.12), 0 12px 28px rgba(0, 0, 0, 0.50);
+  backdrop-filter: blur(var(--ti-blur-md));
+}
+
+.ti-glass-analytics {
+  border-radius: var(--ti-radius-lg);
+  background:
+    linear-gradient(152deg, rgba(24, 52, 72, 0.76), rgba(11, 25, 38, 0.84) 48%, rgba(8, 18, 29, 0.88)) padding-box,
+    linear-gradient(145deg, rgba(186, 235, 255, 0.48), rgba(66, 118, 148, 0.28) 42%, rgba(142, 216, 250, 0.38)) border-box;
+  box-shadow: inset 0 1px 0 rgba(226, 248, 255, 0.28), inset 0 -6px 16px rgba(96, 204, 255, 0.08), var(--ti-shadow-panel);
+  backdrop-filter: blur(var(--ti-blur-md));
+}
+
+.ti-glass-data {
+  border-radius: var(--ti-radius-lg);
+  background:
+    linear-gradient(155deg, rgba(18, 39, 56, 0.76), rgba(10, 22, 34, 0.84) 55%, rgba(7, 16, 26, 0.88)) padding-box,
+    linear-gradient(145deg, rgba(168, 226, 252, 0.36), rgba(54, 98, 126, 0.24) 50%, rgba(126, 202, 240, 0.30)) border-box;
+  box-shadow: inset 0 1px 0 rgba(212, 244, 255, 0.22), var(--ti-shadow-panel);
+  backdrop-filter: blur(var(--ti-blur-sm));
+}
+
+.ti-glass-top {
+  border-radius: var(--ti-radius-lg);
+  background:
+    linear-gradient(160deg, rgba(34, 68, 90, 0.76), rgba(13, 30, 44, 0.84) 68%, rgba(18, 40, 56, 0.80)) padding-box,
+    linear-gradient(135deg, rgba(184, 236, 255, 0.56), rgba(52, 92, 116, 0.36) 48%, rgba(136, 212, 248, 0.44)) border-box;
+  box-shadow: inset 0 1px 0 rgba(232, 250, 255, 0.34), 0 10px 24px rgba(0, 0, 0, 0.46);
+  backdrop-filter: blur(var(--ti-blur-md));
+}
+
+.ti-glass-dock {
+  border-radius: var(--ti-radius-xl);
+  background:
+    linear-gradient(145deg, rgba(48, 88, 112, 0.72), rgba(14, 32, 47, 0.84) 36%, rgba(18, 42, 58, 0.82) 78%, rgba(44, 86, 108, 0.74)) padding-box,
+    linear-gradient(145deg, rgba(190, 238, 255, 0.62), rgba(64, 112, 138, 0.38) 38%, rgba(42, 78, 102, 0.48) 72%, rgba(170, 232, 255, 0.54)) border-box;
+  box-shadow: inset 3px 1px 12px rgba(182, 238, 255, 0.16), inset 0 -6px 14px rgba(176, 239, 255, 0.22), 0 17px 30px rgba(0, 0, 0, 0.52), 0 0 20px rgba(131, 216, 255, 0.14);
+  backdrop-filter: blur(var(--ti-blur-md));
+}
+
+.ti-glass-dialog,
+.ti-glass-drawer,
+.ti-glass-menu {
+  border-radius: var(--ti-radius-lg);
+  background:
+    linear-gradient(155deg, rgba(20, 42, 59, 0.94), rgba(9, 20, 32, 0.96) 60%, rgba(6, 14, 24, 0.98)) padding-box,
+    linear-gradient(145deg, rgba(188, 236, 255, 0.54), rgba(60, 104, 128, 0.34) 48%, rgba(144, 218, 252, 0.42)) border-box;
+  box-shadow: inset 0 1px 0 rgba(226, 248, 255, 0.30), var(--ti-shadow-elevated);
+  backdrop-filter: blur(var(--ti-blur-lg));
+}
+
+/* ===== Application Shell Layout ===== */
+.ti-shell {
+  max-width: 1720px;
+  margin: 0 auto;
+  padding: 16px 22px 34px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 16px 20px;
+  min-height: 100vh;
+}
+.ti-top {
+  grid-column: 1 / -1;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 16px;
+  position: sticky;
+  top: 12px;
+  z-index: var(--ti-z-top);
+}
+.ti-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+.ti-brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  object-fit: contain;
+  background: rgba(12, 28, 42, 0.88);
+  border: 1px solid rgba(164, 228, 255, 0.36);
+  padding: 3px;
+}
+.ti-brand-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.08;
+}
+.ti-brand-copy strong {
+  font-family: var(--ti-font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ti-platinum);
+}
+.ti-brand-copy span {
+  font-size: 9px;
+  letter-spacing: 0.20em;
+  font-weight: 700;
+  color: var(--ti-ice);
+}
+.ti-top-sep {
+  width: 1px;
+  height: 24px;
+  background: linear-gradient(180deg, transparent, rgba(164, 224, 252, 0.30), transparent);
+  flex-shrink: 0;
+}
+.ti-search-trigger {
+  flex: 1;
+  max-width: 520px;
+  height: var(--ti-ctrl-h);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: linear-gradient(160deg, rgba(16, 38, 54, 0.78), rgba(8, 20, 32, 0.88));
+  border: 1px solid rgba(148, 216, 248, 0.28);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.42);
+  color: var(--ti-silver);
+  font-size: 13px;
+  min-width: 0;
+  text-align: left;
+  transition: border-color var(--ti-dur-fast) ease;
+}
+.ti-search-trigger:hover {
+  border-color: rgba(158, 226, 255, 0.56);
+}
+.ti-search-trigger-text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ti-kbd {
+  background: rgba(136, 216, 255, 0.16);
+  padding: 2px 7px;
+  border: 1px solid rgba(164, 228, 255, 0.32);
+  border-radius: 6px;
+  font-size: 11px;
+  color: #dff4ff;
+  flex-shrink: 0;
+}
+.ti-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* ===== Floating Dock ===== */
+.ti-dock {
+  position: sticky;
+  top: 82px;
+  align-self: start;
+  width: 66px;
+  max-height: calc(100vh - 102px);
+  display: flex;
+  flex-direction: column;
+  padding: 10px 9px;
+  gap: 3px;
+  overflow-y: auto;
+  overflow-x: visible;
+  z-index: var(--ti-z-dock);
+  transition: width var(--ti-dur-med) var(--ti-ease);
+}
+.ti-dock.expanded {
+  width: 214px;
+}
+.ti-dock-sep {
+  height: 1px;
+  margin: 4px 6px;
+  background: linear-gradient(90deg, transparent, rgba(156, 220, 250, 0.30), transparent);
+}
+.ti-dock-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 38px;
+  padding: 0 11px;
+  border-radius: 10px;
+  color: #cbe4f3;
+  text-decoration: none;
+  position: relative;
+  transition: background var(--ti-dur-fast) ease, color var(--ti-dur-fast) ease;
+  flex-shrink: 0;
+}
+.ti-dock.expanded .ti-dock-item {
+  justify-content: flex-start;
+}
+.ti-dock-item:hover {
+  background: rgba(136, 216, 255, 0.14);
+  color: var(--ti-platinum);
+}
+.ti-dock-item.active {
+  background: linear-gradient(142deg, #a5eaff, #319dd6 54%, #1e567c);
+  box-shadow: inset 0 0 0 1px rgba(224, 249, 255, 0.70), 0 0 17px rgba(106, 216, 255, 0.44);
+  color: #041824;
+  font-weight: 600;
+}
+.ti-dock-label {
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ===== Main Content Region ===== */
+.ti-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Responsive Shell ===== */
+@media (max-width: 960px) {
+  .ti-shell {
+    display: block;
+    padding: 10px 12px 86px;
+  }
+  .ti-top {
+    position: sticky;
+    top: 8px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .ti-top-sep {
+    display: none;
+  }
+  .ti-search-trigger {
+    order: 3;
+    flex: 1 0 100%;
+    max-width: none;
+  }
+  .ti-top-actions {
+    margin-left: auto;
+  }
+  .ti-dock,
+  .ti-dock.expanded {
+    position: fixed;
+    bottom: 10px;
+    top: auto;
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-height: none;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px;
+    padding: 7px 9px;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  .ti-dock-sep,
+  .ti-dock-toggle,
+  .ti-dock-label {
+    display: none;
+  }
+  .ti-dock-item {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    justify-content: center;
+  }
+  .ti-env-arch-left,
+  .ti-env-horizon {
+    display: none;
+  }
+  .ti-env-orbit-wrap {
+    width: 250px;
+    height: 250px;
+    left: 42%;
+    top: 8%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .ti-glass-primary,
+  .ti-glass-analytics,
+  .ti-glass-data,
+  .ti-glass-top,
+  .ti-glass-dock,
+  .ti-glass-dialog,
+  .ti-glass-drawer,
+  .ti-glass-menu {
+    background-color: #0e2030;
+  }
+}

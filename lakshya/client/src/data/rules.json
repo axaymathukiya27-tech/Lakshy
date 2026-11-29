@@ -1,0 +1,359 @@
+[
+  {
+    "slug": "atv-racing",
+    "event": "ATV Racing",
+    "introduction": "Welcome to the mud and metal arena. ATV Racing tests not just speed, but engineering resilience and driver skill.",
+    "general_rules": [
+      "Each team must design and build their own ATV according to official specifications.",
+      "Safety gear is mandatory for all drivers during practice and race sessions.",
+      "Standard fuel will be provided; no additives allowed."
+    ],
+    "technical_specifications": [
+      "Max engine capacity: 250cc.",
+      "Wheelbase must not exceed 1.5 meters.",
+      "Must include a functional kill switch and brakes on all four wheels."
+    ],
+    "judging_criteria": [
+      "Time Trial Score (60%)",
+      "Design and Innovation (20%)",
+      "Sustainability and Material Choice (20%)"
+    ]
+  },
+  {
+    "slug": "drone-grand-prix",
+    "event": "Drone Grand Prix",
+    "introduction": "Reach for the skies in the Drone Grand Prix. Precision and stability are your best allies.",
+    "general_rules": [
+      "Drones must be custom-built; ready-made drones are not allowed.",
+      "Safety and Airworthiness inspection is mandatory before competition.",
+      "Only one designated pilot may operate the drone throughout the event.",
+      "No technical modifications allowed after the Trial Round.",
+      "Teams must bring their own batteries and repair kits.",
+      "No signal interference or jamming allowed.",
+      "Any unsafe drone configuration will result in disqualification."
+    ],
+    "technical_specifications": [
+      "Maximum allowable dimensions: 350 mm × 350 mm.",
+      "A dimensional tolerance of ±15% is permitted.",
+      "The dimensions are measured from motor to motor.",
+      "The minimum frame size requirement of 5 inches shall remain mandatory.",
+      "Maximum weight: 1.2 kg including battery.",
+      "Battery: Maximum 6S LiPo (22.2V).",
+      "FPV systems must be interference-safe."
+    ],
+    "judging_criteria": [
+      "Scoring based on points and completion time.",
+      "Highest score wins.",
+      "Tie-breaker: fastest completion time.",
+      "If tie persists, a tie-breaker round will be conducted."
+    ],
+    "paths": [
+      "Path 1: Gauntlet – 5 obstacles, 10 points each, -5 penalty per collision.",
+      "Path 2: Precision – 5 obstacles, 5 points each, -3 penalty per collision.",
+      "Path 3: Payload – 2 blocks, 20 points each, max 3 lift attempts.",
+      "Path 4: Maze – 50 points total, -5 per wall touch, -10 skip penalty."
+    ],
+    "penalties_and_rules": [
+      "Drone damage during heat leads to disqualification.",
+      "Weapons or harmful attachments lead to immediate disqualification.",
+      "Battery failure: 120 seconds allowed for replacement.",
+      "Race clock continues during battery replacement (swap time deducted).",
+      "Resume from last checkpoint after battery change.",
+      "Skipping checkpoint results in 10-point penalty."
+    ],
+    "team_details": [
+      "Team size: 1–5 members.",
+      "Registration fee: 400 per team."
+    ]
+  },
+  {
+    "slug": "24-hours-hackathon",
+    "event": "Tark Shastra - 24 Hour Hackathon",
+    "introduction": "The ultimate coding marathon where innovation meets endurance. [REGISTRATIONS CLOSED]",
+    "general_rules": [
+      "Participants must carry valid college ID.",
+      "Report 15 minutes before event start.",
+      "No unfair means or malpractice allowed.",
+      "Judges' decision is final.",
+      "Maintain discipline and decorum.",
+      "Phones must be silent unless required.",
+      "Damage to property is participant responsibility.",
+      "Organizers may modify/cancel event."
+    ],
+    "technical_specifications": [
+      "All code must be written within 24 hours.",
+      "No pre-built or copied projects allowed.",
+      "Teams must bring laptops and accessories.",
+      "Internet may be provided.",
+      "Project must be submitted on time.",
+      "Project demo/presentation is mandatory."
+    ],
+    "judging_criteria": [
+      "Technical Complexity",
+      "Innovation",
+      "UI/UX",
+      "Presentation"
+    ]
+  },
+  {
+    "slug": "structural-survival",
+    "event": "Structural Survival",
+    "introduction": "Build a structurally efficient bridge using limited materials and maximize load-bearing efficiency.",
+    "general_rules": [
+      "Building time: 11:30 AM – 4:00 PM on 18/04/26.",
+      "At least one member must be present during testing (10:00 AM – 1:00 PM on 19/04/26).",
+      "Only provided kit materials allowed.",
+      "No extra materials permitted.",
+      "Bridge must be straight and not deflected.",
+      "Duplicate designs not allowed.",
+      "Failure to meet criteria leads to disqualification.",
+      "5-minute design presentation required.",
+      "Maintain discipline and cleanliness.",
+      "Improper disposal of bridge reduces marks or leads to disqualification."
+    ],
+    "technical_specifications": [
+      "Kit includes: round sticks, ice cream sticks, Fevicol, Feviquick, thread, cutter.",
+      "Exact quantity provided on competition day.",
+      "80cm overall span",
+      "60cm clear pan for loading",
+      "Width: 10–12 cm.",
+      "Geometry must be structurally feasible.",
+      "Efficiency = (Load / Self Weight) × Glue Factor.",
+      "Glue Factor = 1 + (remaining Fevicol / total Fevicol)."
+    ],
+    "judging_criteria": [
+      "Efficiency (70 marks)",
+      "Geometry (15 marks)",
+      "Concept Explanation (15 marks)"
+    ]
+  },
+  {
+    "slug": "rapid-cad-arena",
+    "event": "Rapid CAD Arena",
+    "introduction": "A competitive CAD modelling event testing precision, speed, and technical understanding.",
+    "general_rules": [
+      "Individual or team of max 2 members.",
+      "Participants must bring laptops.",
+      "Allowed software: SolidWorks, Fusion 360, Siemens NX.",
+      "Internet restricted.",
+      "Problem statements revealed at start.",
+      "Late submissions not accepted.",
+      "Plagiarism leads to disqualification."
+    ],
+    "technical_specifications": [
+      "Includes 2D drafting and 3D modelling.",
+      "Progressive rounds with increasing difficulty."
+    ],
+    "judging_criteria": [
+      "Accuracy (40%)",
+      "Dimensional Correctness (35%)",
+      "Completion Time (25%)"
+    ]
+  },
+  {
+    "slug": "roborush",
+    "event": "Robo Rush",
+    "introduction": "FPV-based robot racing on challenging off-road terrain requiring skill, design, and strategy.",
+    "general_rules": [
+      "Team size: 4–6 members.",
+      "Robot must be FPV controlled.",
+      "Technical inspection mandatory.",
+      "Qualification required for finals.",
+      "Knockout format in final races."
+    ],
+    "technical_specifications": [
+      "Max size: 40 x 40 x 30 cm.",
+      "Max battery: 24V.",
+      "Must include FPV system.",
+      "Wireless control only.",
+      "Must have physical and remote kill switches.",
+      "No harmful structures allowed."
+    ],
+    "track_details": [
+      "Includes slopes (up to 35°), rocks (6 cm), mud, tunnels, uneven surfaces.",
+      "Track width: 2.5 meters.",
+      "Multiple terrain types used."
+    ],
+    "judging_criteria": [
+      "Completion time",
+      "Race position",
+      "Driving skill",
+      "Safety compliance"
+    ],
+    "violations": [
+      "Intentional collision",
+      "Leaving track repeatedly",
+      "Unsafe driving",
+      "Ignoring referee"
+    ]
+  },
+  {
+    "slug": "auction-and-creation",
+    "event": "Auction & Creation",
+    "introduction": "A strategic multi-stage event combining quiz, auction, design, and racing.",
+    "general_rules": [
+      "Report 15 minutes before each round.",
+      "No unfair means allowed.",
+      "Judges’ decisions are final.",
+      "Maintain discipline."
+    ],
+    "technical_specifications": [
+      "Round 1: Technical Quiz (one attempt).",
+      "Round 2: Auction using earned points.",
+      "Round 3: Model building using purchased components.",
+      "Round 4: Final race."
+    ],
+    "rules": [
+      "No component exchange between teams.",
+      "Only auction components allowed.",
+      "No repair after race starts.",
+      "Equipment must be returned after event."
+    ],
+    "judging_criteria": [
+      "Quiz score",
+      "Auction strategy",
+      "Model design",
+      "Race performance"
+    ]
+  },
+  {
+    "slug": "aero-struct-challenges",
+    "event": "SAE Aero-Struct Challenge",
+    "introduction": "A two-stage engineering challenge testing structural strength and aerodynamic stability using limited materials and practical design approaches. [REGISTRATIONS CLOSED]",
+    "general_rules": [
+      "Participants must carry a valid college ID card at all times.",
+      "Participants must report at least 15 minutes before the event.",
+      "Unfair means or misconduct leads to disqualification.",
+      "Judges' decisions are final and binding.",
+      "Maintain discipline and respect all participants and staff.",
+      "Mobile phones must be silent unless required.",
+      "Any damage to property is the team's responsibility.",
+      "Organizers may modify or cancel the event if needed."
+    ],
+    "team_details": [
+      "Each team must consist of 2–5 members.",
+      "All members must belong to the same institute.",
+      "Each team must appoint one team leader."
+    ],
+    "rounds": [
+      "Round 1 – Chassis Strength Test",
+      "Round 2 – Aerodynamic Stability Challenge (only for qualified teams)"
+    ],
+    "round_1_details": {
+      "name": "Chassis Strength Test",
+      "materials_provided": [
+        "Popsicle sticks / spokes",
+        "Adhesive (glue) / thread",
+        "Motor, battery",
+        "Wheels"
+      ],
+      "construction_rules": [
+        "Only provided materials are allowed.",
+        "Chassis must be built within the given time limit.",
+        "No external reinforcement allowed.",
+        "Chassis must be self-supporting."
+      ],
+      "testing_method": [
+        "Incremental weights will be applied.",
+        "Load applied at the center using a standard plate."
+      ],
+      "judging_criteria": [
+        "Load Bearing Capacity",
+        "Material Efficiency (minimum material, maximum strength)"
+      ],
+      "qualification_rule": [
+        "Chassis must sustain a minimum load to qualify for Round 2."
+      ]
+    },
+    "round_2_details": {
+      "name": "Aerodynamic Stability Challenge",
+      "materials_provided": [
+        "Paper sheets / cardboard",
+        "Tape",
+        "Scissors (shared)"
+      ],
+      "construction_rules": [
+        "Design must be completed within the time limit.",
+        "Only provided materials allowed.",
+        "Structure must be stable and properly assembled."
+      ],
+      "testing_method": [
+        "Structure placed on smooth whiteboard.",
+        "Fan used to generate airflow from 1 meter distance.",
+        "Straight-line stability observed."
+      ],
+      "judging_criteria": [
+        "Resistance to airflow",
+        "Structural stability",
+        "Movement behavior (slide/flip/stability)",
+        "Surface smoothness",
+        "Design quality and aesthetics",
+        "Engineering approach"
+      ]
+    },
+    "technical_specifications": [
+      "Maximum dimensions: 40 cm × 40 cm × 40 cm.",
+      "Fixed quantity of glue will be provided.",
+      "Excess glue usage will result in penalties."
+    ],
+    "time_limits": [
+      "Round 1: 100–120 minutes",
+      "Round 2: 100–120 minutes",
+      "Late submissions will not be accepted."
+    ],
+    "additional_rules": [
+      "Participants must maintain discipline.",
+      "Teams must not disturb others.",
+      "Only judges/coordinators can perform testing.",
+      "No modification allowed during testing.",
+      "Aerodynamic testing done under constant airflow conditions."
+    ],
+    "disqualification_conditions": [
+      "Use of unauthorized materials.",
+      "Pre-built or partially built structures.",
+      "Violation of discipline or rules."
+    ],
+    "tie_breaking": [
+      "Higher load-bearing capacity is prioritized.",
+      "If tie persists, material efficiency is considered.",
+      "Final decision rests with judges."
+    ]
+  },
+  {
+    "slug": "renewable-remakers",
+    "event": "Renewable ReMakers",
+    "introduction": "Turn scraps into sparks of brilliance. This event celebrates creativity, sustainability, and engineering by transforming waste into functional innovations.",
+    "general_rules": [
+      "Participants must carry a valid college ID card at all times during the event.",
+      "Participants must report at least 15 minutes before the event.",
+      "Use of unfair means or misconduct leads to disqualification.",
+      "Judges' decisions are final and binding.",
+      "Maintain discipline and respect all participants and staff.",
+      "Mobile phones must be silent unless required.",
+      "Any damage to property is the team's responsibility.",
+      "Organizers may modify or cancel the event if needed."
+    ],
+    "team_details": [
+      "Each team must consist of 1 to 3 members."
+    ],
+    "event_rules": [
+      "Working models or prototypes must focus on transforming waste materials into useful products.",
+      "Participants are encouraged to use household waste and discarded materials.",
+      "Teams must demonstrate technical feasibility and working principles.",
+      "Presentation/execution duration may extend up to 6 hours.",
+      "Ready-made or commercial units are not allowed.",
+      "Partially built models are allowed but must be assembled at the venue.",
+      "Participants must maintain cleanliness at the venue.",
+      "Teams must bring their own waste materials and basic tools.",
+      "Unfair practices lead to disqualification.",
+      "Maintain respectful communication with coordinators and faculty."
+    ],
+    "judging_criteria": [
+      "Innovation and Creativity",
+      "Effective Use of Waste Materials",
+      "Technical Feasibility",
+      "Presentation and Explanation",
+      "Sustainability Impact"
+    ]
+  }
+]

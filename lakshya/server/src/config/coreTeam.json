@@ -1,0 +1,194 @@
+[
+  {
+    "fullName": "Arth Doshi",
+    "email": "arthdoshi123@gmail.com",
+    "team": "Core-Heads",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824784/arth_zozrpg.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/arth-doshi-8696bb291?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagramUrl": "https://www.instagram.com/arthdoshiii?igsh=MWNoN2k3eW1mNDMyZA==",
+    "order": 1
+  },
+  {
+    "fullName": "Samveg Shah",
+    "email": "ldsamveg@gmail.com",
+    "team": "Core-Heads",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824793/samveg_hxmkds.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/samveg-shah-091224244?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagramUrl": "https://www.instagram.com/samveg1008?igsh=MXNxMWI4NWIxaDF6cg==",
+    "order": 2
+  },
+  {
+    "fullName": "Aryan Parvani",
+    "email": "aryanparvani12@gmail.com",
+    "team": "Tech",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824784/aryan_b00art.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/aryan-parvani-1a1b0b250/",
+    "githubUrl": "https://github.com/Aryan-1212",
+    "instagramUrl": "https://www.instagram.com/aryan_parvani/",
+    "order": 3
+  },
+  {
+    "fullName": "Shah Krish Vipulbhai",
+    "email": "kvshah25092005@gmail.com",
+    "team": "Tech",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824786/krish_w9oweh.webp",
+    "linkedinUrl": "https://www.linkedin.com/in/krishshah09?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "order": 10
+  },
+  {
+    "fullName": "Aakanksha Bosmiya",
+    "email": "aakub1096@gmail.com",
+    "team": "Tech",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824784/aakanksha_fpp1fm.png",
+    "linkedinUrl": "https://www.linkedin.com/in/aakanksha-bos/",
+    "githubUrl": "https://github.com/outtouniverse/",
+    "instagramUrl": "https://www.instagram.com/desired_driven?igsh=b3NxaDEzcG0xbmU3",
+    "order": 11
+  },
+  {
+    "fullName": "Shashwat Mundada",
+    "email": "shashwatmundada@gmail.com",
+    "team": "Core-Heads",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824786/shashwat_td36nh.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/shashwat-mundada/",
+    "order": 21
+  },
+  {
+    "fullName": "Kukshi Shah",
+    "email": "kukshishah30107@gmail.com",
+    "team": "Marketing",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824785/kukshi_imteq2.png",
+    "linkedinUrl": "https://www.linkedin.com/in/kukshi-shah-30107j7/",
+    "githubUrl": "https://github.com/Shah-Kukshi",
+    "instagramUrl": "https://instagram.com/kukshiii_30/",
+    "order": 22
+  },
+  {
+    "fullName": "Pankil Panchal",
+    "email": "pankilpanchal2703@gmail.com",
+    "team": "Decoration",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824789/pankil_qccqvc.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/pankil-panchal-1a0489304?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagramUrl": "https://www.instagram.com/pankilpanchal27?igsh=cWliemc2Ync5Ymoy",
+    "order": 30
+  },
+  {
+    "fullName": "Tirth Devenchandra Vyas",
+    "email": "vyastirth749@gmail.com",
+    "team": "Marketing",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824822/tirth_d5dbbf.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/tirth-vyas-59a5b3319?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "githubUrl": "https://github.com/tirthvyas24",
+    "instagramUrl": "https://www.instagram.com/tirthvyas.24?igsh=MWI0dm5iZWttMjN2aw==",
+    "order": 40
+  },
+  {
+    "fullName": "Virti Gandhi",
+    "email": "virti.p.gandhi@gmail.com",
+    "team": "Marketing",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824788/virti_k7vjnk.png",
+    "linkedinUrl": "https://www.linkedin.com/in/virti-gandhi-80a655290?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "githubUrl": "https://github.com/virtipgandhi",
+    "instagramUrl": "https://www.instagram.com/virtigandhi1708?igsh=MWZiMGw5bXFreWExaA==",
+    "order": 41
+  },
+  {
+    "fullName": "Dhairya Vora",
+    "email": "dhairyavora1234@gmail.com",
+    "team": "Production",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773824785/dhairya_iwofe2.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/dhairya-vora-858a4727b",
+    "instagramUrl": "https://www.instagram.com/dhairya_611?igsh=MTJkaWZ5aWVjN2RlMA==",
+    "order": 50
+  },
+  {
+    "fullName": "Lisha wankhede",
+    "email": "lishawankhede279@gmail.com",
+    "team": "Production",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773825698/lisha_ph3tso.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/lisha-wankhede-970862270?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagramUrl": "https://www.instagram.com/lishaa._.02?igsh=MWN1ZWVubWtuN3N4bw==",
+    "order": 51
+  },
+  {
+    "fullName": "Dhaumya Contractor",
+    "email": "dhaumyacontractor@gmail.com",
+    "team": "Visual Media",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773825720/Dhaumya_wluaq2.jpg",
+    "linkedinUrl": "",
+    "instagramUrl": "https://www.instagram.com/dhaumya_.26?igsh=NDYxMmF4NTJsbTdy",
+    "order": 52
+  },
+  {
+    "fullName": "Poornima Suthar",
+    "email": "poornimajk2019@gmail.com",
+    "team": "Content",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773825697/Poornima_h03pai.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/poornima-suthar-env-ahdbd/",
+    "instagramUrl": "https://www.instagram.com/poornima.suthar/",
+    "order": 53
+  },
+  {
+    "fullName": "Samay Parekh",
+    "email": "samayparekh24@gmail.com",
+    "team": "Graphics",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773825701/samay_vcxbvx.png",
+    "linkedinUrl": "https://www.linkedin.com/in/samay-parekh-63285a2bb?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagramUrl": "https://www.instagram.com/justt.samay?igsh=djV2NHZ6eXF5d20z",
+    "order": 54
+  },
+  {
+    "fullName": "Hardi Shah",
+    "email": "hardishah2526@gmail.com",
+    "team": "PR&publicity",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773825716/Hardi_okiovx.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/hardi-shah-b9530a304?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagramUrl": "https://www.instagram.com/hardi_25105?igsh=MWRtYXRkNmU1bTM5Yw==",
+    "order": 55
+  },
+  {
+    "fullName": "Patel kavy Chandrakant",
+    "email": "patelkavy1907@gmail.com",
+    "team": "Production",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1773825699/Kavy_nd2lo6.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/kavy-patel-7b10a9309?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "instagramUrl": "https://www.instagram.com/kavy__05?igsh=MXFwcXlsZ2Uxazh4Nw==",
+    "order": 56
+  },
+  {
+    "fullName": "Dhruvil Vora",
+    "email": "dhruvilvora18@gmail.com",
+    "team": "Graphics",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1775306237/IMG_5794_-_Dhruvil_Vora_myrtun.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/dhruvil-vora",
+    "instagramUrl": "https://www.instagram.com/_dhruvil_03?igsh=MW5pYzVwejdocTZpZA==",
+    "order": 56
+  },
+  {
+    "fullName": "Sai pandiri",
+    "email": "saispandiri14@gmail.com",
+    "team": "PR&publicity",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1775597722/Screenshot_20260407-202740_-_Sai_Pandiri_gde8dl.png",
+    "linkedinUrl": "",
+    "instagramUrl": "",
+    "order": 56
+  },
+  {
+    "fullName": "Pal Patel",
+    "email": "p.atelpal042@gmail.com",
+    "team": "Decoration",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1775597713/IMG_20251209_162201_-_pal_patel_lexsrq.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/pal-patel-3905a1399",
+    "instagramUrl": "https://www.instagram.com/_pal_261?igsh=dXpseHB1azNrcTZl",
+    "order": 56
+  },
+  {
+    "fullName": "Aayushi Patel",
+    "email": "aayushipatel3065@gmail.com",
+    "team": "Decoration",
+    "image": "https://res.cloudinary.com/dfikycmjr/image/upload/v1775597711/IMG-20241222-WA0016_-_Aayushi_Patel_oxmnpf.jpg",
+    "linkedinUrl": "https://www.linkedin.com/in/aayushipatelenv",
+    "instagramUrl": "",
+    "order": 56
+  }
+]

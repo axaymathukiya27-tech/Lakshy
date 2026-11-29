@@ -1,0 +1,678 @@
+/* ============================================================
+   PageTransitionLoader — Three-Era Transition System
+   Heritage | Transformation | Modern
+   ============================================================ */
+
+/* ── Overlay ───────────────────────────────────────────────── */
+.ptl-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9990;
+    pointer-events: none;
+}
+.ptl-overlay.ptl-active {
+    pointer-events: all;
+}
+
+.ptl-layer {
+    position: absolute;
+    inset: 0;
+    display: none;
+    overflow: hidden;
+    pointer-events: none;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ── Shared: center stack (seal + title grouped) ───────────── */
+.ptl-center-stack {
+    /* inset:0 + flex centering = safe from GSAP transform clobbering */
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    z-index: 25;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.ptl-seal {
+    position: relative;
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    will-change: transform, opacity;
+    pointer-events: none;
+}
+
+.ptl-title {
+    opacity: 0;
+    pointer-events: none;
+    text-align: center;
+    margin-top: 0.6rem;
+    /* 🔥 ADD THIS */
+    display: block;
+    min-height: 1.5em;
+}
+
+/* ── Shared: Corner decorations ────────────────────────────── */
+.ptl-corner {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    opacity: 0;
+    pointer-events: none;
+}
+.ptl-corner svg { width: 100%; height: 100%; }
+
+.ptl-corner--tl { top: 18px; left: 18px; }
+.ptl-corner--tr { top: 18px; right: 18px; transform: scaleX(-1); }
+.ptl-corner--bl { bottom: 18px; left: 18px; transform: scaleY(-1); }
+.ptl-corner--br { bottom: 18px; right: 18px; transform: scale(-1); }
+
+/* ════════════════════════════════════════════════════════════
+   ERA 1 — HERITAGE
+════════════════════════════════════════════════════════════ */
+
+/* Scroll halves */
+.ptl-half {
+    position: absolute;
+    left: 0; right: 0;
+    height: 50%;
+    overflow: hidden;
+    will-change: transform;
+}
+.ptl-half--top    { top: 0;    transform-origin: center top;    transform: scaleY(0); }
+.ptl-half--bottom { bottom: 0; transform-origin: center bottom; transform: scaleY(0); }
+
+/* Heritage parchment surface */
+.ptl-surface--heritage {
+    position: absolute;
+    inset: 0;
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E"),
+        linear-gradient(160deg, #100800 0%, #221504 15%, #3A2510 35%, #2E1C0A 55%, #3A2510 75%, #1A0E04 100%);
+    background-color: #1a0d04;
+}
+.ptl-surface--heritage::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 20% 30%, rgba(201,147,58,0.09) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 70%, rgba(160,90,20,0.1)  0%, transparent 50%),
+        radial-gradient(ellipse at 50% 50%, rgba(201,147,58,0.04) 0%, transparent 65%);
+}
+/* inner border rule */
+.ptl-surface--heritage::after {
+    content: '';
+    position: absolute;
+    inset: 16px;
+    border: 1px solid rgba(201,147,58,0.18);
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.4);
+}
+
+/* Heritage vertical grain lines */
+.ptl-heritage-vlines {
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(
+        90deg,
+        transparent 0px,
+        transparent 38px,
+        rgba(201,147,58,0.025) 38px,
+        rgba(201,147,58,0.025) 40px
+    );
+    pointer-events: none;
+}
+
+/* Split seam shadows */
+.ptl-seam {
+    position: absolute;
+    left: 0; right: 0;
+    height: 8px;
+    opacity: 0;
+    z-index: 3;
+    pointer-events: none;
+}
+.ptl-seam--top {
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.85), transparent);
+}
+.ptl-seam--bottom {
+    top: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+}
+
+/* Dust motes */
+.ptl-dust {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(201,147,58,0.55);
+    opacity: 0;
+    pointer-events: none;
+    box-shadow: 0 0 3px rgba(201,147,58,0.4);
+}
+
+/* Golden radial sunburst */
+.ptl-golden-burst {
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 420px; height: 420px;
+    transform: translate(-50%, -50%) scale(0);
+    border-radius: 50%;
+    background: conic-gradient(
+        from 0deg,
+        rgba(201,147,58,0)    0deg,
+        rgba(201,147,58,0.4)  5deg,
+        rgba(201,147,58,0)   10deg,
+        rgba(201,147,58,0)   17deg,
+        rgba(201,147,58,0.3) 22deg,
+        rgba(201,147,58,0)   27deg,
+        rgba(201,147,58,0)   34deg,
+        rgba(201,147,58,0.35) 39deg,
+        rgba(201,147,58,0)   44deg,
+        rgba(201,147,58,0)   51deg,
+        rgba(201,147,58,0.28) 56deg,
+        rgba(201,147,58,0)   61deg,
+        rgba(201,147,58,0)   68deg,
+        rgba(201,147,58,0.22) 73deg,
+        rgba(201,147,58,0)   78deg,
+        rgba(201,147,58,0)   85deg,
+        rgba(201,147,58,0.38) 90deg,
+        rgba(201,147,58,0)   95deg,
+        rgba(201,147,58,0)  102deg,
+        rgba(201,147,58,0.25) 107deg,
+        rgba(201,147,58,0)  112deg,
+        rgba(201,147,58,0)  119deg,
+        rgba(201,147,58,0.32) 124deg,
+        rgba(201,147,58,0)  129deg,
+        rgba(201,147,58,0)  136deg,
+        rgba(201,147,58,0.28) 141deg,
+        rgba(201,147,58,0)  146deg,
+        rgba(201,147,58,0)  153deg,
+        rgba(201,147,58,0.35) 158deg,
+        rgba(201,147,58,0)  163deg,
+        rgba(201,147,58,0)  170deg,
+        rgba(201,147,58,0.22) 175deg,
+        rgba(201,147,58,0)  180deg,
+        rgba(201,147,58,0)  187deg,
+        rgba(201,147,58,0.4) 192deg,
+        rgba(201,147,58,0)  197deg,
+        rgba(201,147,58,0)  204deg,
+        rgba(201,147,58,0.3) 209deg,
+        rgba(201,147,58,0)  214deg,
+        rgba(201,147,58,0)  221deg,
+        rgba(201,147,58,0.35) 226deg,
+        rgba(201,147,58,0)  231deg,
+        rgba(201,147,58,0)  238deg,
+        rgba(201,147,58,0.28) 243deg,
+        rgba(201,147,58,0)  248deg,
+        rgba(201,147,58,0)  255deg,
+        rgba(201,147,58,0.25) 260deg,
+        rgba(201,147,58,0)  265deg,
+        rgba(201,147,58,0)  272deg,
+        rgba(201,147,58,0.38) 277deg,
+        rgba(201,147,58,0)  282deg,
+        rgba(201,147,58,0)  289deg,
+        rgba(201,147,58,0.22) 294deg,
+        rgba(201,147,58,0)  299deg,
+        rgba(201,147,58,0)  306deg,
+        rgba(201,147,58,0.32) 311deg,
+        rgba(201,147,58,0)  316deg,
+        rgba(201,147,58,0)  323deg,
+        rgba(201,147,58,0.28) 328deg,
+        rgba(201,147,58,0)  333deg,
+        rgba(201,147,58,0)  340deg,
+        rgba(201,147,58,0.35) 345deg,
+        rgba(201,147,58,0)  350deg,
+        rgba(201,147,58,0)  357deg,
+        rgba(201,147,58,0)  360deg
+    );
+    filter: blur(6px);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 6;
+    will-change: transform, opacity;
+}
+.ptl-golden-burst::after {
+    content: '';
+    position: absolute;
+    inset: 28%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,230,140,0.7) 0%, rgba(201,147,58,0.35) 40%, transparent 70%);
+    filter: blur(5px);
+}
+
+/* ── Heritage brand redesign ────────────────────────────────── */
+.ptl-heritage-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    pointer-events: none;
+    z-index: 30;
+}
+
+.ptl-heritage-top-text {
+    font-family: 'Cinzel', 'Georgia', serif;
+    font-size: clamp(0.8rem, 3vw, 1.1rem);
+    letter-spacing: clamp(0.6em, 2vw, 1.2em);
+    color: rgba(201,147,58,0.8);
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-right: -1.2em; /* offset letter spacing for center */
+}
+
+.ptl-heritage-line {
+    width: clamp(180px, 60vw, 280px);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(201,147,58,0.6), transparent);
+    box-shadow: 0 0 10px rgba(201,147,58,0.2);
+}
+
+.ptl-heritage-bottom-text {
+    font-family: 'Cinzel Decorative', 'Cinzel', 'Georgia', serif;
+    font-size: clamp(1.4rem, 6vw, 3.2rem);
+    font-weight: 700;
+    letter-spacing: clamp(0.3em, 1.5vw, 0.6em);
+    text-transform: uppercase;
+    color: transparent;
+    background: linear-gradient(180deg, #f5d78a 0%, #c9933a 50%, #8b5e1e 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.8));
+    margin-right: -0.6em; /* offset letter spacing for center */
+    margin-top: clamp(0.6rem, 2vw, 1.2rem); /* Move it clearly below the line */
+}
+
+/* ════════════════════════════════════════════════════════════
+   ERA 2 — TRANSFORMATION
+════════════════════════════════════════════════════════════ */
+
+.ptl-trans-left {
+    position: absolute;
+    left: 0; top: 0;
+    width: 50%; height: 100%;
+    overflow: hidden;
+    transform: translateX(-100%);
+    will-change: transform;
+}
+.ptl-trans-right {
+    position: absolute;
+    right: 0; top: 0;
+    width: 50%; height: 100%;
+    overflow: hidden;
+    transform: translateX(100%);
+    will-change: transform;
+}
+
+/* Modern surface */
+.ptl-surface--modern {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(150deg, #000710 0%, #011224 45%, #010a1c 80%, #000508 100%);
+}
+.ptl-surface--modern::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 30% 40%, rgba(0,212,255,0.07) 0%, transparent 55%),
+        radial-gradient(ellipse at 70% 60%, rgba(59,130,246,0.05) 0%, transparent 50%);
+}
+
+/* Circuit grid overlay on modern side */
+.ptl-trans-circuit-overlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0,212,255,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,212,255,0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+}
+.ptl-trans-circuit-overlay::after {
+    content: '';
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(0,212,255,0.14);
+}
+
+/* era labels on each half */
+.ptl-trans-left-label,
+.ptl-trans-right-label {
+    position: absolute;
+    bottom: 28px;
+    font-family: 'Oxanium', 'Courier New', monospace;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.45em;
+    text-transform: uppercase;
+    opacity: 0;
+    pointer-events: none;
+}
+.ptl-trans-left-label {
+    left: 28px;
+    color: rgba(201,147,58,0.45);
+}
+.ptl-trans-right-label {
+    right: 28px;
+    color: rgba(0,212,255,0.4);
+}
+
+/* Vertical spark seam */
+.ptl-trans-seam {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to bottom,
+        transparent      0%,
+        rgba(255,200,60,0.9)  15%,
+        rgba(255,255,255,1)   50%,
+        rgba(0,212,255,0.9)   85%,
+        transparent     100%
+    );
+    box-shadow:
+        0 0 12px 3px rgba(255,200,60,0.7),
+        0 0 40px 8px rgba(255,200,60,0.3),
+        0 0 8px  2px rgba(0,212,255,0.8),
+        0 0 30px 6px rgba(0,212,255,0.35);
+    opacity: 0;
+    z-index: 10;
+}
+
+/* wider ambient glow behind seam */
+.ptl-trans-seam-glow {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 60px;
+    height: 100%;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgba(255,200,60,0.06) 40%,
+        rgba(255,255,255,0.04) 50%,
+        rgba(0,212,255,0.06) 60%,
+        transparent
+    );
+    opacity: 0;
+    z-index: 9;
+}
+
+/* spark particles */
+.ptl-spark {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0;
+    pointer-events: none;
+    box-shadow:
+        0 0 4px rgba(255,220,80,0.9),
+        0 0 8px rgba(0,212,255,0.6);
+}
+
+/* ── Transformation seal ───────────────────────────────────── */
+.ptl-seal--transformation { border-radius: 4px; }
+.ptl-seal-inner--transformation {
+    width: 100%; height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    background:
+        linear-gradient(#060d1a, #060d1a) padding-box,
+        linear-gradient(135deg, rgba(201,147,58,0.85), rgba(0,212,255,0.85)) border-box;
+    box-shadow:
+        0 0 24px rgba(201,147,58,0.25),
+        0 0 24px rgba(0,212,255,0.2),
+        inset 0 0 16px rgba(0,0,0,0.6);
+}
+.ptl-seal-symbol--transformation {
+    font-size: 2.4rem;
+    line-height: 1;
+    background: linear-gradient(135deg, #f5c542, #00d4ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    filter: drop-shadow(0 0 8px rgba(255,200,60,0.5));
+}
+
+/* ── Transformation title ──────────────────────────────────── */
+.ptl-title-text--transformation {
+    font-family: 'Oxanium', 'Cinzel', monospace;
+    font-size: clamp(1rem, 3vw, 2rem);
+    font-weight: 800;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #f5c542 0%, #e8e8e8 50%, #00d4ff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+     /* 🔥 ADD THIS FALLBACK */
+     color: #ffffff;
+}
+
+.ptl-trans-tagline {
+    margin-top: 0.5rem;
+    font-family: 'Oxanium', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: rgba(200,200,200,0.3);
+    opacity: 0;
+}
+
+/* ════════════════════════════════════════════════════════════
+   ERA 3 — MODERN
+════════════════════════════════════════════════════════════ */
+
+.ptl-modern-wipe {
+    position: absolute;
+    inset: 0;
+    transform: scaleY(0);
+    transform-origin: top center;
+    will-change: transform;
+    background: linear-gradient(180deg,
+        rgba(0,14,28,1) 0%,
+        rgba(0,212,255,0.08) 50%,
+        rgba(0,14,28,1) 100%);
+    border-bottom: 2px solid rgba(0,212,255,0.9);
+    box-shadow:
+        0 4px 50px rgba(0,212,255,0.55),
+        0 2px 12px rgba(0,212,255,0.85);
+}
+
+.ptl-modern-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 50% 45%, rgba(0,40,70,0.65) 0%, #000810 55%);
+    opacity: 0;
+}
+
+.ptl-modern-grid {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    background-image:
+        linear-gradient(rgba(0,212,255,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,212,255,0.05) 1px, transparent 1px);
+    background-size: 44px 44px;
+}
+
+/* Horizontal scanlines */
+.ptl-scanline {
+    position: absolute;
+    left: 0; right: 0;
+    height: 1px;
+    background: rgba(0,212,255,0.25);
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Data stream tickers */
+.ptl-data-ticker {
+    position: absolute;
+    left: 0;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 0.65rem;
+    color: rgba(0,212,255,0.2);
+    letter-spacing: 0.2em;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    padding-left: 1.5rem;
+    animation: ptl-ticker-scroll 4s linear infinite;
+}
+@keyframes ptl-ticker-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-30px); }
+}
+
+/* Pixel grid dissolve */
+.ptl-pixel {
+    position: absolute;
+    width: 12%;
+    height: 23%;
+    opacity: 0;
+    background: rgba(0,212,255,0.03);
+    border: 1px solid rgba(0,212,255,0.07);
+    pointer-events: none;
+}
+
+/* ── Modern seal (HUD frame) ───────────────────────────────── */
+.ptl-seal--modern {
+    border-radius: 0;
+    width: 96px;
+    height: 96px;
+    overflow: visible;
+}
+.ptl-seal-inner--modern {
+    width: 100%; height: 100%;
+    border: 1px solid rgba(0,212,255,0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,16,32,0.96);
+    box-shadow:
+        0 0 35px rgba(0,212,255,0.28),
+        0 0  8px rgba(0,212,255,0.5),
+        inset 0 0 22px rgba(0,212,255,0.07);
+}
+.ptl-seal-symbol--modern {
+    font-size: 2.8rem;
+    color: rgba(0,212,255,0.75);
+    line-height: 1;
+    text-shadow:
+        0 0 12px rgba(0,212,255,0.7),
+        0 0 28px rgba(0,212,255,0.35);
+}
+
+/* HUD bracket corners on the modern seal */
+.ptl-modern-corner-tl,
+.ptl-modern-corner-tr,
+.ptl-modern-corner-bl,
+.ptl-modern-corner-br {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    opacity: 0;
+    pointer-events: none;
+}
+.ptl-modern-corner-tl {
+    top: -6px; left: -6px;
+    border-top: 2px solid rgba(0,212,255,0.8);
+    border-left: 2px solid rgba(0,212,255,0.8);
+}
+.ptl-modern-corner-tr {
+    top: -6px; right: -6px;
+    border-top: 2px solid rgba(0,212,255,0.8);
+    border-right: 2px solid rgba(0,212,255,0.8);
+}
+.ptl-modern-corner-bl {
+    bottom: -6px; left: -6px;
+    border-bottom: 2px solid rgba(0,212,255,0.8);
+    border-left: 2px solid rgba(0,212,255,0.8);
+}
+.ptl-modern-corner-br {
+    bottom: -6px; right: -6px;
+    border-bottom: 2px solid rgba(0,212,255,0.8);
+    border-right: 2px solid rgba(0,212,255,0.8);
+}
+
+/* Modern horizontal divider */
+.ptl-modern-divider {
+    width: 200px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(0,212,255,0.5), transparent);
+    margin: 0.7rem auto 0;
+    transform-origin: center;
+    opacity: 0;
+}
+
+/* ── Modern title ──────────────────────────────────────────── */
+.ptl-title-text--modern {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: clamp(1rem, 2.8vw, 2.1rem);
+    font-weight: 700;
+    letter-spacing: 0.4em;
+    color: #00d4ff;
+    text-shadow:
+        0 0 18px rgba(0,212,255,0.65),
+        0 0 40px rgba(0,212,255,0.25);
+}
+
+/* ── Modern status bar ─────────────────────────────────────── */
+.ptl-modern-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.55rem;
+    opacity: 0;
+}
+.ptl-status-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #00d4ff;
+    box-shadow: 0 0 6px rgba(0,212,255,0.9);
+    animation: ptl-pulse-dot 1.2s ease-in-out infinite;
+}
+@keyframes ptl-pulse-dot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: 0.4; transform: scale(0.7); }
+}
+.ptl-status-text {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.3em;
+    color: rgba(0,212,255,0.4);
+    text-transform: uppercase;
+}
+
+/* ── Mobile ────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+    .ptl-seal { width: 72px; height: 72px; }
+    .ptl-seal--modern { width: 76px; height: 76px; }
+    .ptl-corner { width: 44px; height: 44px; }
+    .ptl-heritage-rule { width: 220px; }
+    .ptl-modern-grid { background-size: 28px 28px; }
+    .ptl-pixel { width: 14%; height: 22%; }
+    .ptl-title-text--heritage { font-size: 1.1rem; }
+    .ptl-title-text--transformation { font-size: 1rem; }
+    .ptl-title-text--modern { font-size: 1rem; }
+}

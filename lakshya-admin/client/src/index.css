@@ -1,0 +1,130 @@
+@import './design-system/tokens.css';
+@import './design-system/titanium.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply transition-colors duration-150 ease-out selection:bg-sky-400/25 selection:text-white;
+    font-family: var(--ti-font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--ti-font-display);
+  }
+
+  /* CRITICAL: isolation: isolate on body keeps .ti-environment (z-index: -1) above body background! */
+  body {
+    isolation: isolate;
+    background: #06121e;
+    color: var(--ti-text-primary);
+    @apply antialiased overflow-x-hidden;
+    min-height: 100vh;
+  }
+
+  body:has(.modal-overlay) {
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    background: linear-gradient(155deg, #a0eaff, #3cafe6 55%, #237fae);
+    color: #041824;
+    border: 1px solid rgba(210, 245, 255, 0.72);
+    box-shadow: inset 0 1px 3px rgba(255, 255, 255, 0.55), 0 0 14px rgba(84, 191, 255, 0.28);
+    @apply font-bold px-5 py-2.5 rounded-xl active:scale-[0.98] transition-all duration-150 disabled:opacity-35 disabled:pointer-events-none uppercase tracking-wider text-[11px] inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-secondary {
+    background: linear-gradient(155deg, rgba(65, 118, 148, 0.42), rgba(20, 42, 58, 0.84) 48%, rgba(12, 28, 42, 0.90));
+    color: var(--ti-silver);
+    border: 1px solid rgba(158, 220, 251, 0.32);
+    box-shadow: inset 0 1px 1px rgba(215, 247, 255, 0.22), 0 4px 10px rgba(0, 0, 0, 0.25);
+    @apply font-semibold px-5 py-2.5 rounded-xl hover:text-white hover:border-sky-300/55 transition-all duration-150 uppercase tracking-wider text-[11px] inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-danger {
+    background: var(--ti-danger-bg);
+    color: #fecdd3;
+    border: 1px solid var(--ti-danger-border);
+    @apply font-bold px-5 py-2.5 rounded-xl hover:bg-rose-500 hover:text-white transition-all duration-150 uppercase tracking-wider text-[11px] inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-outline {
+    background: rgba(10, 24, 38, 0.68);
+    color: var(--ti-silver);
+    border: 1px solid rgba(148, 216, 248, 0.28);
+    @apply font-semibold px-5 py-2.5 rounded-xl hover:border-sky-400/55 hover:text-sky-200 transition-all duration-150 uppercase tracking-wider text-[11px] inline-flex items-center justify-center gap-2;
+  }
+
+  /* Physical Smoked Titanium Glass for legacy .glass-card & .card containers */
+  .glass-card {
+    position: relative;
+    isolation: isolate;
+    border-radius: var(--ti-radius-lg);
+    border: 1px solid transparent;
+    background:
+      linear-gradient(148deg, rgba(28, 58, 78, 0.74), rgba(12, 28, 42, 0.82) 45%, rgba(8, 19, 30, 0.88) 85%, rgba(22, 48, 66, 0.72)) padding-box,
+      linear-gradient(145deg, rgba(190, 236, 255, 0.45), rgba(78, 134, 164, 0.25) 30%, rgba(36, 68, 82, 0.36) 62%, rgba(148, 220, 252, 0.36)) border-box;
+    box-shadow: inset 0 1px 0 rgba(226, 248, 255, 0.24), inset 0 -6px 16px rgba(4, 12, 20, 0.40), var(--ti-shadow-panel);
+    backdrop-filter: blur(var(--ti-blur-md));
+  }
+
+  .card {
+    @apply glass-card p-5 sm:p-6;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-xl text-sm font-medium outline-none transition-all duration-150;
+    background: rgba(7, 20, 32, 0.82);
+    border: 1px solid rgba(131, 216, 255, 0.28);
+    color: var(--ti-platinum);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.38);
+  }
+  .input-field::placeholder {
+    color: #8ea9be;
+  }
+  .input-field:focus {
+    border-color: rgba(131, 216, 255, 0.68);
+    box-shadow: 0 0 0 3px rgba(55, 185, 244, 0.16);
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold tracking-wide border;
+  }
+  .badge-green { background: var(--ti-success-bg); color: #8cf2bf; border-color: var(--ti-success-border); }
+  .badge-red { background: var(--ti-danger-bg); color: #fecdd3; border-color: var(--ti-danger-border); }
+  .badge-yellow { background: var(--ti-warning-bg); color: #fde68a; border-color: var(--ti-warning-border); }
+  .badge-blue { background: var(--ti-info-bg); color: #bae6fd; border-color: var(--ti-info-border); }
+
+  .custom-scrollbar::-webkit-scrollbar { width: 5px; height: 5px; }
+  .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+  .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(131, 216, 255, 0.24); border-radius: 999px; }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(131, 216, 255, 0.42); }
+
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(3, 8, 15, 0.72);
+    backdrop-filter: blur(6px);
+  }
+
+  .modal-panel {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    max-height: 90vh;
+    overflow-y: auto;
+    width: calc(100% - 2rem);
+  }
+}

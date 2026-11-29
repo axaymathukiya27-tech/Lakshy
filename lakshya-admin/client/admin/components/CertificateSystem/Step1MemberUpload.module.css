@@ -1,0 +1,13 @@
+/* Refactored to Tailwind in JSX */
+.container {}
+.card {}
+.description {}
+.uploadArea {}
+.uploadLabel {}
+.error {}
+.warnings {}
+.preview {}
+.tableContainer {}
+.table {}
+.moreText {}
+.summary {}
