@@ -64,8 +64,8 @@ try {
     let doneAt = 0;
     while (Date.now() - t0e < 30000) {
       await sleep(100);
-      const r = await send('Runtime.evaluate', { expression: `document.querySelector('main')?.dataset.l3State`, returnByValue: true });
-      if (r?.result?.value === 'ABOVE_READY' && !doneAt) doneAt = Date.now();
+      const r = await send('Runtime.evaluate', { expression: `(() => { const m = document.querySelector('main'); return m ? m.dataset.l3State + ':' + m.dataset.l3Ready : ''; })()`, returnByValue: true });
+      if (r?.result?.value === 'ABOVE_READY:1' && !doneAt) doneAt = Date.now();
       if (doneAt && Date.now() - doneAt > 1800) break;
       for (const a of ACTIONS) if (!a.done && Date.now() - t0e >= a.at) { a.done = true; await send('Runtime.evaluate', { expression: a.label === 'Skip' ? `document.querySelector('.l3-skip')?.click()` : `[...document.querySelectorAll('[aria-label="Dimension switcher"] button')].find((x) => x.textContent.trim() === '${a.label}')?.click()` }); }
     }

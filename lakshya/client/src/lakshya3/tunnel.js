@@ -353,7 +353,7 @@ export function createTunnel({ tier, gateY = 2.7, envTex = null }) {
       const d = dimsAt(s / L, hallEye);
       for (const sg of [-1, 1]) {
         box('stone', s, sg * (d.w / 2 - 0.35), d.h / 2 - d.eye, 0.9, d.h * 0.86, 1.4);
-        box('warm', s + 4, sg * (d.w / 2 - 0.08), d.h / 2 - d.eye - 0.3, 0.05, d.h * 0.62, 2.2);
+        box('warm', s + 4, sg * (d.w / 2 - 0.08), d.h / 2 - d.eye - 0.3, 0.05, d.h * 0.64, 0.28);
       }
       ring('titanium', s + 4, 0.02, 0.26, 0.2);
     }

@@ -302,10 +302,6 @@
 @keyframes l3sweep { 0% { left: -33%; } 100% { left: 100%; } }
 
 /* Portrait tablets and phones: wordmark moves to the upper third, controls stay reachable. */
-@media (max-width: 420px) {
-  .l3-kicker { font-size: 8.5px; letter-spacing: 0.16em; gap: 10px; }
-  .l3-kicker .l3-rule { width: 22px; }
-}
 @media (max-aspect-ratio: 1/1) {
   .l3-title { bottom: auto; top: calc(var(--pad-y) + var(--safe-t) + 40px); }
   .l3-kicker { letter-spacing: 0.2em; right: calc(var(--pad-x) + var(--safe-r)); }
@@ -320,6 +316,10 @@
   .l3-below .l3-scrim { background:
     linear-gradient(to bottom, rgba(2, 20, 28, 0.55) 0%, rgba(2, 20, 28, 0) 36%),
     linear-gradient(to top, rgba(2, 20, 28, 0.6) 0%, rgba(2, 20, 28, 0) 28%); }
+}
+@media (max-width: 420px) {
+  .l3-kicker { font-size: 7.8px; letter-spacing: 0.11em; gap: 8px; }
+  .l3-kicker .l3-rule { width: 16px; }
 }
 /* Phone landscape: compact wordmark, navigator tightened to the available height. */
 @media (max-height: 500px) and (min-aspect-ratio: 3/2) {

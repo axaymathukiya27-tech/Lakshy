@@ -297,7 +297,8 @@ export function initLakshya3Scene(container, { onPhase, onReady, onReality, onSw
       const L = e.tunnel.length;
       const hold = e.tauHold - e.tau;
       const adv = above.ready ? 1 : Math.max(0, Math.min(1, hold / 0.5)); // eases to a stop, never snaps
-      e.timeScale += ((e.skipping && e.s < L - 40 ? 6 : 1) - e.timeScale) * Math.min(1, delta * 10);
+      const skipRate = e.skipping ? (e.s < L - 18 ? 8 : 2.2) : 1;
+      e.timeScale += (skipRate - e.timeScale) * Math.min(1, delta * 12);
       e.tau = Math.min(e.tl.T, e.tau + delta * adv * e.timeScale);
       const sPath = e.tl.sAt(e.tau);
       const v = e.tl.vAt(e.tau) * (e.skipping ? 1 : 1);
@@ -550,6 +551,7 @@ export function initLakshya3Scene(container, { onPhase, onReady, onReality, onSw
       if (disposed) return;
     }
     // Late group: cliffs on the low tier, ferns on the high tier. Compiled off-thread, then added.
+    let needsRender = 3; // frames still to draw when idle under reduced motion
     let lateDone = false;
     const addLate = async () => {
       if (lateDone) return;
@@ -615,7 +617,6 @@ export function initLakshya3Scene(container, { onPhase, onReady, onReality, onSw
     // ---- medium (air / water). Only uniform values and visibility change: no recompiles. ------
     let below = null; // built by prepareBelow()
     let submerged = null;
-    let needsRender = 3; // frames still to draw when idle under reduced motion
     const applyMedium = (under) => {
       if (under === submerged) return;
       submerged = under;
