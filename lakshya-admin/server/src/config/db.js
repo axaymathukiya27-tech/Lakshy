@@ -1,13 +1,16 @@
 const mongoose = require('mongoose');
 const logger = require('../utils/logger');
-const dns = require("node:dns/promises");
-dns.setServers(["1.1.1.1"]);
 
 const connectDB = async () => {
+  const uri = process.env.MONGODB_URI || process.env.MONGO_URI;
+  if (!uri) {
+    throw new Error('MONGODB_URI is not configured');
+  }
+
   let retries = 5;
   while (retries) {
     try {
-      await mongoose.connect(process.env.MONGO_URI, {
+      await mongoose.connect(uri, {
         serverSelectionTimeoutMS: 5000,
       });
       logger.info('MongoDB connected successfully');

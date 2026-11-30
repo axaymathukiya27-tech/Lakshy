@@ -7,8 +7,14 @@ let isConnected = false;
 const connectDB = async () => {
   if (isConnected) return;
 
+  const uri = process.env.MONGODB_URI || process.env.MONGO_URI;
+  if (!uri) {
+    logger.error('MongoDB connection failed: MONGODB_URI is not configured');
+    process.exit(1);
+  }
+
   try {
-    const conn = await mongoose.connect(process.env.MONGODB_URI, {
+    const conn = await mongoose.connect(uri, {
       serverSelectionTimeoutMS: 10000,
     });
     isConnected = true;

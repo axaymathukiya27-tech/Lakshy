@@ -86,16 +86,18 @@ app.get('/health', (req, res) => {
   res.json({ 'status': 'ok' });
 });
 
-app.get('/sysinfo', (req, res) => {
-  res.json({
-    platform: os.platform(),
-    arch: os.arch(),
-    release: os.release(),
-    uptime: os.uptime(),
-    totalMemory: os.totalmem(),
-    freeMemory: os.freemem()
+if (process.env.NODE_ENV !== 'production') {
+  app.get('/sysinfo', (req, res) => {
+    res.json({
+      platform: os.platform(),
+      arch: os.arch(),
+      release: os.release(),
+      uptime: os.uptime(),
+      totalMemory: os.totalmem(),
+      freeMemory: os.freemem(),
+    });
   });
-});
+}
 
 
 // ── API Routes ────────────────────────────────────────────────────

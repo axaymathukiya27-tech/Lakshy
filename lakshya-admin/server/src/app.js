@@ -11,6 +11,9 @@ const errorHandler = require('./middleware/errorHandler');
 
 const app = express();
 
+// Trust the first proxy (Railway/Render) for accurate client IP rate limiting
+app.set('trust proxy', 1);
+
 // Security
 app.use(helmet());
 const allowedOrigins = (process.env.ALLOWED_ORIGINS || '')
