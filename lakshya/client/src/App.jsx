@@ -8,6 +8,7 @@ import Rulebook from './components/Rulebook.jsx';
 import SceneBackground from './components/SceneBackground.jsx';
 
 // Lazy load scene components
+const Lakshya3Landing = lazy(() => import('./lakshya3/Lakshya3Landing.jsx'));
 const Hero = lazy(() => import('./components/Hero.jsx'));
 const About = lazy(() => import('./components/About.jsx'));
 const Timeline = lazy(() => import('./components/Timeline.jsx'));
@@ -98,6 +99,10 @@ function App() {
 
   // Refresh status when user session changes
   useEffect(() => {
+    // The Lakshya 3.0 landing ('/' and unknown paths) never reads registrationStatus/isTester,
+    // and nothing on it can open a legacy overlay, so skip the request there. Every other route
+    // keeps the existing behaviour (server-side enforcement is unaffected either way).
+    if (bootRoute.type === 'home') return;
     refreshPortalStatus();
   }, [currentUser, refreshPortalStatus]);
 
@@ -766,6 +771,15 @@ function App() {
 
   const CurrentScene = scenes[activeScene].component;
   const currentEra = SCENE_ERAS[activeScene];
+
+  // Isolated Lakshya 3.0 landing experience for root '/'
+  if (bootRoute.type === 'home' && !overlay) {
+    return (
+      <Suspense fallback={<div className="w-screen h-screen bg-[#0c1419]" />}>
+        <Lakshya3Landing />
+      </Suspense>
+    );
+  }
 
   return (
     <div className="relative w-full h-screen bg-black overflow-hidden" style={{ touchAction: 'pan-y' }}>

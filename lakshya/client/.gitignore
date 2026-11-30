@@ -21,3 +21,6 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Lakshya 3.0 verification output (scripts/verify)
+verification-runs
