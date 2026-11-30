@@ -39,3 +39,9 @@ export const forgotPasswordLimiter = buildLimiter(
   5,
   'Too many password reset attempts, please try again in 15 minutes'
 );
+
+export const interestLimiter = buildLimiter(
+  15 * 60 * 1000, // 15 minutes
+  10,
+  'Too many interest registration attempts, please try again later'
+);

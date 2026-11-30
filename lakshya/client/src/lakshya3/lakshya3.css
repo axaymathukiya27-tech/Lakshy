@@ -292,7 +292,19 @@
 .l3-dialog-kicker { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
 .l3-dialog-title { font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 30px; letter-spacing: 0.06em; margin: 0 0 10px; }
 .l3-dialog-body { font-size: 14px; line-height: 1.6; opacity: 0.8; margin: 0 0 22px; }
-.l3-dialog-close { min-height: 44px; padding: 0 22px; background: var(--accent); color: #12100e; border: 0; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; cursor: pointer; }
+.l3-dialog-close { min-height: 44px; padding: 0 22px; background: var(--accent); color: #12100e; border: 0; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; cursor: pointer; font-weight: 500; }
+.l3-dialog-close:disabled { opacity: 0.55; cursor: not-allowed; }
+.l3-dialog-secondary { min-height: 44px; padding: 0 18px; background: transparent; color: var(--ink); border: 1px solid var(--line); font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer; }
+.l3-dialog-secondary:disabled { opacity: 0.55; cursor: not-allowed; }
+.l3-dialog-x { min-width: 36px; min-height: 36px; background: transparent; border: 1px solid var(--line); color: var(--ink-soft); cursor: pointer; font-size: 14px; line-height: 1; }
+.l3-dialog-x:hover { color: var(--ink); border-color: var(--accent); }
+.l3-label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 6px; }
+.l3-input { width: 100%; min-height: 42px; padding: 8px 12px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); color: var(--ink); font-size: 14px; outline: none; transition: border-color 0.25s; }
+.l3-input:focus { border-color: var(--accent); }
+.l3-input option { background: #12100e; color: #f4efe6; }
+.l3-below .l3-input option { background: #061d26; color: #e6fbf9; }
+.l3-field-err { font-size: 11px; color: #f59e8b; margin: 4px 0 0; }
+.l3-form-alert { padding: 10px 12px; border-left: 2px solid #f59e8b; background: rgba(245, 158, 139, 0.12); font-size: 13px; color: #ffd4cb; }
 
 .l3-loading-mark { font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 26px; letter-spacing: 0.32em; }
 .l3-loading-mark span { color: #e9c89a; font-weight: 200; }

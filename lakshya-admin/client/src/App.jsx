@@ -30,6 +30,7 @@ const TicketsList = lazy(() => import('@admin/pages/TicketsList'));
 const UserDetail = lazy(() => import('@admin/pages/UserDetail'));
 const TeamsList = lazy(() => import('@admin/pages/TeamsList'));
 const AlumniManagementPage = lazy(() => import('@admin/pages/AlumniManagementPage'));
+const InterestRegistrationsPage = lazy(() => import('@admin/pages/InterestRegistrationsPage'));
 const HackathonImport = lazy(() => import('@admin/pages/HackathonImport'));
 const EventInsights = lazy(() => import('@admin/pages/EventInsights'));
 const Certificates = lazy(() => import('@admin/pages/Certificates'));
@@ -104,6 +105,7 @@ export default function App() {
             <Route path="users/:id" element={<RoleRoute role="admin"><UserDetail /></RoleRoute>} />
             <Route path="teams" element={<RoleRoute role="admin"><TeamsList /></RoleRoute>} />
             <Route path="alumni" element={<RoleRoute role="admin"><AlumniManagementPage /></RoleRoute>} />
+            <Route path="interest-registrations" element={<RoleRoute role="admin"><InterestRegistrationsPage /></RoleRoute>} />
             <Route path="hackathon" element={<RoleRoute role="admin" requireSuperadmin><HackathonImport /></RoleRoute>} />
             <Route path="certificates" element={<RoleRoute role="admin" requireSuperadmin><Certificates /></RoleRoute>} />
             <Route path="certificates/validator" element={<RoleRoute role="admin" requireSuperadmin><CertificateValidator /></RoleRoute>} />

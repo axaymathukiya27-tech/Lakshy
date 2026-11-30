@@ -139,3 +139,33 @@ export const submitAlumniForm = (body) =>
 
 // ── Accommodation ─────────────────────────────────────────────────
 export const getAccommodations = () => apiFetch('/accommodation');
+
+// ── Interest Registration (Lakshya 3.0) ───────────────────────────
+export const interestRegister = async (body) => {
+  const base = BASE_URL || '/api';
+  let res;
+  try {
+    res = await fetch(`${base}/interest`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+  } catch {
+    const err = new Error('Unable to reach the server. Please check your connection and try again.');
+    err.status = 0;
+    throw err;
+  }
+  let data = null;
+  try {
+    data = await res.json();
+  } catch {
+    data = { message: 'Unexpected server response. Please try again.' };
+  }
+  if (!res.ok) {
+    const err = new Error(data?.message || 'Registration failed. Please try again.');
+    err.status = res.status;
+    err.errors = data?.errors;
+    throw err;
+  }
+  return data;
+};

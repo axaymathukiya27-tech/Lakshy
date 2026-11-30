@@ -22,6 +22,7 @@ import portalStatusRoutes from './routes/portalStatus.routes.js';
 import alumniRoutes from './routes/alumni.routes.js';
 import accommodationRoutes from './routes/accommodation.routes.js';
 import adminRoutes from './routes/admin.routes.js';
+import interestRoutes from './routes/interest.routes.js';
 
 const app = express();
 
@@ -115,6 +116,7 @@ app.use('/api/payment', paymentRoutes);
 app.use('/api/alumni', alumniRoutes);
 app.use('/api/accommodation', accommodationRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/interest', interestRoutes);
 
 // ── 404 Handler ───────────────────────────────────────────────────
 app.use((req, res) => {

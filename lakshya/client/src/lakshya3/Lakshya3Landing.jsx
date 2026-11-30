@@ -1,6 +1,19 @@
 import { useEffect, useRef, useState } from 'react';
 import { initLakshya3Scene } from './Lakshya3Scene.js';
+import { interestRegister } from '../api.js';
+import InterestModal from './InterestModal.jsx';
+import { validateInterestForm } from './interestValidation.js';
 import './lakshya3.css';
+
+const INITIAL_FORM = {
+  fullName: '',
+  email: '',
+  phone: '',
+  institution: '',
+  branch: '',
+  academicYear: '',
+  consent: false,
+};
 
 const PHASE_LABEL = {
   loading: 'Loading environment',
@@ -21,7 +34,13 @@ export default function Lakshya3Landing() {
   const [phase, setPhase] = useState({ phase: 'loading', loaded: 0, total: 0 });
   const [ready, setReady] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
-  const [tempNotice, setTempNotice] = useState(false);
+  const [modalOpen, setModalOpen] = useState(false);
+  const [form, setForm] = useState(INITIAL_FORM);
+  const [fieldErrors, setFieldErrors] = useState({});
+  const [submitError, setSubmitError] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(null);
+  const triggerRef = useRef(null);
   const [reality, setReality] = useState('above'); // side of the water the camera is on
   const [depth, setDepth] = useState(2.7);
   const [sw, setSw] = useState({ state: 'ABOVE_READY', target: 'above', preparing: null });
@@ -59,12 +78,54 @@ export default function Lakshya3Landing() {
     return () => window.removeEventListener('keydown', onKey);
   }, [canSkip]);
 
-  useEffect(() => {
-    if (!tempNotice) return undefined;
-    const onKey = (e) => e.key === 'Escape' && setTempNotice(false);
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [tempNotice]);
+  const handleFormChange = (field, value) => {
+    setForm((prev) => ({ ...prev, [field]: value }));
+    setFieldErrors((prev) => (prev[field] ? { ...prev, [field]: '' } : prev));
+    if (submitError) setSubmitError('');
+  };
+
+  const handleCloseModal = () => {
+    setModalOpen(false);
+    setTimeout(() => triggerRef.current?.focus(), 0);
+  };
+
+  const handleSubmitInterest = async (e) => {
+    e.preventDefault();
+    if (submitting) return;
+    const clientErrs = validateInterestForm(form);
+    if (Object.keys(clientErrs).length > 0) {
+      setFieldErrors(clientErrs);
+      return;
+    }
+    setSubmitting(true);
+    setSubmitError('');
+    setFieldErrors({});
+    try {
+      const res = await interestRegister({
+        ...form,
+        reality,
+      });
+      setSubmitted(res.data || { fullName: form.fullName, email: form.email });
+    } catch (err) {
+      if (Array.isArray(err.errors) && err.errors.length > 0) {
+        const mapped = {};
+        for (const item of err.errors) {
+          if (item.field) mapped[item.field] = item.message;
+        }
+        setFieldErrors(mapped);
+      }
+      setSubmitError(err.message || 'Unable to submit registration. Please try again.');
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const handleResetInterest = () => {
+    setSubmitted(null);
+    setForm(INITIAL_FORM);
+    setFieldErrors({});
+    setSubmitError('');
+  };
 
   const pct = phase.total ? Math.round((phase.loaded / phase.total) * 100) : 0;
 
@@ -120,7 +181,7 @@ export default function Lakshya3Landing() {
       </section>
 
       {/* Register Interest: text-led action with a circled arrow, not a pill. */}
-      <button type="button" onClick={() => setTempNotice(true)} className="l3-cta absolute z-10">
+      <button ref={triggerRef} type="button" onClick={() => setModalOpen(true)} className="l3-cta absolute z-10">
         <span className="l3-cta-label">Register Interest</span>
         <span className="l3-cta-orb" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
@@ -159,26 +220,18 @@ export default function Lakshya3Landing() {
         </p>
       )}
 
-      {tempNotice && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="l3-register-title"
-          className="fixed inset-0 z-40 flex items-center justify-center bg-black/45 px-4"
-          onClick={() => setTempNotice(false)}
-        >
-          <div className="l3-dialog max-w-md w-full p-7" onClick={(e) => e.stopPropagation()}>
-            <p className="l3-dialog-kicker">Temporary Preview Action</p>
-            <h2 id="l3-register-title" className="l3-dialog-title">Register Interest</h2>
-            <p className="l3-dialog-body">
-              Interest registration is not active yet during this visual enhancement checkpoint. No data has been submitted.
-            </p>
-            <button type="button" autoFocus onClick={() => setTempNotice(false)} className="l3-dialog-close">
-              Close
-            </button>
-          </div>
-        </div>
-      )}
+      <InterestModal
+        open={modalOpen}
+        onClose={handleCloseModal}
+        form={form}
+        onChange={handleFormChange}
+        fieldErrors={fieldErrors}
+        submitError={submitError}
+        submitting={submitting}
+        submitted={submitted}
+        onSubmit={handleSubmitInterest}
+        onReset={handleResetInterest}
+      />
 
       {!ready && !errorMsg && (
         <div className={`l3-loading fixed inset-0 z-20 flex flex-col items-center justify-center bg-[#0b1418] text-stone-200 px-6 ${tunnelUp ? 'is-out' : ''}`}>

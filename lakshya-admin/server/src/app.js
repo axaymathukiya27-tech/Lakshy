@@ -84,6 +84,7 @@ app.use('/api/audit-logs', require('./routes/auditLogs'));
 app.use('/api/attendance', require('./routes/attendance'));
 app.use('/api/referrals', require('./routes/referrals'));
 app.use('/api/admin/alumni', require('./routes/alumni.routes'));
+app.use('/api/admin/interest', require('./routes/interest.routes'));
 app.use('/api/hackathon',   require('./routes/hackathon'));
 // Public /uploads static mount removed (ISS-004): hackathon spreadsheets contain participant PII
 app.use('/api/mail', require('./routes/mail'));

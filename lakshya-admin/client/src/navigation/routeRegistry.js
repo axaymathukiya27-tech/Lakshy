@@ -154,6 +154,16 @@ export const ROUTE_REGISTRY = [
     showInDock: true,
     keywords: ['alumni', 'submissions', 'priority'],
   },
+  {
+    path: '/interest-registrations',
+    title: 'Interest Leads',
+    workspace: 'participants',
+    workspaceLabel: 'Participant Centre',
+    icon: HiOutlineInboxIn,
+    roles: ['admin', 'superadmin'],
+    showInDock: true,
+    keywords: ['interest', 'lakshya 3.0', 'leads', 'pre-register'],
+  },
 
   // Finance Centre
   {
