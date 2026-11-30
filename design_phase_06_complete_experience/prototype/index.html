@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lakshya 3.0 — One Meridian, Two Conditions</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-reality="above">
+  <a class="skip-link" href="#above-arrival">Skip to Above arrival</a>
+
+  <header class="site-rail" id="site-rail">
+    <a class="rail-mark" href="#above-arrival" aria-label="Lakshya 3.0, return to Above">
+      <span class="rail-mark-name">LAKSHYA</span><span class="rail-mark-version">3.0</span>
+      <span class="rail-mark-sub">One Meridian · Two Conditions</span>
+    </a>
+    <nav class="rail-nav" aria-label="Primary sections">
+      <a href="#passage" data-nav="passage"><i>01</i> Passage</a>
+      <a href="#above-arrival" data-nav="above-arrival"><i>02</i> Above</a>
+      <a href="#descent" data-nav="descent"><i>03</i> Descent</a>
+      <a href="#below-arrival" data-nav="below-arrival"><i>04</i> Below</a>
+      <a href="#field-notes" data-nav="field-notes"><i>05</i> Notes</a>
+    </nav>
+    <div class="rail-tools">
+      <button class="rail-index" type="button" data-open-index aria-controls="index-sheet" aria-expanded="false">Index</button>
+      <div class="reality-control" role="group" aria-label="Reality">
+        <button type="button" data-goto="above-arrival" class="is-on">Above</button>
+        <span class="reality-waterline" aria-hidden="true"><i></i></span>
+        <button type="button" data-goto="below-arrival">Below</button>
+      </div>
+    </div>
+    <div class="rail-progress" aria-hidden="true"><i id="rail-progress-bar"></i></div>
+  </header>
+
+  <div class="mobile-dock" aria-label="Mobile controls">
+    <button type="button" data-goto="above-arrival" data-dock="above" class="is-on"><span>↑</span> Above</button>
+    <button type="button" data-open-index aria-controls="index-sheet" aria-expanded="false"><span>≡</span> Index</button>
+    <button type="button" data-goto="below-arrival" data-dock="below"><span>↓</span> Below</button>
+    <button type="button" data-open-register data-dock="register"><span>↗</span> Register</button>
+  </div>
+
+  <aside class="index-sheet" id="index-sheet" aria-hidden="true">
+    <div class="index-head">
+      <div><p class="eyebrow">Spatial index</p><h2>Where are you?</h2></div>
+      <button type="button" class="icon-close" data-close-index aria-label="Close index">×</button>
+    </div>
+    <div class="index-grid">
+      <a href="#passage" data-index-link><b>01</b><span><strong>Passage</strong><small>Entrance tunnel</small></span><em>Before the gate</em></a>
+      <a href="#gateway" data-index-link><b>02</b><span><strong>Threshold</strong><small>Meridian gate</small></span><em>All arrivals</em></a>
+      <a href="#above-arrival" data-index-link><b>03</b><span><strong>Above</strong><small>Physical register</small></span><em>+2.7 m</em></a>
+      <a href="#ground-truth" data-index-link><b>04</b><span><strong>Ground Truth</strong><small>About Lakshya</small></span><em>Above</em></a>
+      <a href="#discipline-register" data-index-link><b>05</b><span><strong>Discipline Register</strong><small>Events</small></span><em>36 entries</em></a>
+      <a href="#field-notes" data-index-link><b>06</b><span><strong>Field Notes</strong><small>Information & notices</small></span><em>Both realities</em></a>
+      <a href="#descent" data-index-link><b>07</b><span><strong>Descent</strong><small>Waterline crossing</small></span><em>0.00 m</em></a>
+      <a href="#below-arrival" data-index-link><b>08</b><span><strong>Below</strong><small>Submerged register</small></span><em>−4.5 m</em></a>
+      <a href="#submerged-record" data-index-link><b>09</b><span><strong>Submerged Record</strong><small>About Below</small></span><em>Below</em></a>
+      <a href="#protocol-register" data-index-link><b>10</b><span><strong>Protocol Register</strong><small>Events Below</small></span><em>Same truth</em></a>
+      <a href="#depth-notes" data-index-link><b>11</b><span><strong>Depth Notes</strong><small>Schedule & notices</small></span><em>Below</em></a>
+      <a href="#register" data-index-link data-open-register><b>12</b><span><strong>Register Interest</strong><small>Join the list</small></span><em>One form</em></a>
+    </div>
+  </aside>
+
+  <main id="experience">
+    <!-- 01 — Tunnel -->
+    <section class="slide scene-slide passage" id="passage" data-stage="01" data-reality="above"
+      style="--bg-desktop:url('./assets/scene/scene_tunnel_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_tunnel_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade" aria-hidden="true"></div>
+      <div class="slide-content passage-content">
+        <p class="eyebrow">01 / Passage</p>
+        <h1>A passage between one place<br />and its double.</h1>
+        <p class="lede">The entrance is part of the festival, not a loading screen. Follow the curved passage to the gate.</p>
+        <div class="passage-actions">
+          <a class="text-action" href="#gateway">Continue to the gate <span>→</span></a>
+          <a class="quiet-action" href="#above-arrival">Skip passage</a>
+        </div>
+      </div>
+      <div class="passage-meter" aria-hidden="true"><span>APPROACH</span><i><b></b></i><span>GATE</span></div>
+    </section>
+
+    <!-- 02 — Gateway -->
+    <section class="slide scene-slide gateway" id="gateway" data-stage="02" data-reality="above"
+      style="--bg-desktop:url('./assets/scene/scene_gateway_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_gateway_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade" aria-hidden="true"></div>
+      <div class="slide-content gateway-content">
+        <p class="eyebrow">02 / Threshold</p>
+        <h2>The Meridian Gate</h2>
+        <p class="lede">One aperture. Two readings. Choose the condition in which you wish to arrive.</p>
+        <div class="gateway-choices">
+          <a href="#above-arrival" class="gateway-choice"><small>Condition A</small><strong>Above</strong><span>Sun, stone, fabrication</span></a>
+          <span class="gateway-seam" aria-hidden="true"></span>
+          <a href="#below-arrival" class="gateway-choice"><small>Condition B</small><strong>Below</strong><span>Water, memory, simulation</span></a>
+        </div>
+      </div>
+      <p class="gateway-coordinate">23°01′N · 72°35′E · LDCE, Ahmedabad</p>
+    </section>
+
+    <!-- 03 — Above arrival -->
+    <section class="slide scene-slide arrival" id="above-arrival" data-stage="03" data-reality="above"
+      style="--bg-desktop:url('./assets/scene/scene_above_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_above_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade" aria-hidden="true"></div>
+      <div class="arrival-kicker"><span></span>L. D. College of Engineering · Ahmedabad</div>
+      <div class="arrival-wordmark" aria-label="Lakshya 3.0"><span>LAKSHYA</span><em>3.0</em></div>
+      <div class="arrival-foot">
+        <p class="arrival-line">Parallel Realism <span>／</span> One Meridian, Two Conditions</p>
+        <button class="text-action register-trigger" type="button" data-open-register>Register Interest <span>↗</span></button>
+      </div>
+      <div class="waterline-nav" aria-hidden="true">
+        <span>ABOVE</span>
+        <div class="waterline-track"><i class="water"></i><b class="depth-marker"></b><small>+2.7 m</small></div>
+        <span>BELOW</span>
+      </div>
+      <a class="scroll-cue" href="#ground-truth" aria-label="Continue to Ground Truth">Scroll to survey <span>↓</span></a>
+    </section>
+
+    <!-- 04 — Above story -->
+    <section class="slide scene-slide editorial above-editorial" id="ground-truth" data-stage="04" data-reality="above"
+      style="--bg-desktop:url('./assets/scene/scene_above_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_above_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-strong" aria-hidden="true"></div>
+      <div class="editorial-grid">
+        <div class="editorial-title"><p class="eyebrow">04 / Above · Ground Truth</p><h2>Physical<br />engineering,<br />in daylight.</h2></div>
+        <div class="editorial-copy">
+          <p class="lead">Lakshya is the technical festival of L. D. College of Engineering. It begins in the material world: stone, load, circuit, hand and instrument.</p>
+          <p>The Above register holds that truth without nostalgia. The loggia, promenade and meridian spire are surveyed in late light, with real shadows and worn surfaces. This is not a backdrop behind content; it is the same place the visitor moves through.</p>
+          <div class="fact-strip"><span><b>36</b> disciplines</span><span><b>02</b> days</span><span><b>18–19</b> April 2026</span></div>
+        </div>
+        <aside class="annotation"><span>Survey note 04-A</span><p>The spire is the datum. All camera positions and all content positions are measured from it.</p></aside>
+      </div>
+      <a class="next-link" href="#discipline-register">Next / Discipline Register <span>→</span></a>
+    </section>
+
+    <!-- 05 — Above events -->
+    <section class="slide scene-slide ledger-slide above-ledger" id="discipline-register" data-stage="05" data-reality="above"
+      style="--bg-desktop:url('./assets/scene/scene_above_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_above_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-strong" aria-hidden="true"></div>
+      <div class="ledger-wrap">
+        <div class="ledger-heading"><div><p class="eyebrow">05 / Above · Discipline Register</p><h2>Fifty metres of work.</h2></div><p>Event truth is single-source. Above presents it as a survey ledger; Below will present the same records as protocols.</p></div>
+        <div class="ledger" role="table" aria-label="Selected Lakshya 3.0 events">
+          <div class="ledger-row ledger-head" role="row"><span>No.</span><span>Discipline</span><span>When</span><span>Where</span><span>State</span></div>
+          <a class="ledger-row" href="#register"><span>01</span><span><b>Tark Shaastra</b><small>24 Hours Hackathon</small></span><span>18–19 Apr</span><span>Block 12</span><span class="state">Flagship</span></a>
+          <a class="ledger-row" href="#register"><span>02</span><span><b>Drone Grand Prix</b><small>Aerial precision racing</small></span><span>18 Apr · 16:00</span><span>Electrical Lawn</span><span class="state open">Open</span></a>
+          <a class="ledger-row" href="#register"><span>03</span><span><b>Structural Survival</b><small>Build to the breaking point</small></span><span>18–19 Apr</span><span>CT Lab</span><span class="state open">Open</span></a>
+          <a class="ledger-row" href="#register"><span>04</span><span><b>Aero-Struct Challenges</b><small>Engineering design showdown</small></span><span>18 Apr · 11:00</span><span>VJ Jani Hall</span><span class="state closed">Full</span></a>
+          <a class="ledger-row" href="#register"><span>05</span><span><b>Rapid CAD Arena</b><small>Model. Analyse. Iterate.</small></span><span>18–19 Apr</span><span>CAD Lab</span><span class="state">Flagship</span></a>
+          <a class="ledger-row" href="#register"><span>06</span><span><b>RoboMaze</b><small>Maze solver</small></span><span>19 Apr · 11:00</span><span>Robotics Bay</span><span class="state">Scheduled</span></a>
+          <a class="ledger-row" href="#register"><span>07</span><span><b>PromptCraft</b><small>Language as material</small></span><span>18 Apr · 12:00</span><span>Studio 4</span><span class="state open">Open</span></a>
+          <a class="ledger-row" href="#register"><span>08</span><span><b>Filter Fusion</b><small>Towards a circular economy</small></span><span>18 Apr · 12:00</span><span>Room 12410</span><span class="state open">Open</span></a>
+        </div>
+        <p class="ledger-foot">A complete, searchable register is available in the live festival portal. This view is a spatial extract.</p>
+      </div>
+    </section>
+
+    <!-- 06 — Above information -->
+    <section class="slide scene-slide notes-slide" id="field-notes" data-stage="06" data-reality="above"
+      style="--bg-desktop:url('./assets/scene/scene_above_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_above_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-strong" aria-hidden="true"></div>
+      <div class="notes-grid">
+        <div><p class="eyebrow">06 / Field Notes</p><h2>Festival<br />information.</h2><p class="lede">Everything a visitor needs, recorded as annotations beside the architecture rather than stacked into cards.</p></div>
+        <dl class="fact-table">
+          <div><dt>Edition</dt><dd>Lakshya 3.0 · Parallel Realism</dd></div>
+          <div><dt>Dates</dt><dd>18–19 April 2026</dd></div>
+          <div><dt>Location</dt><dd>L. D. College of Engineering, Ahmedabad</dd></div>
+          <div><dt>Register</dt><dd>Interest list open · event registration via portal</dd></div>
+          <div><dt>Access</dt><dd>Full keyboard and reduced-motion support</dd></div>
+        </dl>
+        <ol class="bulletin">
+          <li><time>Note 01</time><p><b>Interest list</b> — register once; choose Above, Below or both.</p></li>
+          <li><time>Note 02</time><p><b>Discipline register</b> — 36 events across hackathons, robotics, design and workshops.</p></li>
+          <li><time>Note 03</time><p><b>Gate habit</b> — the entrance can be skipped; the festival never waits on animation.</p></li>
+        </ol>
+      </div>
+      <a class="next-link" href="#descent">Next / Descent <span>↓</span></a>
+    </section>
+
+    <!-- 07 — Descent -->
+    <section class="slide scene-slide descent" id="descent" data-stage="07" data-reality="crossing"
+      style="--bg-desktop:url('./assets/scene/scene_gateway_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_gateway_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-water" aria-hidden="true"></div>
+      <div class="descent-content">
+        <p class="eyebrow">07 / Descent</p>
+        <h2>The same place,<br />through water.</h2>
+        <p class="lede">The camera crosses the surface. Nothing is replaced; the architecture is read under a second medium.</p>
+      </div>
+      <div class="depth-meter" aria-hidden="true">
+        <span>+2.7 m</span><div class="depth-track"><i></i><b></b></div><span>−4.5 m</span>
+        <small>Crossing the waterline</small>
+      </div>
+      <a class="text-action descent-action" href="#below-arrival">Continue Below <span>↓</span></a>
+    </section>
+
+    <!-- 08 — Below arrival -->
+    <section class="slide scene-slide arrival below-arrival" id="below-arrival" data-stage="08" data-reality="below"
+      style="--bg-desktop:url('./assets/scene/scene_below_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_below_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade" aria-hidden="true"></div>
+      <div class="arrival-kicker"><span></span>L. D. College of Engineering · Ahmedabad</div>
+      <div class="arrival-wordmark outlined" aria-label="Lakshya 3.0 below"><span>LAKSHYA</span><em>3.0</em></div>
+      <div class="arrival-foot">
+        <p class="arrival-line">Parallel Realism <span>／</span> One Meridian, Two Conditions</p>
+        <button class="text-action register-trigger" type="button" data-open-register>Register Interest <span>↗</span></button>
+      </div>
+      <div class="waterline-nav" aria-hidden="true">
+        <span>ABOVE</span>
+        <div class="waterline-track"><i class="water"></i><b class="depth-marker below"></b><small>−4.5 m</small></div>
+        <span>BELOW</span>
+      </div>
+      <a class="scroll-cue" href="#submerged-record" aria-label="Continue to Submerged Record">Scroll to descend <span>↓</span></a>
+    </section>
+
+    <!-- 09 — Below story -->
+    <section class="slide scene-slide editorial below-editorial" id="submerged-record" data-stage="09" data-reality="below"
+      style="--bg-desktop:url('./assets/scene/scene_below_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_below_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-strong" aria-hidden="true"></div>
+      <div class="editorial-grid">
+        <div class="editorial-title"><p class="eyebrow">09 / Below · Submerged Record</p><h2>Computation<br />has a weight.<br />It sinks.</h2></div>
+        <div class="editorial-copy">
+          <p class="lead">Below is not a fantasy version of Above. It is the same campus measured under water: loggias inverted from shared foundations, terraces standing on piers, arches receding into silt.</p>
+          <p>The meridian spire hangs over its own empty plinth. The interface follows the medium: outlines instead of solid fill, depth instead of altitude, quiet verdigris instead of warm bronze.</p>
+          <div class="fact-strip"><span><b>−4.5</b> m eye level</span><span><b>1</b> shared datum</span><span><b>0</b> duplicate data</span></div>
+        </div>
+        <aside class="annotation"><span>Survey note 09-B</span><p>The waterline is a readable event, not a page transition. The interface changes while the world continues.</p></aside>
+      </div>
+      <a class="next-link" href="#protocol-register">Next / Protocol Register <span>→</span></a>
+    </section>
+
+    <!-- 10 — Below events -->
+    <section class="slide scene-slide ledger-slide below-ledger" id="protocol-register" data-stage="10" data-reality="below"
+      style="--bg-desktop:url('./assets/scene/scene_below_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_below_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-strong" aria-hidden="true"></div>
+      <div class="ledger-wrap">
+        <div class="ledger-heading"><div><p class="eyebrow">10 / Below · Protocol Register</p><h2>One truth, read twice.</h2></div><p>The same event records. A different instrument: protocol numbers, submerged venues, the same dates and the same open states.</p></div>
+        <div class="ledger" role="table" aria-label="Selected Lakshya 3.0 protocols">
+          <div class="ledger-row ledger-head" role="row"><span>Ref.</span><span>Protocol</span><span>Window</span><span>Station</span><span>State</span></div>
+          <a class="ledger-row" href="#register"><span>P/01</span><span><b>Tark Shaastra</b><small>24-hour build cycle</small></span><span>18–19 Apr</span><span>Block 12</span><span class="state">Flagship</span></a>
+          <a class="ledger-row" href="#register"><span>P/02</span><span><b>Drone Grand Prix</b><small>Aerial navigation trial</small></span><span>18 Apr · 16:00</span><span>Electrical Lawn</span><span class="state open">Open</span></a>
+          <a class="ledger-row" href="#register"><span>P/03</span><span><b>Structural Survival</b><small>Load-to-failure study</small></span><span>18–19 Apr</span><span>CT Lab</span><span class="state open">Open</span></a>
+          <a class="ledger-row" href="#register"><span>P/04</span><span><b>Aero-Struct Challenges</b><small>Airflow response trial</small></span><span>18 Apr · 11:00</span><span>VJ Jani Hall</span><span class="state closed">Full</span></a>
+          <a class="ledger-row" href="#register"><span>P/05</span><span><b>Rapid CAD Arena</b><small>Geometry iteration cycle</small></span><span>18–19 Apr</span><span>CAD Lab</span><span class="state">Flagship</span></a>
+          <a class="ledger-row" href="#register"><span>P/06</span><span><b>RoboMaze</b><small>Autonomous path study</small></span><span>19 Apr · 11:00</span><span>Robotics Bay</span><span class="state">Scheduled</span></a>
+          <a class="ledger-row" href="#register"><span>P/07</span><span><b>PromptCraft</b><small>Language model field test</small></span><span>18 Apr · 12:00</span><span>Studio 4</span><span class="state open">Open</span></a>
+          <a class="ledger-row" href="#register"><span>P/08</span><span><b>Filter Fusion</b><small>Closed-loop material trial</small></span><span>18 Apr · 12:00</span><span>Room 12410</span><span class="state open">Open</span></a>
+        </div>
+        <p class="ledger-foot">Presentation changes with the medium. Prices, dates, capacity and rules do not.</p>
+      </div>
+    </section>
+
+    <!-- 11 — Below information -->
+    <section class="slide scene-slide notes-slide depth-notes" id="depth-notes" data-stage="11" data-reality="below"
+      style="--bg-desktop:url('./assets/scene/scene_below_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_below_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-strong" aria-hidden="true"></div>
+      <div class="notes-grid">
+        <div><p class="eyebrow">11 / Depth Notes</p><h2>Schedule &<br />notices.</h2><p class="lede">The operational layer stays legible: two days, one campus, clear status. Depth never obscures a fact.</p></div>
+        <dl class="fact-table">
+          <div><dt>Day 01</dt><dd>18 April 2026 · 11:00 onward</dd></div>
+          <div><dt>Day 02</dt><dd>19 April 2026 · 11:00 onward</dd></div>
+          <div><dt>Flagship</dt><dd>08 events · 36 disciplines total</dd></div>
+          <div><dt>Interest</dt><dd>Choose your register below</dd></div>
+          <div><dt>Updates</dt><dd>Delivered by email after consent</dd></div>
+        </dl>
+        <ol class="bulletin">
+          <li><time>D/01</time><p><b>Before you arrive</b> — register interest, then complete event registration in the portal.</p></li>
+          <li><time>D/02</time><p><b>On site</b> — use the physical campus map; the digital ledger follows the same locations.</p></li>
+          <li><time>D/03</time><p><b>Accessibility</b> — reduced-motion and WebGL-free paths remain available.</p></li>
+        </ol>
+      </div>
+      <a class="next-link" href="#register">Next / Register Interest <span>↗</span></a>
+    </section>
+
+    <!-- 12 — Register CTA in the journey -->
+    <section class="slide scene-slide register-stage" id="register" data-stage="12" data-reality="below"
+      style="--bg-desktop:url('./assets/scene/scene_below_1920x1080.png'); --bg-mobile:url('./assets/scene/scene_below_390x844.png');">
+      <div class="scene-bg" aria-hidden="true"></div><div class="grade grade-strong" aria-hidden="true"></div>
+      <div class="register-stage-content">
+        <p class="eyebrow">12 / Register Interest</p>
+        <h2>Leave your name<br />in both records.</h2>
+        <p class="lede">One form, one consent, one source of truth. The register is kept in the live interest list; this review prototype only demonstrates the interaction.</p>
+        <button class="primary-action" type="button" data-open-register>Open the register <span>↗</span></button>
+      </div>
+      <div class="register-stamp"><span>L3 / INTEREST</span><b>01</b><small>Above or Below</small></div>
+    </section>
+
+    <!-- 13 — Footer -->
+    <footer class="slide footer-slide" id="footer" data-stage="13" data-reality="above">
+      <div class="footer-top"><p class="eyebrow">13 / End of traverse</p><h2>Return to<br />the gate.</h2></div>
+      <div class="footer-grid">
+        <div><span>Festival</span><p>Lakshya 3.0<br />Parallel Realism</p></div>
+        <div><span>Dates</span><p>18–19 April 2026</p></div>
+        <div><span>Institution</span><p>L. D. College of Engineering<br />Ahmedabad</p></div>
+        <div><span>Navigate</span><p><a href="#above-arrival">Above</a><br /><a href="#below-arrival">Below</a><br /><a href="#field-notes">Field Notes</a></p></div>
+      </div>
+      <div class="footer-bottom"><p>One Meridian · Two Conditions</p><a href="#gateway">↑ Return to threshold</a><p>Design review prototype · No production changes</p></div>
+    </footer>
+  </main>
+
+  <!-- Registration dossier -->
+  <section class="dossier" id="register-dossier" aria-hidden="true" aria-labelledby="dossier-title">
+    <div class="dossier-scrim" data-close-register></div>
+    <div class="dossier-panel" role="dialog" aria-modal="true">
+      <div class="dossier-head">
+        <div><p class="eyebrow">Lakshya 3.0 · Interest register</p><h2 id="dossier-title">Enter the record.</h2></div>
+        <button type="button" class="icon-close" data-close-register aria-label="Close registration">×</button>
+      </div>
+      <div class="dossier-body">
+        <form id="interest-form" novalidate>
+          <div class="reality-field">
+            <span>Register under</span>
+            <div role="radiogroup" aria-label="Reality">
+              <label><input type="radio" name="reality" value="above" checked /><span>Above</span></label>
+              <label><input type="radio" name="reality" value="below" /><span>Below</span></label>
+            </div>
+          </div>
+          <div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Aarav Patel" required /><small class="err" data-err="fullName"></small></div>
+          <div class="field-pair">
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@college.edu" required /><small class="err" data-err="email"></small></div>
+            <div class="field"><label for="phone">Mobile</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="9876543210" required /><small class="err" data-err="phone"></small></div>
+          </div>
+          <div class="field"><label for="institution">College or institution</label><input id="institution" name="institution" type="text" autocomplete="organization" placeholder="L. D. College of Engineering" required /><small class="err" data-err="institution"></small></div>
+          <div class="field-pair">
+            <div class="field"><label for="branch">Branch or course <em>optional</em></label><input id="branch" name="branch" type="text" placeholder="Computer Engineering" /></div>
+            <div class="field"><label for="academicYear">Academic year <em>optional</em></label><select id="academicYear" name="academicYear"><option value="">Select year</option><option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Postgraduate</option></select></div>
+          </div>
+          <label class="consent"><input type="checkbox" name="consent" required /><span>I agree to receive Lakshya 3.0 festival updates and announcements.</span></label>
+          <small class="err" data-err="consent"></small>
+          <div class="dossier-actions"><button type="button" class="quiet-action" data-close-register>Cancel</button><button type="submit" class="primary-action">Submit interest <span>↗</span></button></div>
+        </form>
+        <div class="dossier-success" hidden>
+          <p class="eyebrow">Recorded</p>
+          <h3>Your interest is logged.</h3>
+          <p id="success-copy"></p>
+          <button type="button" class="quiet-action" data-close-register>Return to the traverse</button>
+        </div>
+      </div>
+      <div class="dossier-foot"><span>Demo interaction only</span><span>No data is sent</span></div>
+    </div>
+  </section>
+
+  <script src="./app.js"></script>
+</body>
+</html>

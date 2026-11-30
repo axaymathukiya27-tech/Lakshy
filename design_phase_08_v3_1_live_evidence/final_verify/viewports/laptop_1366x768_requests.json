@@ -1,0 +1,336 @@
+{
+  "cold": [
+    {
+      "url": "/?intro=none",
+      "status": 200,
+      "bytes": 1028,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/index-B8qXx_MR.js",
+      "status": 200,
+      "bytes": 109607,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/index-Djqa8-q5.css",
+      "status": 200,
+      "bytes": 25243,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/Lakshya3Landing-Ds0GeY04.js",
+      "status": 200,
+      "bytes": 198111,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/Lakshya3Landing-Bbpx_XxA.css",
+      "status": 200,
+      "bytes": 3326,
+      "fromCache": false
+    },
+    {
+      "url": "/favicon.ico",
+      "status": 200,
+      "bytes": 15694,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/coastal_cliff.glb",
+      "status": 200,
+      "bytes": 410967,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/namaqualand_cliff.glb",
+      "status": 200,
+      "bytes": 325287,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/rock_color.jpg",
+      "status": 200,
+      "bytes": 159815,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/rock_normal.jpg",
+      "status": 200,
+      "bytes": 176724,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/promenade.glb",
+      "status": 200,
+      "bytes": 344519,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/loggia.glb",
+      "status": 200,
+      "bytes": 423303,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/dais.glb",
+      "status": 200,
+      "bytes": 242663,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/waternormals.jpg",
+      "status": 200,
+      "bytes": 57816,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/concrete_color.jpg",
+      "status": 200,
+      "bytes": 49437,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/concrete_normal.jpg",
+      "status": 200,
+      "bytes": 79909,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/concrete_rough.jpg",
+      "status": 200,
+      "bytes": 13676,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/limestone_color.jpg",
+      "status": 200,
+      "bytes": 108356,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/travertine_normal.jpg",
+      "status": 200,
+      "bytes": 7182,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/travertine_rough.jpg",
+      "status": 200,
+      "bytes": 13320,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/marble_color.jpg",
+      "status": 200,
+      "bytes": 106849,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/marble_normal.jpg",
+      "status": 200,
+      "bytes": 4857,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/marble_rough.jpg",
+      "status": 200,
+      "bytes": 13726,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/titanium_normal.jpg",
+      "status": 200,
+      "bytes": 2486,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/titanium_rough.jpg",
+      "status": 200,
+      "bytes": 5029,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/bronze_normal.jpg",
+      "status": 200,
+      "bytes": 4951,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/bronze_rough.jpg",
+      "status": 200,
+      "bytes": 37544,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/fern.glb",
+      "status": 200,
+      "bytes": 188071,
+      "fromCache": false
+    }
+  ],
+  "warm": [
+    {
+      "url": "/?intro=none",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/index-B8qXx_MR.js",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/index-Djqa8-q5.css",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/Lakshya3Landing-Ds0GeY04.js",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/Lakshya3Landing-Bbpx_XxA.css",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/coastal_cliff.glb",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/namaqualand_cliff.glb",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/rock_color.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/rock_normal.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/promenade.glb",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/loggia.glb",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/dais.glb",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/waternormals.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/concrete_color.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/concrete_normal.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/concrete_rough.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/limestone_color.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/travertine_normal.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/travertine_rough.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/marble_color.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/marble_normal.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/marble_rough.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/titanium_normal.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/titanium_rough.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/bronze_normal.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/tex/hi/bronze_rough.jpg",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    },
+    {
+      "url": "/assets/l3/models/fern.glb",
+      "status": 200,
+      "bytes": 145,
+      "fromCache": false
+    }
+  ]
+}

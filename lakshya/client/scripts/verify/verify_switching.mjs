@@ -64,16 +64,18 @@ const rec = async (on) => ev(on ? `(() => { const R = window.__REC__; R.frames.l
 const stats = (r) => ({ frames: r.frames.length, frameMsP50: pct(r.frames, 50), frameMsP95: pct(r.frames, 95), frameMsMax: r.frames.length ? Math.max(...r.frames) : null, drawsMax: r.draws.length ? Math.max(...r.draws) : null, drawsP50: pct(r.draws, 50), trisMax: r.tris.length ? Math.round(Math.max(...r.tris)) : null });
 
 const report = { url: BASE, viewport: `${W}x${H}@${DPR}`, startedAt: new Date().toISOString(), note: 'Headless desktop Chrome (ANGLE/D3D11) with device emulation; not a physical device.' };
+// V3.1: the entrance always plays on a document load. Fast verification runs use the explicit
+// ?intro=none override; --fresh keeps the full entrance in scope.
+const INTRO_Q = args.fresh ? '' : '?intro=none';
 try {
   await Promise.all(['Page.enable', 'Runtime.enable', 'Log.enable', 'Network.enable'].map((m) => send(m)));
-  if (!args.fresh) await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('lakshya3_intro_seen_v1', '1'); } catch (e) {}" }); // repeat visitor: no entrance
   await send('Page.addScriptToEvaluateOnNewDocument', { source: RECORDER });
   await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: DPR, mobile: W < 1000 });
   if (W < 1000) await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
 
   // 1. Switch before Below is ready: accurate feedback, then a dive only once prepared.
   const t0 = Date.now();
-  await send('Page.navigate', { url: `${BASE}/` });
+  await send('Page.navigate', { url: `${BASE}/${INTRO_Q}` });
   for (let i = 0; i < 300; i++) { if (await ev(`!!document.querySelector('[data-l3-ready="1"]')`)) break; await sleep(50); }
   report.aboveReadyMs = Date.now() - t0;
   report.defaultReality = await state();
@@ -87,7 +89,7 @@ try {
   await sleep(1500);
 
   // 2. Background preparation cost on a fresh load (no clicks).
-  await send('Page.navigate', { url: `${BASE}/` });
+  await send('Page.navigate', { url: `${BASE}/${INTRO_Q}` });
   for (let i = 0; i < 300; i++) { if (await ev(`!!document.querySelector('[data-l3-ready="1"]')`)) break; await sleep(50); }
   const readyAt = await ev('performance.now()');
   await sleep(9000); // idle + preparation window

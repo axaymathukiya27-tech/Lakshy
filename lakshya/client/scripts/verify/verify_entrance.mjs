@@ -73,7 +73,7 @@ async function session({ seen = false, reduced = false, name }) {
   const ev = async (e) => (await send('Runtime.evaluate', { expression: e, returnByValue: true, awaitPromise: true })).result?.value;
   await Promise.all(['Page.enable', 'Runtime.enable', 'Log.enable', 'Network.enable'].map((m) => send(m)));
   await send('Page.addScriptToEvaluateOnNewDocument', { source: RECORDER });
-  if (seen) await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('lakshya3_intro_seen_v1', '1'); } catch (e) {}" });
+  if (seen) await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('lakshya3_intro_seen_v1', '1'); } catch (e) {}" }); // legacy key; V3.1 must ignore it
   if (reduced) await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
   await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: DPR, mobile: W < 1000 });
   if (W < 1000) await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
@@ -156,7 +156,9 @@ try {
     const done = await s.waitFor((x) => x.state === 'ABOVE_READY' && x.ready === '1', 30000);
     const rec = await s.rec();
     await s.shot('landing');
-    report.scenarios.repeat = { msToUsable: rec.marks.aboveReady, sawEntrance: 'entrance' in rec.marks, skipShown: 'skipShown' in rec.marks, ok: !done.timeout, errors: nonLegacy(s.errors), wallMs: Date.now() - t0 };
+    // V3.1: even with the legacy seen key seeded, an ordinary document load must play the entrance.
+    const sawEntrance = 'entrance' in rec.marks;
+    report.scenarios.repeat = { msToUsable: rec.marks.aboveReady, sawEntrance, skipShown: 'skipShown' in rec.marks, oldSeenKeyIgnored: sawEntrance, ok: !done.timeout && sawEntrance, errors: nonLegacy(s.errors), wallMs: Date.now() - t0 };
     await s.close();
   }
   if (SCENARIOS.includes('reduced')) {

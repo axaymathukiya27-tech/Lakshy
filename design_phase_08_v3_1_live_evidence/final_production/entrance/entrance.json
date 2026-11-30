@@ -1,0 +1,134 @@
+{
+  "url": "http://127.0.0.1:4177",
+  "viewport": "1920x1080@1",
+  "startedAt": "2026-11-30T11:35:27.428Z",
+  "note": "Headless desktop Chrome (ANGLE/D3D11) with device emulation; not a physical device.",
+  "scenarios": {
+    "full": {
+      "reachedEntrance": false,
+      "skipControl": null,
+      "marks": {},
+      "entranceDurationMs": null,
+      "entranceRunMs": null,
+      "during": {
+        "frames": 0,
+        "fps": null,
+        "frameMsP50": null,
+        "frameMsP95": null,
+        "frameMsP99": null,
+        "frameMsMax": null,
+        "framesOver50ms": 0,
+        "drawsP50": null,
+        "drawsMax": null,
+        "trisMax": null,
+        "longTasks": 0,
+        "longestTaskMs": 0,
+        "blockedMs": 0
+      },
+      "after": {
+        "frames": 0,
+        "fps": null,
+        "frameMsP50": null,
+        "frameMsP95": null,
+        "frameMsP99": null,
+        "frameMsMax": null,
+        "framesOver50ms": 0,
+        "drawsP50": null,
+        "drawsMax": null,
+        "trisMax": null,
+        "longTasks": 0,
+        "longestTaskMs": 0,
+        "blockedMs": 0
+      },
+      "holdingSeen": null,
+      "transferBytes": 184817,
+      "errors": [],
+      "legacyBackendErrors": 0,
+      "failedRequests": [
+        {
+          "id": "18A7679EB4C3328FF291F112CDE193A4",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "926E253722DC5BECFCC781179EE0852A",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "049CEB9AD24896FA85C2610272E70DFA",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "82962DC550D555403D0D930BC8226F96",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "endState": null
+    },
+    "skip": {
+      "clickToUsableMs": 21582,
+      "ok": false,
+      "errors": [],
+      "failedRequests": [
+        {
+          "id": "D6F4E1FED114BBEDA1C6C7AD847B3D2F",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "97C85855D0855BD477DD161005221923",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "1A081B5FA81BF4370D0133950585F6E5",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "D21387A9E20EDDF651B1F398F2CC93FE",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ],
+      "escapeKeyOk": false
+    },
+    "repeat": {
+      "sawEntrance": false,
+      "skipShown": false,
+      "oldSeenKeyIgnored": false,
+      "ok": false,
+      "errors": [],
+      "wallMs": 30108
+    },
+    "reduced": {
+      "sawEntrance": false,
+      "ok": false,
+      "errors": []
+    },
+    "orient": {
+      "ok": false,
+      "errors": [],
+      "failedRequests": [
+        {
+          "id": "3844718FE8C6DBD8A59C7810B382EE5E",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "FDB7CFB5077068A3056977029B5C13B2",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "2B696C49520D0624C5C571FFCEE050A6",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        },
+        {
+          "id": "78DEBC66E2CC88848C9B04384F6B3178",
+          "error": "net::ERR_CONNECTION_REFUSED"
+        }
+      ]
+    },
+    "navigate": {
+      "legacyRouteRendered": true,
+      "reloadEntered": false,
+      "newErrors": [],
+      "legacyTextLen": 162
+    }
+  },
+  "finishedAt": "2026-11-30T11:40:39.294Z"
+}

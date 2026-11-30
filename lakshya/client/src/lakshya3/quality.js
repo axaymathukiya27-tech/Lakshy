@@ -2,8 +2,8 @@
 // that adapts render cost to the frame time actually measured on this device.
 
 const TIERS = {
-  hi: { name: 'hi', tex: 'hi', shadowMap: 2048, reflection: 512, maxDpr: 2, fern: true, cliffsCritical: true },
-  lo: { name: 'lo', tex: 'lo', shadowMap: 1024, reflection: 384, maxDpr: 1.5, fern: false, cliffsCritical: false },
+  hi: { name: 'hi', tex: 'hi', shadowMap: 2048, reflection: 512, maxDpr: 2, fern: true, cliffsCritical: true, tunnelDetail: true, tunnelStoneMap: 256, tunnelMetalMap: 128, tunnelRibSegments: 32 },
+  lo: { name: 'lo', tex: 'lo', shadowMap: 1024, reflection: 384, maxDpr: 1.5, fern: false, cliffsCritical: false, tunnelDetail: false, tunnelStoneMap: 128, tunnelMetalMap: 64, tunnelRibSegments: 20 },
 };
 
 export function detectTier() {

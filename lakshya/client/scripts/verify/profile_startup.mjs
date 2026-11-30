@@ -67,12 +67,13 @@ const evalJs = async (e) => (await send('Runtime.evaluate', { expression: e, ret
 try {
   await send('Page.enable'); await send('Runtime.enable'); await send('Profiler.enable');
   await send('Profiler.setSamplingInterval', { interval: 500 });
-  if (!args.fresh) await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('lakshya3_intro_seen_v1', '1'); } catch (e) {}" }); // repeat visitor: no entrance
   await send('Page.addScriptToEvaluateOnNewDocument', { source: GL_HOOK });
   await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: DPR, mobile: MOBILE });
   await send('Profiler.start');
   const t0 = Date.now();
-  const QUERY = args.query ? `?${args.query}` : '';
+  // V3.1: fast profiling uses the explicit verification override, not intro persistence.
+  const QUERY_PARTS = [args.query ? args.query.replace(/^\?/, '') : '', args.fresh ? '' : 'intro=none'].filter(Boolean);
+  const QUERY = QUERY_PARTS.length ? `?${QUERY_PARTS.join('&')}` : '';
   await send('Page.navigate', { url: `${BASE_URL}/${QUERY}` });
   let readyMs = null;
   for (let i = 0; i < 600; i++) {

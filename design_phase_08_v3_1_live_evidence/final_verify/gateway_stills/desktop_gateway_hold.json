@@ -1,0 +1,22 @@
+{
+  "case": "desktop",
+  "viewport": "1920x1080",
+  "dpr": 1,
+  "mobile": false,
+  "wallMs": 8523,
+  "last": {
+    "state": "ENTRANCE",
+    "ready": "0",
+    "hold": "Preparing environment · 37/37",
+    "entrance": {
+      "tau": 5.058688956209452,
+      "s": 217.6313273486303,
+      "T": 6.987499999999923,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": false
+    }
+  },
+  "errors": []
+}

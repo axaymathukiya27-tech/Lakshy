@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Above to Below transition</title><link rel="stylesheet" href="./board.css"></head>
+<body>
+<div class="board">
+  <div class="board-head">
+    <h1>Above → Waterline → Below</h1>
+    <p>The existing composite transition is preserved. The camera physically crosses the waterline while the interface changes its instrument: altitude becomes depth, solid type becomes outline.</p>
+  </div>
+  <div class="board-body triple">
+    <div class="panel"><img src="../assets/scene/scene_above_1920x1080.png" alt=""><div class="tag">Before · +2.7 m</div><div class="caption"><b>Above</b><span>Warm stone, solid wordmark, field notes and event ledger.</span></div></div>
+    <div class="panel"><img src="../assets/scene/scene_gateway_1920x1080.png" alt=""><div class="tag">Crossing · 0.00 m</div><div class="caption"><b>Waterline</b><span>The threshold frame is reused as the descent stage. Depth meter dominates; environment remains visible.</span></div></div>
+    <div class="panel"><img src="../assets/scene/scene_below_1920x1080.png" alt=""><div class="tag">After · −4.5 m</div><div class="caption"><b>Below</b><span>Same datum, submerged reading. Verdigris replaces bronze; data is unchanged.</span></div></div>
+  </div>
+  <p class="board-note">State machine retained: ABOVE_READY → BELOW_PREPARING → TRANSITION_TO_BELOW → BELOW_READY. The visual layer reflects state instead of replacing it.</p>
+</div>
+</body></html>

@@ -5,7 +5,7 @@ import { createMeridianAstrolabe } from './sculpture.js';
 import { buildAboveArchitecture, makeSky } from './architecture.js';
 import { detectTier, QualityGovernor } from './quality.js';
 import { createTunnel, createTunnelEnvScene } from './tunnel.js';
-import { entranceMode, markSeen, buildTimeline, curvatureRadius } from './entrance.js';
+import { entranceMode, buildTimeline, curvatureRadius } from './entrance.js';
 import { MEDIUM, patchUnderwater } from './underwater.js';
 import { createCrossing, LENS } from './crossing.js';
 
@@ -326,12 +326,14 @@ export function initLakshya3Scene(container, { onPhase, onReady, onReality, onSw
       const wq = sm(L - 8, L + e.Darr, sPath);
       e.qa.slerp(e.qb, wq);
       camera.quaternion.copy(e.qa);
-      // restrained motion: a faint high-frequency tremor that scales with speed and dies out on arrival
-      const sh = (0.006 + 0.016 * Math.min(1, v / 70)) * (1 - wq) * (holding ? 0.2 : 1);
+      // restrained motion: two quiet sine bands instead of a single hard vibration; speed-scaled
+      // and gone by arrival. Position progress and all event distances are untouched.
+      const speedN = Math.min(1, v / 72);
+      const sh = (0.0035 + 0.009 * speedN) * (1 - wq) * (holding ? 0.15 : 1);
       camera.position.copy(posW);
-      camera.position.x += Math.sin(elapsed * 61) * sh * 0.7;
-      camera.position.y += Math.sin(elapsed * 83 + 1.3) * sh;
-      const fovT = 60 + 22 * Math.min(1, v / 72);
+      camera.position.x += (Math.sin(elapsed * 47) * 0.55 + Math.sin(elapsed * 17 + 0.7) * 0.25) * sh;
+      camera.position.y += (Math.sin(elapsed * 63 + 1.3) * 0.7 + Math.sin(elapsed * 11 + 2.1) * 0.2) * sh;
+      const fovT = 58 + 16 * speedN;
       e.fov += (fovT - e.fov) * Math.min(1, delta * 4);
       const fov = e.fov + (cfgA.fov - e.fov) * sm(L - 12, L + e.Darr, sPath);
       if (Math.abs(camera.fov - fov) > 1e-3) { camera.fov = fov; camera.updateProjectionMatrix(); }
@@ -420,7 +422,7 @@ export function initLakshya3Scene(container, { onPhase, onReady, onReality, onSw
         const tl = buildTimeline(tunnel.length + Darr, curvatureRadius(tunnel));
         ent = {
           tunnel, tl, tau: 0, s: 0, timeScale: 1, skipping: false, done: false, revealed: false, localAbove, Darr,
-          tauHold: tl.tauAtS(tunnel.length - 22), fov: 60, lampI: 34,
+          tauHold: tl.tauAtS(tunnel.length - 22), fov: 58, lampI: 30,
           fr: {}, fr2: {}, p0: new THREE.Vector3(), p1: new THREE.Vector3(), up: new THREE.Vector3(), vA: new THREE.Vector3(),
           upWorld: new THREE.Vector3(0, 1, 0), dir: new THREE.Vector3(), m: new THREE.Matrix4(),
           qa: new THREE.Quaternion(), qb: new THREE.Quaternion(), pointer: { x: 0, y: 0 },
@@ -764,7 +766,6 @@ export function initLakshya3Scene(container, { onPhase, onReady, onReality, onSw
       entranceActive = false;
       if (VERIFY && window.__L3_TIMES__) window.__L3_TIMES__.done = Math.round(performance.now());
       const tF0 = performance.now();
-      markSeen();
       ent.tunnel.dispose(); // entrance-only geometry, materials and textures
       if (VERIFY) window.__L3_TIMES__.disposeMs = Math.round(performance.now() - tF0);
       camLamp.intensity = 0;

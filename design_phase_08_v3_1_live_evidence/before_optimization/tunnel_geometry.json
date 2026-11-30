@@ -1,0 +1,270 @@
+{
+  "url": "http://127.0.0.1:4176/?intro=full",
+  "startedAt": "2026-11-30T11:29:26.364Z",
+  "geometry": {
+    "tunnel": [
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 896,
+        "vertices": 520
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 2304,
+        "vertices": 1300
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 1152,
+        "vertices": 650
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 1036,
+        "vertices": 600
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 2664,
+        "vertices": 1500
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 1332,
+        "vertices": 750
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 1064,
+        "vertices": 616
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 2736,
+        "vertices": 1540
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 1368,
+        "vertices": 770
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 770,
+        "vertices": 448
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 1980,
+        "vertices": 1120
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 990,
+        "vertices": 560
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 714,
+        "vertices": 416
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 1836,
+        "vertices": 1040
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 918,
+        "vertices": 520
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 12936,
+        "vertices": 38808
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 20064,
+        "vertices": 60192
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshStandardMaterial",
+        "triangles": 13062,
+        "vertices": 39186
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshBasicMaterial",
+        "triangles": 3516,
+        "vertices": 10548
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshBasicMaterial",
+        "triangles": 4614,
+        "vertices": 13842
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshBasicMaterial",
+        "triangles": 616,
+        "vertices": 1848
+      },
+      {
+        "name": "EntranceTunnel",
+        "material": "MeshBasicMaterial",
+        "triangles": 56732,
+        "vertices": 170196
+      }
+    ],
+    "gateway": [
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshBasicMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshBasicMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshStandardMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "MeshBasicMaterial",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Gateway",
+        "material": "ShaderMaterial",
+        "triangles": 2,
+        "vertices": 4
+      }
+    ],
+    "totalTriangles": 278476,
+    "totalMeshes": 112
+  },
+  "debug": null,
+  "errors": {
+    "state": "ENTRANCE",
+    "p": 0,
+    "target": "above",
+    "tween": false,
+    "prep": true,
+    "prepStatus": {
+      "phase": "ready",
+      "ms": 2026
+    }
+  }
+}

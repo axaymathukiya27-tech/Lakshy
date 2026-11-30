@@ -28,7 +28,10 @@ const CHROME = args.chrome || 'C:/Program Files/Google/Chrome/Application/chrome
 const SAMPLE_MS = Number(args['sample-ms'] || 5000);
 // --reality below: measure the Below reality (needs a VITE_LAKSHYA3_VERIFY=true build).
 const BELOW = args.reality === 'below';
-const Q = BELOW ? '?reality=below' : '';
+// V3.1: fast verification uses the explicit ?intro=none override; --fresh keeps the full entrance.
+const Q_PARTS = [BELOW ? 'reality=below' : '', args.fresh ? '' : 'intro=none'].filter(Boolean);
+const Q = Q_PARTS.length ? `?${Q_PARTS.join('&')}` : '';
+const withIntro = (q) => (args.fresh || q.includes('intro=') ? q : q ? `${q}&intro=none` : '?intro=none');
 const READY_SEL = BELOW ? '[data-l3-below="ready"]' : '[data-l3-ready="1"]';
 const STAMP = new Date().toISOString().replace(/[:.]/g, '-');
 const OUT_DIR = path.resolve(args.out || path.join(CLIENT_DIR, 'verification-runs', STAMP));
@@ -221,7 +224,6 @@ async function prepare(b, vp, errors) {
   });
   await Promise.all(['Page.enable', 'Runtime.enable', 'Log.enable', 'Network.enable'].map((m) => b.send(m)));
   await b.send('Network.clearBrowserCache');
-  if (!args.fresh) await b.send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('lakshya3_intro_seen_v1', '1'); } catch (e) {}" }); // repeat visitor: no entrance
   await b.send('Page.addScriptToEvaluateOnNewDocument', { source: INSTRUMENT });
   await b.send('Emulation.setDeviceMetricsOverride', { width: vp.w, height: vp.h, deviceScaleFactor: vp.dpr, mobile: vp.mobile });
   if (vp.mobile) await b.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
@@ -289,7 +291,7 @@ try {
 
         for (const [name, q] of VIEWS) {
           const vErr = errors.length;
-          const r = await loadAndMeasure(b, `${BASE_URL}/${q}`, []);
+          const r = await loadAndMeasure(b, `${BASE_URL}/${withIntro(q)}`, []);
           await sleep(2500);
           await shot(b.send, name);
           report.views.push({ name, query: q, readyState: r.readyState, newErrors: errors.slice(vErr) });

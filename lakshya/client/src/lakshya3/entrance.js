@@ -8,6 +8,8 @@
  * hold point while Above is still being prepared.
  */
 
+// Kept as a legacy key name only. V3.1 no longer reads or writes it: every fresh document load
+// receives the full entrance, regardless of previous visits. Verification uses ?intro=full|none.
 export const INTRO_KEY = 'lakshya3_intro_seen_v1';
 
 export const EVENTS = {
@@ -21,21 +23,21 @@ export const EVENTS = {
   lightEnd: -2, // relative to L: negative means past the gateway
 };
 
-export function readSeen() {
-  try { return window.localStorage.getItem(INTRO_KEY) === '1'; } catch { return false; }
-}
-export function markSeen() {
-  try { window.localStorage.setItem(INTRO_KEY, '1'); } catch { /* storage unavailable: show again next time */ }
-}
+/** Legacy compatibility no-ops. Intro persistence was removed in V3.1. */
+export function readSeen() { return false; }
+export function markSeen() { /* deliberately no storage write: the entrance always plays */ }
 
-/** 'full' for first visits; 'none' for repeat visits and reduced motion. */
+/**
+ * V3.1: 'full' on every fresh document load — normal URL, refresh, new tab or revisit.
+ * 'none' is reserved for reduced motion or an explicit verification override (?intro=none).
+ */
 export function entranceMode({ reducedMotion, verify }) {
   if (verify) {
     const q = new URLSearchParams(window.location.search).get('intro');
     if (q === 'full' || q === 'none') return q;
   }
   if (reducedMotion) return 'none';
-  return readSeen() ? 'none' : 'full';
+  return 'full';
 }
 
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };

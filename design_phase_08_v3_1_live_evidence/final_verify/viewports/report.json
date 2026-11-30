@@ -1,0 +1,962 @@
+{
+  "baseUrl": "http://127.0.0.1:4178",
+  "reality": "above",
+  "startedAt": "2026-11-30T11:59:36.388Z",
+  "method": {
+    "note": "Desktop headless Chrome (ANGLE/D3D11) with device-metrics emulation. Not a physical-device measurement.",
+    "cold": "Fresh temporary Chrome profile per viewport, cache cleared, first navigation.",
+    "warm": "Second navigation in the same profile (HTTP cache populated).",
+    "frames": "rAF intervals over 5000 ms after scene ready + 2.5 s stabilisation; GPU draws/triangles counted by hooking WebGL draw calls."
+  },
+  "gpu": "ANGLE (Intel, Intel(R) Graphics (0x0000A7AB) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewports": [
+    {
+      "viewport": {
+        "name": "desktop_1920x1080",
+        "w": 1920,
+        "h": 1080,
+        "dpr": 1,
+        "mobile": false
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1758,
+        "longestMainThreadBlockMs": 61,
+        "mainThreadBlockedMs": 117,
+        "domContentLoadedMs": 324,
+        "loadEventMs": 326,
+        "firstContentfulPaintMs": 416,
+        "sceneAssetsNetworkMs": 563,
+        "requests": 28,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3129496,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2776487,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 251,
+        "sustainedFps": 49.4,
+        "frameMsMedian": 20.8,
+        "frameMsP95": 27.6,
+        "frameMsP99": 28,
+        "gpuDrawCallsPerFrame": 75,
+        "gpuTrianglesPerFrame": 286909,
+        "threeInfoTriangles": 230528,
+        "threeInfoCalls": 54,
+        "dpr": 1,
+        "canvasViewport": "1920x1080"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 704,
+        "longestMainThreadBlockMs": 57,
+        "mainThreadBlockedMs": 113,
+        "domContentLoadedMs": 90,
+        "loadEventMs": 91,
+        "firstContentfulPaintMs": 144,
+        "sceneAssetsNetworkMs": 283,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3915,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3190,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 254,
+        "sustainedFps": 50.7,
+        "frameMsMedian": 20.8,
+        "frameMsP95": 21.3,
+        "frameMsP99": 27.9,
+        "gpuDrawCallsPerFrame": 75,
+        "gpuTrianglesPerFrame": 286909,
+        "threeInfoTriangles": 230528,
+        "threeInfoCalls": 54,
+        "dpr": 1,
+        "canvasViewport": "1920x1080"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "desktop_1440x900",
+        "w": 1440,
+        "h": 900,
+        "dpr": 1,
+        "mobile": false
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1804,
+        "longestMainThreadBlockMs": 60,
+        "mainThreadBlockedMs": 117,
+        "domContentLoadedMs": 319,
+        "loadEventMs": 322,
+        "firstContentfulPaintMs": 416,
+        "sceneAssetsNetworkMs": 583,
+        "requests": 28,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3129496,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2776487,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 362,
+        "sustainedFps": 72.3,
+        "frameMsMedian": 13.9,
+        "frameMsP95": 20.8,
+        "frameMsP99": 21.1,
+        "gpuDrawCallsPerFrame": 75,
+        "gpuTrianglesPerFrame": 286909,
+        "threeInfoTriangles": 230528,
+        "threeInfoCalls": 54,
+        "dpr": 1,
+        "canvasViewport": "1440x900"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 595,
+        "longestMainThreadBlockMs": 62,
+        "mainThreadBlockedMs": 120,
+        "domContentLoadedMs": 82,
+        "loadEventMs": 82,
+        "firstContentfulPaintMs": 128,
+        "sceneAssetsNetworkMs": 241,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3915,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3190,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 371,
+        "sustainedFps": 74,
+        "frameMsMedian": 13.9,
+        "frameMsP95": 14.2,
+        "frameMsP99": 21,
+        "gpuDrawCallsPerFrame": 75,
+        "gpuTrianglesPerFrame": 286909,
+        "threeInfoTriangles": 286909,
+        "threeInfoCalls": 75,
+        "dpr": 1,
+        "canvasViewport": "1440x900"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "laptop_1366x768",
+        "w": 1366,
+        "h": 768,
+        "dpr": 1,
+        "mobile": false
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1851,
+        "longestMainThreadBlockMs": 58,
+        "mainThreadBlockedMs": 113,
+        "domContentLoadedMs": 301,
+        "loadEventMs": 303,
+        "firstContentfulPaintMs": 392,
+        "sceneAssetsNetworkMs": 561,
+        "requests": 28,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3129496,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2776487,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 399,
+        "sustainedFps": 79.6,
+        "frameMsMedian": 13.8,
+        "frameMsP95": 20.6,
+        "frameMsP99": 20.9,
+        "gpuDrawCallsPerFrame": 75,
+        "gpuTrianglesPerFrame": 286909,
+        "threeInfoTriangles": 286909,
+        "threeInfoCalls": 75,
+        "dpr": 1,
+        "canvasViewport": "1366x768"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 732,
+        "longestMainThreadBlockMs": 64,
+        "mainThreadBlockedMs": 126,
+        "domContentLoadedMs": 91,
+        "loadEventMs": 91,
+        "firstContentfulPaintMs": 136,
+        "sceneAssetsNetworkMs": 245,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3915,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3190,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 398,
+        "sustainedFps": 79.5,
+        "frameMsMedian": 13.9,
+        "frameMsP95": 20.7,
+        "frameMsP99": 20.9,
+        "gpuDrawCallsPerFrame": 75,
+        "gpuTrianglesPerFrame": 286909,
+        "threeInfoTriangles": 230528,
+        "threeInfoCalls": 54,
+        "dpr": 1,
+        "canvasViewport": "1366x768"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "ultrawide_2560x1080",
+        "w": 2560,
+        "h": 1080,
+        "dpr": 1,
+        "mobile": false
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1992,
+        "longestMainThreadBlockMs": 79,
+        "mainThreadBlockedMs": 144,
+        "domContentLoadedMs": 300,
+        "loadEventMs": 302,
+        "firstContentfulPaintMs": 400,
+        "sceneAssetsNetworkMs": 589,
+        "requests": 28,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3129496,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2776487,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 178,
+        "sustainedFps": 35.5,
+        "frameMsMedian": 27.8,
+        "frameMsP95": 34.9,
+        "frameMsP99": 35,
+        "gpuDrawCallsPerFrame": 75,
+        "gpuTrianglesPerFrame": 286909,
+        "threeInfoTriangles": 286909,
+        "threeInfoCalls": 75,
+        "dpr": 1,
+        "canvasViewport": "2560x1080"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 745,
+        "longestMainThreadBlockMs": 58,
+        "mainThreadBlockedMs": 114,
+        "domContentLoadedMs": 107,
+        "loadEventMs": 108,
+        "firstContentfulPaintMs": 176,
+        "sceneAssetsNetworkMs": 286,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3915,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3190,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 187,
+        "sustainedFps": 37.4,
+        "frameMsMedian": 27.8,
+        "frameMsP95": 28,
+        "frameMsP99": 34.8,
+        "gpuDrawCallsPerFrame": 54,
+        "gpuTrianglesPerFrame": 230528,
+        "threeInfoTriangles": 124005,
+        "threeInfoCalls": 28,
+        "dpr": 1,
+        "canvasViewport": "2560x1080"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "tablet_landscape_1024x768",
+        "w": 1024,
+        "h": 768,
+        "dpr": 2,
+        "mobile": true
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1941,
+        "longestMainThreadBlockMs": 63,
+        "mainThreadBlockedMs": 63,
+        "domContentLoadedMs": 318,
+        "loadEventMs": 319,
+        "firstContentfulPaintMs": 400,
+        "sceneAssetsNetworkMs": 507,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 2363664,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2010655,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 398,
+        "sustainedFps": 79.2,
+        "frameMsMedian": 13.9,
+        "frameMsP95": 14.2,
+        "frameMsP99": 20.9,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "1024x768"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 713,
+        "longestMainThreadBlockMs": 71,
+        "mainThreadBlockedMs": 185,
+        "domContentLoadedMs": 76,
+        "loadEventMs": 77,
+        "firstContentfulPaintMs": 128,
+        "sceneAssetsNetworkMs": 196,
+        "requests": 26,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3770,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3045,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 413,
+        "sustainedFps": 82.6,
+        "frameMsMedian": 13.8,
+        "frameMsP95": 14.1,
+        "frameMsP99": 14.4,
+        "gpuDrawCallsPerFrame": 53,
+        "gpuTrianglesPerFrame": 213048,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "1024x768"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "tablet_portrait_768x1024",
+        "w": 768,
+        "h": 1024,
+        "dpr": 2,
+        "mobile": true
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 2710,
+        "longestMainThreadBlockMs": 54,
+        "mainThreadBlockedMs": 54,
+        "domContentLoadedMs": 246,
+        "loadEventMs": 248,
+        "firstContentfulPaintMs": 336,
+        "sceneAssetsNetworkMs": 456,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 2363664,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2010655,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 462,
+        "sustainedFps": 92.3,
+        "frameMsMedian": 13.8,
+        "frameMsP95": 14.1,
+        "frameMsP99": 14.3,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "768x1024"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 617,
+        "longestMainThreadBlockMs": 60,
+        "mainThreadBlockedMs": 60,
+        "domContentLoadedMs": 72,
+        "loadEventMs": 72,
+        "firstContentfulPaintMs": 116,
+        "sceneAssetsNetworkMs": 181,
+        "requests": 26,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3770,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3045,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 475,
+        "sustainedFps": 95,
+        "frameMsMedian": 13.7,
+        "frameMsP95": 14.1,
+        "frameMsP99": 14.2,
+        "gpuDrawCallsPerFrame": 53,
+        "gpuTrianglesPerFrame": 213048,
+        "threeInfoTriangles": 213048,
+        "threeInfoCalls": 53,
+        "dpr": 1.5,
+        "canvasViewport": "768x1024"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "mobile_portrait_430x932",
+        "w": 430,
+        "h": 932,
+        "dpr": 3,
+        "mobile": true
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1846,
+        "longestMainThreadBlockMs": 62,
+        "mainThreadBlockedMs": 62,
+        "domContentLoadedMs": 264,
+        "loadEventMs": 264,
+        "firstContentfulPaintMs": 344,
+        "sceneAssetsNetworkMs": 457,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 2363664,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2010655,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 602,
+        "sustainedFps": 120.3,
+        "frameMsMedian": 7,
+        "frameMsP95": 20.6,
+        "frameMsP99": 20.9,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 213048,
+        "threeInfoCalls": 53,
+        "dpr": 1.5,
+        "canvasViewport": "430x932"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1652,
+        "longestMainThreadBlockMs": 73,
+        "mainThreadBlockedMs": 125,
+        "domContentLoadedMs": 85,
+        "loadEventMs": 85,
+        "firstContentfulPaintMs": 136,
+        "sceneAssetsNetworkMs": 227,
+        "requests": 26,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3770,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3045,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 617,
+        "sustainedFps": 123.1,
+        "frameMsMedian": 7,
+        "frameMsP95": 13.9,
+        "frameMsP99": 20.9,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "430x932"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "mobile_portrait_390x844",
+        "w": 390,
+        "h": 844,
+        "dpr": 3,
+        "mobile": true
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1800,
+        "longestMainThreadBlockMs": 61,
+        "mainThreadBlockedMs": 61,
+        "domContentLoadedMs": 360,
+        "loadEventMs": 361,
+        "firstContentfulPaintMs": 444,
+        "sceneAssetsNetworkMs": 557,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 2363664,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2010655,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 591,
+        "sustainedFps": 118.2,
+        "frameMsMedian": 7,
+        "frameMsP95": 14.1,
+        "frameMsP99": 20.9,
+        "gpuDrawCallsPerFrame": 53,
+        "gpuTrianglesPerFrame": 213048,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "390x844"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 610,
+        "longestMainThreadBlockMs": 59,
+        "mainThreadBlockedMs": 111,
+        "domContentLoadedMs": 64,
+        "loadEventMs": 64,
+        "firstContentfulPaintMs": 108,
+        "sceneAssetsNetworkMs": 175,
+        "requests": 26,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3770,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3045,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 590,
+        "sustainedFps": 117.7,
+        "frameMsMedian": 7,
+        "frameMsP95": 14,
+        "frameMsP99": 20.9,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "390x844"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "mobile_portrait_360x800",
+        "w": 360,
+        "h": 800,
+        "dpr": 2,
+        "mobile": true
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1778,
+        "longestMainThreadBlockMs": 59,
+        "mainThreadBlockedMs": 59,
+        "domContentLoadedMs": 286,
+        "loadEventMs": 287,
+        "firstContentfulPaintMs": 372,
+        "sceneAssetsNetworkMs": 479,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 2363664,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2010655,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 607,
+        "sustainedFps": 121.1,
+        "frameMsMedian": 7,
+        "frameMsP95": 14,
+        "frameMsP99": 14.1,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 213048,
+        "threeInfoCalls": 53,
+        "dpr": 1.5,
+        "canvasViewport": "360x800"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 581,
+        "longestMainThreadBlockMs": 54,
+        "mainThreadBlockedMs": 54,
+        "domContentLoadedMs": 53,
+        "loadEventMs": 53,
+        "firstContentfulPaintMs": 92,
+        "sceneAssetsNetworkMs": 163,
+        "requests": 26,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3770,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3045,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 621,
+        "sustainedFps": 124,
+        "frameMsMedian": 7,
+        "frameMsP95": 14,
+        "frameMsP99": 20.8,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "360x800"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "mobile_landscape_844x390",
+        "w": 844,
+        "h": 390,
+        "dpr": 3,
+        "mobile": true
+      },
+      "cold": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 1711,
+        "longestMainThreadBlockMs": 62,
+        "mainThreadBlockedMs": 121,
+        "domContentLoadedMs": 251,
+        "loadEventMs": 251,
+        "firstContentfulPaintMs": 336,
+        "sceneAssetsNetworkMs": 444,
+        "requests": 27,
+        "fromCacheRequests": 0,
+        "transferredBytes": 2363664,
+        "criticalTransferBytes": 353009,
+        "sceneAssetTransferBytes": 2010655,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 672,
+        "sustainedFps": 134,
+        "frameMsMedian": 7,
+        "frameMsP95": 13.9,
+        "frameMsP99": 14,
+        "gpuDrawCallsPerFrame": 74,
+        "gpuTrianglesPerFrame": 269429,
+        "threeInfoTriangles": 213048,
+        "threeInfoCalls": 53,
+        "dpr": 1.5,
+        "canvasViewport": "844x390"
+      },
+      "warm": {
+        "readyState": "ready",
+        "timeToAboveReadyMs": 607,
+        "longestMainThreadBlockMs": 56,
+        "mainThreadBlockedMs": 56,
+        "domContentLoadedMs": 59,
+        "loadEventMs": 59,
+        "firstContentfulPaintMs": 108,
+        "sceneAssetsNetworkMs": 171,
+        "requests": 26,
+        "fromCacheRequests": 0,
+        "transferredBytes": 3770,
+        "criticalTransferBytes": 725,
+        "sceneAssetTransferBytes": 3045,
+        "failed": [],
+        "sampleMs": 5000,
+        "frames": 703,
+        "sustainedFps": 140.2,
+        "frameMsMedian": 6.9,
+        "frameMsP95": 7.1,
+        "frameMsP99": 13.9,
+        "gpuDrawCallsPerFrame": 53,
+        "gpuTrianglesPerFrame": 213048,
+        "threeInfoTriangles": 269429,
+        "threeInfoCalls": 74,
+        "dpr": 1.5,
+        "canvasViewport": "844x390"
+      },
+      "consoleErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,92-120): warning"
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "closeup_arch",
+      "query": "?closeup=arch",
+      "readyState": "ready",
+      "newErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "name": "closeup_sculpture",
+      "query": "?closeup=sculpture",
+      "readyState": "ready",
+      "newErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "name": "closeup_material",
+      "query": "?closeup=material",
+      "readyState": "ready",
+      "newErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "name": "closeup_water",
+      "query": "?closeup=water",
+      "readyState": "ready",
+      "newErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "name": "depth_view",
+      "query": "?closeup=depth",
+      "readyState": "ready",
+      "newErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    },
+    {
+      "name": "altview",
+      "query": "?altview=1",
+      "readyState": "ready",
+      "newErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "route": "/home",
+      "title": "Lakshya 2026 — The Legacy of Innovation",
+      "lakshya3": false,
+      "textLen": 481,
+      "newErrors": []
+    },
+    {
+      "route": "/events",
+      "title": "Lakshya 2026 — The Legacy of Innovation",
+      "lakshya3": false,
+      "textLen": 271,
+      "newErrors": []
+    },
+    {
+      "route": "/login",
+      "title": "Lakshya 2026 — The Legacy of Innovation",
+      "lakshya3": false,
+      "textLen": 628,
+      "newErrors": []
+    },
+    {
+      "route": "/some-unknown-path",
+      "title": "Lakshya 2026 — The Legacy of Innovation",
+      "lakshya3": true,
+      "textLen": 164,
+      "newErrors": [
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        },
+        {
+          "kind": "warning",
+          "text": "THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+        }
+      ]
+    }
+  ],
+  "interactions": {
+    "registerDialog": {
+      "opened": true,
+      "saysNotActive": false,
+      "hasFormFields": true
+    },
+    "below": {
+      "tag": "BUTTON",
+      "clickable": true,
+      "title": "",
+      "cursor": "pointer"
+    },
+    "reducedMotionStatic": true
+  },
+  "finishedAt": "2026-11-30T12:03:47.501Z"
+}

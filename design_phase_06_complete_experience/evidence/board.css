@@ -1,0 +1,23 @@
+@font-face { font-family: "Inter"; src: url("../prototype/fonts/inter-400.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "JetBrains Mono"; src: url("../prototype/fonts/jetbrains-400.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "JetBrains Mono"; src: url("../prototype/fonts/jetbrains-500.ttf") format("truetype"); font-weight: 500; }
+@font-face { font-family: "Outfit"; src: url("../prototype/fonts/outfit-300.ttf") format("truetype"); font-weight: 300; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #ded8cb; color: #18201f; font-family: "Inter", "Segoe UI", sans-serif; }
+.board { width: 1920px; height: 1080px; padding: 42px 52px; display: flex; flex-direction: column; gap: 24px; overflow: hidden; }
+.board-head { display: flex; align-items: flex-end; justify-content: space-between; border-bottom: 1px solid rgba(24,32,31,.25); padding-bottom: 18px; }
+.board-head h1 { margin: 0; font: 300 42px/1 "Outfit", "Segoe UI", sans-serif; letter-spacing: -.04em; }
+.board-head p { margin: 0; max-width: 620px; font: 400 12px/1.6 "JetBrains Mono", Consolas, monospace; opacity: .64; }
+.board-body { flex: 1; min-height: 0; display: grid; gap: 18px; }
+.pair { grid-template-columns: 1fr 1fr; }
+.triple { grid-template-columns: repeat(3, 1fr); }
+.panel { position: relative; min-width: 0; overflow: hidden; background: #0b1418; }
+.panel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.panel .tag { position: absolute; left: 0; top: 0; right: 0; padding: 14px 18px; color: #f3efe5; font: 500 10px/1.4 "JetBrains Mono", Consolas, monospace; letter-spacing: .14em; text-transform: uppercase; background: linear-gradient(180deg, rgba(7,16,18,.74), transparent); }
+.panel .caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 16px 18px; color: #f3efe5; background: linear-gradient(0deg, rgba(7,16,18,.82), transparent); }
+.panel .caption b { display: block; font: 300 24px/1.1 "Outfit", "Segoe UI", sans-serif; margin-bottom: 5px; }
+.panel .caption span { font: 400 11px/1.5 "Inter", "Segoe UI", sans-serif; opacity: .76; }
+.portrait-row { display: grid; grid-template-columns: repeat(2, 260px); gap: 18px; justify-content: center; }
+.portrait-row .panel { height: 250px; }
+.board-note { font: 500 9px/1.4 "JetBrains Mono", Consolas, monospace; letter-spacing: .12em; text-transform: uppercase; opacity: .55; }

@@ -1,0 +1,115 @@
+{
+  "url": "http://127.0.0.1:4176",
+  "viewport": "1920x1080@1",
+  "startedAt": "2026-11-30T11:33:28.949Z",
+  "note": "Headless desktop Chrome (ANGLE/D3D11) with device emulation; not a physical device.",
+  "scenarios": {
+    "full": {
+      "reachedEntrance": true,
+      "skipControl": {
+        "label": "Skip intro",
+        "tabbable": true,
+        "h": 44,
+        "w": 103
+      },
+      "marks": {
+        "main": 3577,
+        "entrance": 6021,
+        "skipShown": 6021,
+        "overlayOut": 6021,
+        "uiReveal": 12758,
+        "aboveReady": 13477
+      },
+      "msTunnelVisible": 6021,
+      "msOverlayOut": 6021,
+      "msUiReveal": 12758,
+      "msAboveUsable": 13477,
+      "entranceDurationMs": 7456,
+      "entranceRunMs": 6737,
+      "during": {
+        "frames": 468,
+        "fps": 62.1,
+        "frameMsP50": 13.8,
+        "frameMsP95": 48.6,
+        "frameMsP99": 83.4,
+        "frameMsMax": 125.4,
+        "framesOver50ms": 19,
+        "drawsP50": 47,
+        "drawsMax": 169,
+        "trisMax": 438843,
+        "longTasks": 4,
+        "longestTaskMs": 122,
+        "blockedMs": 349
+      },
+      "after": {
+        "frames": 71,
+        "fps": 43.1,
+        "frameMsP50": 20.8,
+        "frameMsP95": 34.7,
+        "frameMsP99": 208.3,
+        "frameMsMax": 208.3,
+        "framesOver50ms": 2,
+        "drawsP50": 75,
+        "drawsMax": 75,
+        "trisMax": 286909,
+        "longTasks": 0,
+        "longestTaskMs": 0,
+        "blockedMs": 0
+      },
+      "holdingSeen": null,
+      "navAfter": {
+        "nav": [
+          "Above:true",
+          "Below:false"
+        ],
+        "skipGone": true,
+        "seen": null,
+        "canvases": 1
+      },
+      "transferBytes": 16012594,
+      "errors": [],
+      "legacyBackendErrors": 3,
+      "failedRequests": [],
+      "endState": {
+        "state": "ABOVE_READY",
+        "ready": "1",
+        "skip": false,
+        "hold": ""
+      }
+    },
+    "skip": {
+      "clickToUsableMs": 7466,
+      "ok": true,
+      "errors": [],
+      "failedRequests": [],
+      "escapeKeyOk": true
+    },
+    "repeat": {
+      "msToUsable": 10141,
+      "sawEntrance": true,
+      "skipShown": true,
+      "oldSeenKeyIgnored": true,
+      "ok": true,
+      "errors": [],
+      "wallMs": 10373
+    },
+    "reduced": {
+      "msToUsable": 3226,
+      "sawEntrance": false,
+      "ok": true,
+      "errors": []
+    },
+    "orient": {
+      "ok": true,
+      "errors": [],
+      "failedRequests": []
+    },
+    "navigate": {
+      "legacyRouteRendered": true,
+      "reloadEntered": true,
+      "newErrors": [],
+      "legacyTextLen": 164
+    }
+  },
+  "finishedAt": "2026-11-30T11:34:53.131Z"
+}

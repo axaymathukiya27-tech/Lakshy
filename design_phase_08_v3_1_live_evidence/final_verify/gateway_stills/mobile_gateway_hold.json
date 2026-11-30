@@ -1,0 +1,22 @@
+{
+  "case": "mobile",
+  "viewport": "390x844",
+  "dpr": 1,
+  "mobile": true,
+  "wallMs": 7523,
+  "last": {
+    "state": "ENTRANCE",
+    "ready": "0",
+    "hold": "Preparing environment · 32/32",
+    "entrance": {
+      "tau": 5.049363191101299,
+      "s": 217.57838017067846,
+      "T": 6.979166666666591,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": false
+    }
+  },
+  "errors": []
+}

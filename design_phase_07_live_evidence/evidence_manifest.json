@@ -1,0 +1,300 @@
+[
+  {
+    "file": "01_loading_1920x1080.png",
+    "ready": "0",
+    "reality": "above",
+    "state": "ENTRANCE",
+    "switch": null,
+    "entrance": {
+      "tau": 0.06559999999403954,
+      "s": 0.0014613735020309957,
+      "T": 6.987499999999923,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": false
+    },
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "02_tunnel_1920x1080.png",
+    "ready": "0",
+    "reality": "above",
+    "state": "ENTRANCE",
+    "switch": null,
+    "entrance": {
+      "tau": 2.6694000000059592,
+      "s": 125.30094499824614,
+      "T": 6.987499999999923,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": false
+    },
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "03_gateway_1920x1080.png",
+    "ready": "0",
+    "reality": "above",
+    "state": "ENTRANCE",
+    "switch": {
+      "state": "ENTRANCE",
+      "p": 0,
+      "target": "above",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 3816
+      }
+    },
+    "entrance": {
+      "tau": 5.452500000059594,
+      "s": 226.80511131919786,
+      "T": 6.987499999999923,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": true
+    },
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "04_above_arrival_1920x1080.png",
+    "ready": "1",
+    "reality": "above",
+    "state": "ABOVE_READY",
+    "switch": {
+      "state": "ABOVE_READY",
+      "p": 0,
+      "target": "above",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 7337
+      }
+    },
+    "entrance": null,
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "05_transition_mid_1920x1080.png",
+    "ready": "1",
+    "reality": "above",
+    "state": "TRANSITION_TO_BELOW",
+    "switch": {
+      "state": "TRANSITION_TO_BELOW",
+      "p": 0.5,
+      "target": "below",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 7337
+      }
+    },
+    "entrance": null,
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "06_below_arrival_1920x1080.png",
+    "ready": "1",
+    "reality": "below",
+    "state": "BELOW_READY",
+    "switch": {
+      "state": "BELOW_READY",
+      "p": 1,
+      "target": "below",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 7337
+      }
+    },
+    "entrance": null,
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "07_register_above_1920x1080.png",
+    "ready": "1",
+    "reality": "above",
+    "state": "ABOVE_READY",
+    "switch": {
+      "state": "ABOVE_READY",
+      "p": 0,
+      "target": "above",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 2546
+      }
+    },
+    "entrance": null,
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "08_register_below_1920x1080.png",
+    "ready": "1",
+    "reality": "below",
+    "state": "BELOW_READY",
+    "switch": {
+      "state": "BELOW_READY",
+      "p": 1,
+      "target": "below",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 9604
+      }
+    },
+    "entrance": null,
+    "viewport": "1920x1080",
+    "dpr": 1
+  },
+  {
+    "file": "09_loading_390x844.png",
+    "ready": "0",
+    "reality": "above",
+    "state": "ENTRANCE",
+    "switch": null,
+    "entrance": {
+      "tau": 0.10800000000000001,
+      "s": 0.009421152980523899,
+      "T": 6.979166666666591,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": false
+    },
+    "viewport": "390x844",
+    "dpr": 1
+  },
+  {
+    "file": "10_tunnel_390x844.png",
+    "ready": "0",
+    "reality": "above",
+    "state": "ENTRANCE",
+    "switch": null,
+    "entrance": {
+      "tau": 2.800699999988077,
+      "s": 133.02490157079225,
+      "T": 6.979166666666591,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": false
+    },
+    "viewport": "390x844",
+    "dpr": 1
+  },
+  {
+    "file": "11_gateway_390x844.png",
+    "ready": "0",
+    "reality": "above",
+    "state": "ENTRANCE",
+    "switch": null,
+    "entrance": {
+      "tau": 5.036773504242857,
+      "s": 217.25970003870088,
+      "T": 6.979166666666591,
+      "L": 239.77669602669232,
+      "done": false,
+      "skipping": false,
+      "ready": false
+    },
+    "viewport": "390x844",
+    "dpr": 1
+  },
+  {
+    "file": "12_above_arrival_390x844.png",
+    "ready": "1",
+    "reality": "above",
+    "state": "ABOVE_READY",
+    "switch": {
+      "state": "ABOVE_READY",
+      "p": 0,
+      "target": "above",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 147
+      }
+    },
+    "entrance": null,
+    "viewport": "390x844",
+    "dpr": 1
+  },
+  {
+    "file": "13_transition_mid_390x844.png",
+    "ready": "1",
+    "reality": "above",
+    "state": "TRANSITION_TO_BELOW",
+    "switch": {
+      "state": "TRANSITION_TO_BELOW",
+      "p": 0.5,
+      "target": "below",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 147
+      }
+    },
+    "entrance": null,
+    "viewport": "390x844",
+    "dpr": 1
+  },
+  {
+    "file": "14_below_arrival_390x844.png",
+    "ready": "1",
+    "reality": "below",
+    "state": "BELOW_READY",
+    "switch": {
+      "state": "BELOW_READY",
+      "p": 1,
+      "target": "below",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 147
+      }
+    },
+    "entrance": null,
+    "viewport": "390x844",
+    "dpr": 1
+  },
+  {
+    "file": "15_register_below_390x844.png",
+    "ready": "1",
+    "reality": "below",
+    "state": "BELOW_READY",
+    "switch": {
+      "state": "BELOW_READY",
+      "p": 1,
+      "target": "below",
+      "tween": false,
+      "prep": true,
+      "prepStatus": {
+        "phase": "ready",
+        "ms": 2593
+      }
+    },
+    "entrance": null,
+    "viewport": "390x844",
+    "dpr": 1
+  }
+]

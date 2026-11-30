@@ -17,7 +17,7 @@ const BASE = (args.url || 'http://localhost:4173').replace(/\/$/, '');
 const SECONDS = Number(args.seconds || 8);
 // --actions "below@800,above@4200": clicks the real switcher buttons at those times (ms after capture start).
 const ACTIONS = String(args.actions || '').split(',').filter(Boolean).map((a) => { const [label, at] = a.split('@'); return { label: label[0].toUpperCase() + label.slice(1), at: +at, done: false }; });
-// --entrance: record from navigation through arrival (first-visit tunnel); --seen: repeat visitor; --rm: reduced motion.
+// --entrance: record from navigation through arrival; --seen: explicit ?intro=none override; --rm: reduced motion.
 const ENTRANCE = !!args.entrance;
 const W = +(args.w || 1280), H = +(args.h || 720), DPR = +(args.dpr || 1);
 const OUT = path.resolve(args.out || path.join(CLIENT, 'verification-runs', `recording-${new Date().toISOString().replace(/[:.]/g, '-')}`));
@@ -49,8 +49,8 @@ try {
   await send('Page.enable'); await send('Runtime.enable');
   await send('Emulation.setDeviceMetricsOverride', { width: W, height: H, deviceScaleFactor: DPR, mobile: W < 1000 });
   if (W < 1000) await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
-  const QUERY = args.query ? `?${args.query}` : '';
-  if (args.seen) await send('Page.addScriptToEvaluateOnNewDocument', { source: "try { localStorage.setItem('lakshya3_intro_seen_v1', '1'); } catch (e) {}" });
+  const QUERY_PARTS = [args.query ? args.query.replace(/^\?/, '') : '', args.seen ? 'intro=none' : ''].filter(Boolean);
+  const QUERY = QUERY_PARTS.length ? `?${QUERY_PARTS.join('&')}` : '';
   if (args.rm) await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
   if (ENTRANCE) await send('Page.startScreencast', { format: 'jpeg', quality: 82, maxWidth: Math.min(1280, W * DPR), maxHeight: Math.min(1280, H * DPR), everyNthFrame: 1 });
   await send('Page.navigate', { url: `${BASE}/${QUERY}` });
