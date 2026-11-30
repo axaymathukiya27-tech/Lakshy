@@ -1,0 +1,190 @@
+{
+  "url": "http://127.0.0.1:4176",
+  "viewport": "390x844@1",
+  "startedAt": "2026-11-30T13:51:40.759Z",
+  "note": "Headless desktop Chrome (ANGLE/D3D11) with device emulation; not a physical device.",
+  "aboveReadyMs": 3614,
+  "defaultReality": {
+    "state": "ABOVE_READY",
+    "side": "above",
+    "status": "Register Interest",
+    "pressed": "Above:true Below:false"
+  },
+  "switchBeforeReady": {
+    "immediately": {
+      "state": "BELOW_PREPARING",
+      "side": "above",
+      "status": "Register Interest",
+      "pressed": "Above:true Below:false"
+    },
+    "sawPreparing": true,
+    "arrivedMs": 2929,
+    "arrived": true
+  },
+  "backgroundPrep": {
+    "longTasksAfterReady": [],
+    "longestMs": 0
+  },
+  "cycles": [
+    {
+      "cycle": 0,
+      "to": "Below",
+      "latencyMs": 1,
+      "durationMs": 2358,
+      "ok": true,
+      "frames": 134,
+      "frameMsP50": 16.7,
+      "frameMsP95": 17.2,
+      "frameMsMax": 17.7,
+      "drawsMax": 105,
+      "drawsP50": 53,
+      "trisMax": 476264
+    },
+    {
+      "cycle": 0,
+      "to": "Above",
+      "latencyMs": 3,
+      "durationMs": 2338,
+      "ok": true,
+      "frames": 134,
+      "frameMsP50": 16.7,
+      "frameMsP95": 17,
+      "frameMsMax": 17.6,
+      "drawsMax": 105,
+      "drawsP50": 53,
+      "trisMax": 476264
+    },
+    {
+      "cycle": 1,
+      "to": "Below",
+      "latencyMs": 24,
+      "durationMs": 2320,
+      "ok": true,
+      "frames": 139,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.9,
+      "frameMsMax": 17.5,
+      "drawsMax": 105,
+      "drawsP50": 53,
+      "trisMax": 476264
+    },
+    {
+      "cycle": 1,
+      "to": "Above",
+      "latencyMs": 16,
+      "durationMs": 2273,
+      "ok": true,
+      "frames": 136,
+      "frameMsP50": 16.7,
+      "frameMsP95": 17,
+      "frameMsMax": 33.8,
+      "drawsMax": 105,
+      "drawsP50": 53,
+      "trisMax": 476264
+    },
+    {
+      "cycle": 2,
+      "to": "Below",
+      "latencyMs": 15,
+      "durationMs": 2230,
+      "ok": true,
+      "frames": 134,
+      "frameMsP50": 16.7,
+      "frameMsP95": 17.1,
+      "frameMsMax": 17.9,
+      "drawsMax": 105,
+      "drawsP50": 53,
+      "trisMax": 476264
+    },
+    {
+      "cycle": 2,
+      "to": "Above",
+      "latencyMs": 1,
+      "durationMs": 2219,
+      "ok": true,
+      "frames": 133,
+      "frameMsP50": 16.7,
+      "frameMsP95": 16.9,
+      "frameMsMax": 17.2,
+      "drawsMax": 105,
+      "drawsP50": 53,
+      "trisMax": 476264
+    }
+  ],
+  "rapid": {
+    "final": {
+      "state": "BELOW_READY",
+      "side": "below",
+      "status": "Register Interest",
+      "pressed": "Above:false Below:true"
+    },
+    "expected": "BELOW_READY",
+    "ok": true
+  },
+  "orientationMidTransition": {
+    "ok": true,
+    "final": {
+      "state": "ABOVE_READY",
+      "side": "above",
+      "status": "Register Interest",
+      "pressed": "Above:true Below:false"
+    }
+  },
+  "hiddenMidTransition": {
+    "ok": true,
+    "whileHidden": {
+      "state": "TRANSITION_TO_BELOW",
+      "side": "above",
+      "status": "Register Interest",
+      "pressed": "Above:false Below:false"
+    },
+    "final": {
+      "state": "BELOW_READY",
+      "side": "below",
+      "status": "Register Interest",
+      "pressed": "Above:false Below:true"
+    }
+  },
+  "reducedMotion": {
+    "debug": {
+      "triangles": 213048,
+      "calls": 53,
+      "geometries": 58,
+      "textures": 32,
+      "programs": 46,
+      "fps": 42,
+      "frameMs": 16.7,
+      "dpr": 1,
+      "tier": "lo",
+      "reality": "above",
+      "state": "ABOVE_READY",
+      "p": 0,
+      "belowPrepMs": 209,
+      "reflectionEvery": 1,
+      "shadowEvery": 2,
+      "viewport": "390x844"
+    },
+    "ms": 14,
+    "immediately": {
+      "state": "ABOVE_READY",
+      "side": "above",
+      "status": "Register Interest",
+      "pressed": "Above:true Below:false"
+    },
+    "sawTransition": false,
+    "ok": true,
+    "final": {
+      "state": "ABOVE_READY",
+      "side": "above",
+      "status": "Register Interest",
+      "pressed": "Above:true Below:false"
+    }
+  },
+  "navigateDuringTransition": {
+    "newErrors": [],
+    "legacyRouteRendered": true
+  },
+  "errors": [],
+  "failedRequests": [],
+  "finishedAt": "2026-11-30T13:52:37.669Z"
+}

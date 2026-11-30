@@ -1,1 +1,0 @@
-import{r as e}from"./index-B8qXx_MR.js";function m(t=[350,700,1050,1400]){const[r,a]=e.useState(0);return e.useEffect(()=>{const s=t.map((o,u)=>setTimeout(()=>a(u+1),o));return()=>s.forEach(clearTimeout)},[]),r}export{m as u};
